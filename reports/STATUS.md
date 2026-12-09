@@ -20,11 +20,12 @@
 - FLORES-200 fallback — dev/devtest, ৪ ভাষা × ৯৯৭/১,০১২।
 
 ### ডেটা (পরিষ্কার)
-- **OPUS: ৬৪,০২,৫৪৭ জোড়া** (১২ কর্পাস)।
+- **OPUS en–bn: ৬৪,০২,৫৪৭ জোড়া** (১২ কর্পাস)।
+- **OPUS zh/ja/ko–bn: ৮৭,১০,৬৭৫ জোড়া** (২০ কর্পাস); stricter quality filter চলছে।
 - Samanantar: ১৫,০০,০০০ জোড়া।
 - BPCC: ১,১৫,১৯৫ জোড়া।
 - বাংলা Wikipedia: ৩০,০০,০০০ বাক্য।
-- মোট interim: ~১.১ কোটি rows।
+- মোট interim: ~১.৮ কোটি rows।
 
 ### ট্রেনিং মিক্স
 | মিক্স | Train | Dev | টিয়ার |

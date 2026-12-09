@@ -247,7 +247,7 @@ sources:
   - ja
   - ko
   - bn
-  pairs: 12000000
+  pairs: 8710675
   license: 'mixed: web-mined / CC-BY / NC'
   license_tier: unknown
   priority: P0

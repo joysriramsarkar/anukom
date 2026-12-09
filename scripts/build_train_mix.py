@@ -39,12 +39,19 @@ def main() -> None:
     ap.add_argument("--max-total", type=int, default=0)
     ap.add_argument("--dev-per-mille", type=int, default=20)
     ap.add_argument("--include-mono", action="store_true", help="also read monolingual rows (skipped by default)")
+    ap.add_argument("--exclude", default="", help="comma-separated path substrings to exclude")
     args = ap.parse_args()
 
     allowed = POLICIES[args.policy]
     files = sorted(f for f in ROOT.glob(args.glob) if f.stat().st_size > 0)
     if not args.include_mono:
         files = [f for f in files if "mono" not in f.parts]
+    excludes = [x.strip() for x in args.exclude.split(",") if x.strip()]
+    if excludes:
+        files = [
+            f for f in files
+            if not any(x in str(f.relative_to(ROOT)) for x in excludes)
+        ]
     out_prefix = ROOT / args.out
     out_prefix.parent.mkdir(parents=True, exist_ok=True)
     train_path = out_prefix.with_name(out_prefix.name + "_train.jsonl")
