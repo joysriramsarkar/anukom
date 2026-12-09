@@ -1,0 +1,49 @@
+# Virtual environments / caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Large data — never commit
+data/raw/
+data/interim/
+data/processed/
+data/synthetic/
+data/gold/
+data/eval/
+checkpoints/
+logs/
+runs/
+*.parquet
+*.arrow
+*.jsonl
+*.jsonl.gz
+*.zip
+*.gz
+*.bz2
+*.xz
+*.tsv
+*.txt
+!data/manifests/*.md
+!data/manifests/*.yaml
+!requirements*.txt
+
+# Models / tokens
+models/
+*.safetensors
+*.bin
+*.pt
+*.onnx
+.env
+.env.*
+token
+*.token
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/

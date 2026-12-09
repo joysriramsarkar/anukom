@@ -1,0 +1,46 @@
+# Anukom data configuration
+paths:
+  raw: data/raw
+  interim: data/interim
+  processed: data/processed
+  synthetic: data/synthetic
+  gold: data/gold
+  eval: data/eval
+  manifests: data/manifests
+  cards: data/cards
+
+download:
+  # Keep concurrent large downloads modest on a 7.7 GB RAM / shared-link box.
+  max_parallel: 3
+  resume: true
+  keep_zip: true
+
+limits:
+  # 0 = no cap. Caps are for smoke tests, not the final corpus.
+  max_pairs_per_corpus: 0
+  max_total_pairs: 25000000
+  max_eval_rows: 2000
+
+filter:
+  min_words: 1
+  max_words: 100
+  min_length_ratio: 0.5
+  max_length_ratio: 2.0
+  min_bengali_ratio: 0.75
+  max_target_latin_ratio: 0.30
+  max_ngram_repeat: 3
+  check_entities: true
+  lid_min_words: 5
+  lid_min_score: 0.60
+
+eval:
+  # Never train on these.
+  sets:
+    - flores_en_devtest
+    - flores_zh_devtest
+    - flores_ja_devtest
+    - flores_ko_devtest
+    - in22_gen
+    - in22_conv
+    - alt_test
+    - gold_4b_test

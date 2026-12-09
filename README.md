@@ -1,0 +1,48 @@
+# অনুকম · Anukom
+
+> একটি ছোট, একক-কাজের বাংলা অনুবাদ AI।  
+> ইংরেজি, চীনা, জাপানি ও কোরিয়ান → সরল, প্রাঞ্জল, নির্ভুল বাংলা।
+
+**অবস্থা:** v0.1 — bootstrap (পরিবেশ + ডেটা সংগ্রহ)  
+**মাস্টারপ্ল্যান:** [`master-plan.md`](master-plan.md)
+
+## এই রিপোতে কী আছে
+
+| ফোল্ডার | কাজ |
+|---|---|
+| `src/anukom/` | Python প্যাকেজ: ডেটা, মডেল, প্রশিক্ষণ, অনুবাদ, মূল্যায়ন |
+| `scripts/` | ডাউনলোড, ক্লিনিং, ডিস্টিলেশন, এক্সপোর্ট |
+| `configs/` | মডেল/ট্রেনিং/মূল্যায়ন কনফিগ |
+| `data/manifests/` | সব ডেটাসেটের তালিকা, লাইসেন্স, আকার, স্ট্যাটাস |
+| `data/raw/` … | আসল ডেটা (git-ignored) |
+| `eval/`, `reports/` | বেঞ্চমার্ক ও রিপোর্ট |
+| `service/` | FastAPI + Gradio ডেমো (পরে) |
+
+## দ্রুত শুরু
+
+```bash
+# WSL Debian-এ
+cd ~/projects/onucom
+source .venv/bin/activate
+
+# ডেটা-তালিকা দেখুন
+python scripts/catalog.py --markdown
+
+# ছোট eval সেট নামান (HF টোকেন থাকলে)
+python scripts/download_eval.py --out data/eval
+
+# OPUS en–bn কর্পাস নামান
+python scripts/download_opus.py --out data/raw/opus --corpora alt,wikimatrix,ted2020,tatoeba
+```
+
+## নীতি
+
+- **মান > পরিমাণ।** প্রতিটি ডেটাসেটের উৎস, লাইসেন্স ও ফিল্টার-ভার্সন `data/manifests/`-এ থাকবে।
+- **পরিমাপ না করে প্রশিক্ষণ নয়।** FLORES+/IN22/ALT এবং নিজস্ব গোল্ড সেট কখনো ট্রেনে যাবে না।
+- **লাইসেন্স-নিরাপদ রিলিজ।** নিজের কোড ও ওজন Apache-2.0; NLLB-র CC-BY-NC ওজন রিলিজে নয়।
+- **বড় ফাইল git-এ নয়।** `data/`, `checkpoints/`, `logs/` বাদ।
+
+## লাইসেন্স
+
+কোড ও নিজের মডেল-ওজন: **Apache-2.0**।  
+তৃতীয় পক্ষের ডেটা/মডেল তাদের নিজ নিজ লাইসেন্সের অধীন — প্রতিটির রেকর্ড `data/cards/`-এ।

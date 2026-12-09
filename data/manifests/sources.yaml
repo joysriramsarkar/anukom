@@ -1,0 +1,365 @@
+version: 1
+updated: '2026-12-09'
+storage:
+  wsl_root: /home/joy/projects/onucom/data
+  wsl_free_gb: 839
+  external_ssd: not connected (500 GB, path TBD)
+  google_drive: 4-5 accounts, rclone not configured yet
+sources:
+- id: flores_plus
+  name: FLORES+
+  kind: eval
+  langs:
+  - en
+  - zh
+  - ja
+  - ko
+  - bn
+  pairs: 1012
+  license: CC-BY-SA-4.0
+  license_tier: sharealike
+  priority: P0
+  size_mb: 365
+  gated: auto
+  hf_id: openlanguagedata/flores_plus
+  local: data/eval/flores
+  status: blocked
+  notes: HF gated auto — token + terms acceptance needed. dev 997 / devtest 1012.
+- id: in22_gen
+  name: IN22-Gen
+  kind: eval
+  langs:
+  - en
+  - bn
+  pairs: 1024
+  license: AI4Bharat terms (verify)
+  license_tier: unknown
+  priority: P0
+  size_mb: 7.7
+  gated: auto
+  hf_id: ai4bharat/IN22-Gen
+  local: data/eval/in22
+  status: blocked
+  notes: HF gated auto. En→Indic benchmark.
+- id: in22_conv
+  name: IN22-Conv
+  kind: eval
+  langs:
+  - en
+  - bn
+  pairs: 1503
+  license: AI4Bharat terms (verify)
+  license_tier: unknown
+  priority: P0
+  size_mb: 5.4
+  gated: auto
+  hf_id: ai4bharat/IN22-Conv
+  local: data/eval/in22
+  status: blocked
+  notes: HF gated auto. Conversational benchmark.
+- id: opus_alt
+  name: ALT (Asian Language Treebank)
+  kind: parallel
+  langs:
+  - en
+  - bn
+  - ja
+  - zh
+  pairs: 18088
+  license: CC-BY-4.0
+  license_tier: attribution
+  priority: P0
+  size_mb: 2.4
+  url: https://object.pouta.csc.fi/OPUS-ALT/v20191206/moses/bn-en.txt.zip
+  local: data/raw/opus/ALT
+  status: downloaded
+  notes: bn/ja/zh present, ko absent. Some treebank subsets may be NC-SA.
+- id: opus_wikimatrix
+  name: WikiMatrix en-bn
+  kind: parallel
+  langs:
+  - en
+  - bn
+  pairs: 816000
+  license: CC-BY-SA-4.0
+  license_tier: sharealike
+  priority: P0
+  size_mb: 31.1
+  url: https://object.pouta.csc.fi/OPUS-WikiMatrix/v1/moses/bn-en.txt.zip
+  local: data/raw/opus/WikiMatrix-en-bn
+  status: downloaded
+  notes: Wikipedia-derived; informative register.
+- id: opus_opensubtitles
+  name: OpenSubtitles en-bn
+  kind: parallel
+  langs:
+  - en
+  - bn
+  pairs: 8931628
+  license: unknown / source-dependent
+  license_tier: unknown
+  priority: P0
+  size_mb: 219
+  url: https://object.pouta.csc.fi/OPUS-OpenSubtitles/v2024/moses/bn-en.txt.zip
+  local: data/raw/opus/OpenSubtitles-en-bn
+  status: downloaded
+  notes: Huge, noisy, conversational. Strict filtering required.
+- id: opus_ted2020
+  name: TED2020 en-bn
+  kind: parallel
+  langs:
+  - en
+  - bn
+  pairs: 10519
+  license: CC-BY-NC-ND-4.0
+  license_tier: nc
+  priority: P0
+  size_mb: 0.9
+  url: https://object.pouta.csc.fi/OPUS-TED2020/v1/moses/bn-en.txt.zip
+  local: data/raw/opus/TED2020-en-bn
+  status: downloaded
+  notes: NC — research/eval only for the open release.
+- id: opus_tatoeba
+  name: Tatoeba en-bn
+  kind: parallel
+  langs:
+  - en
+  - bn
+  pairs: 5744
+  license: CC-BY-2.0-FR
+  license_tier: attribution
+  priority: P0
+  size_mb: 0.1
+  url: https://object.pouta.csc.fi/OPUS-Tatoeba/v2026-07-08/moses/bn-en.txt.zip
+  local: data/raw/opus/Tatoeba-en-bn
+  status: downloaded
+  notes: Small, clean; useful for smoke tests.
+- id: opus_globalvoices
+  name: GlobalVoices en-bn
+  kind: parallel
+  langs:
+  - en
+  - bn
+  pairs: 147385
+  license: CC-BY-NC-SA
+  license_tier: nc
+  priority: P0
+  size_mb: 15.2
+  url: https://object.pouta.csc.fi/OPUS-GlobalVoices/v2018q4/moses/bn-en.txt.zip
+  local: data/raw/opus/GlobalVoices-en-bn
+  status: downloaded
+  notes: News/blog register; NC.
+- id: opus_gnome
+  name: GNOME en-bn
+  kind: parallel
+  langs:
+  - en
+  - bn
+  pairs: 132481
+  license: GPL/LGPL (verify)
+  license_tier: sharealike
+  priority: P0
+  size_mb: 2.8
+  url: https://object.pouta.csc.fi/OPUS-GNOME/v1/moses/bn-en.txt.zip
+  local: data/raw/opus/GNOME-en-bn
+  status: downloaded
+  notes: UI strings; good technical terminology.
+- id: opus_kde4
+  name: KDE4 en-bn
+  kind: parallel
+  langs:
+  - en
+  - bn
+  pairs: 36381
+  license: GPL (verify)
+  license_tier: sharealike
+  priority: P0
+  size_mb: 0.8
+  url: https://object.pouta.csc.fi/OPUS-KDE4/v2/moses/bn-en.txt.zip
+  local: data/raw/opus/KDE4-en-bn
+  status: downloaded
+  notes: UI strings.
+- id: opus_ubuntu
+  name: Ubuntu en-bn
+  kind: parallel
+  langs:
+  - en
+  - bn
+  pairs: 36000
+  license: GPL (verify)
+  license_tier: sharealike
+  priority: P0
+  size_mb: 0.2
+  url: https://object.pouta.csc.fi/OPUS-Ubuntu/v14.10/moses/bn-en.txt.zip
+  local: data/raw/opus/Ubuntu-en-bn
+  status: downloaded
+  notes: UI strings; pair count approximate.
+- id: opus_qed
+  name: QED en-bn
+  kind: parallel
+  langs:
+  - en
+  - bn
+  pairs: 2043
+  license: CC-BY (verify)
+  license_tier: attribution
+  priority: P0
+  size_mb: 1.0
+  url: https://object.pouta.csc.fi/OPUS-QED/v2.0a/moses/bn-en.txt.zip
+  local: data/raw/opus/QED-en-bn
+  status: downloaded
+  notes: Educational subtitles.
+- id: opus_anuvaad
+  name: Anuvaad en-bn
+  kind: parallel
+  langs:
+  - en
+  - bn
+  pairs: 1001740
+  license: CC-BY-4.0 (verify)
+  license_tier: attribution
+  priority: P0
+  size_mb: 74.3
+  url: https://object.pouta.csc.fi/OPUS-Anuvaad/v1/moses/bn-en.txt.zip
+  local: data/raw/opus/Anuvaad-en-bn
+  status: downloaded
+  notes: Large, mixed-domain; filter hard.
+- id: opus_ccaligned
+  name: CCAligned en-bn
+  kind: parallel
+  langs:
+  - en
+  - bn
+  pairs: 3517663
+  license: unknown / web-mined
+  license_tier: unknown
+  priority: P0
+  size_mb: 299.9
+  url: https://object.pouta.csc.fi/OPUS-CCAligned/v1/moses/bn-en.txt.zip
+  local: data/raw/opus/CCAligned-en-bn
+  status: downloaded
+  notes: Web-mined; strict filtering.
+- id: opus_ccmatrix
+  name: CCMatrix en-bn
+  kind: parallel
+  langs:
+  - en
+  - bn
+  pairs: 10074620
+  license: unknown / web-mined
+  license_tier: unknown
+  priority: P1
+  size_mb: 591.6
+  url: https://object.pouta.csc.fi/OPUS-CCMatrix/v1/moses/bn-en.txt.zip
+  local: data/raw/opus/CCMatrix-en-bn
+  status: planned
+  notes: Volume only; quality low. Use after baseline.
+- id: opus_nllb
+  name: NLLB mined en-bn
+  kind: parallel
+  langs:
+  - en
+  - bn
+  pairs: 62006746
+  license: CC-BY-NC (verify)
+  license_tier: nc
+  priority: P1
+  size_mb: 3282.3
+  url: https://object.pouta.csc.fi/OPUS-NLLB/v1/moses/bn-en.txt.zip
+  local: data/raw/opus/NLLB-en-bn
+  status: planned
+  notes: 62M pairs, 3.2 GB compressed. NC — research only.
+- id: samanantar_bn
+  name: Samanantar bn
+  kind: parallel
+  langs:
+  - en
+  - bn
+  pairs: 8604580
+  license: CC-BY-NC-4.0
+  license_tier: nc
+  priority: P0
+  size_mb: 1198
+  hf_id: ai4bharat/samanantar
+  hf_config: bn
+  local: data/raw/samanantar
+  status: downloaded
+  notes: Public (not gated). 8.6M pairs, 1.2 GB download. NC — research only.
+- id: bpcc
+  name: BPCC (Bharat Parallel Corpus Collection)
+  kind: parallel
+  langs:
+  - en
+  - bn
+  pairs: 2200000
+  license: CC0/CC-BY-4.0 packaging; source text varies
+  license_tier: attribution
+  priority: P1
+  size_mb: 132702
+  gated: auto
+  hf_id: ai4bharat/BPCC
+  local: data/raw/bpcc
+  status: blocked
+  notes: 132.7 GB total all languages; do NOT download whole. Stream/sample en-bn config only after token.
+- id: wikipedia_bn
+  name: Bengali Wikipedia dump
+  kind: monolingual
+  langs:
+  - bn
+  pairs: null
+  license: CC-BY-SA-4.0
+  license_tier: sharealike
+  priority: P1
+  size_mb: 529
+  url: https://dumps.wikimedia.org/bnwiki/latest/bnwiki-latest-pages-articles.xml.bz2
+  local: data/raw/mono/bnwiki
+  status: downloaded
+  notes: 529 MB compressed; for backtranslation/style/continued pretraining.
+- id: culturax_bn
+  name: CulturaX bn
+  kind: monolingual
+  langs:
+  - bn
+  pairs: null
+  license: mixed / check shard
+  license_tier: unknown
+  priority: P2
+  size_mb: 5000
+  gated: auto
+  hf_id: uonlp/CulturaX
+  hf_config: bn
+  local: data/raw/mono/culturax
+  status: planned
+  notes: 20 TB total; bn shard estimate ~5 GB. Sample 1-2M sentences only.
+- id: oscar_bn
+  name: OSCAR 23.01 bn
+  kind: monolingual
+  langs:
+  - bn
+  pairs: null
+  license: CC-BY-4.0 (verify)
+  license_tier: attribution
+  priority: P2
+  size_mb: 3000
+  gated: manual
+  hf_id: oscar-corpus/OSCAR-2301
+  local: data/raw/mono/oscar
+  status: planned
+  notes: 4 TB total; bn shard estimate 2-3 GB. Manual gated.
+- id: gold_4b
+  name: Anukom Gold-4B
+  kind: gold
+  langs:
+  - en
+  - zh
+  - ja
+  - ko
+  - bn
+  pairs: 20000
+  license: own / CC-BY-4.0
+  license_tier: open
+  priority: P0
+  size_mb: 50
+  local: data/gold
+  status: planned
+  notes: 20-50k human-verified simple-Bangla pairs; 4 languages x 8 domains.

@@ -1,0 +1,33 @@
+# Language-code map across model families and benchmarks.
+# FLORES+ uses cmn_Hans for Mandarin; NLLB uses zho_Hans.
+languages:
+  en:
+    name: English
+    flores: eng_Latn
+    nllb: eng_Latn
+    m2m100: en
+    mbart: en_XX
+  zh:
+    name: Chinese (Simplified)
+    flores: cmn_Hans
+    nllb: zho_Hans
+    m2m100: zh
+    mbart: zh_CN
+  ja:
+    name: Japanese
+    flores: jpn_Jpan
+    nllb: jpn_Jpan
+    m2m100: ja
+    mbart: ja_XX
+  ko:
+    name: Korean
+    flores: kor_Hang
+    nllb: kor_Hang
+    m2m100: ko
+    mbart: ko_KR
+  bn:
+    name: Bengali
+    flores: ben_Beng
+    nllb: ben_Beng
+    m2m100: bn
+    mbart: bn_IN
