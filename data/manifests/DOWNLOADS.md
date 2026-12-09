@@ -6,7 +6,7 @@ _Updated: 2026-12-09_
 
 | Priority | Sources | Total archive size |
 |---|---:|---:|
-| P0 | 17 | 1.9 GB |
+| P0 | 18 | 2.4 GB |
 | P1 | 4 | 133.9 GB |
 | P2 | 2 | 7.8 GB |
 
@@ -29,10 +29,11 @@ _Updated: 2026-12-09_
 | `opus_qed` | QED en-bn | parallel | en, bn | 2,043 | 1.0 MB | CC-BY (verify) | attribution | P0 | downloaded | `data/raw/opus/QED-en-bn` |
 | `opus_anuvaad` | Anuvaad en-bn | parallel | en, bn | 1,001,740 | 74.3 MB | CC-BY-4.0 (verify) | attribution | P0 | downloaded | `data/raw/opus/Anuvaad-en-bn` |
 | `opus_ccaligned` | CCAligned en-bn | parallel | en, bn | 3,517,663 | 299.9 MB | unknown / web-mined | unknown | P0 | downloaded | `data/raw/opus/CCAligned-en-bn` |
+| `opus_cjk` | OPUS zh/ja/ko–bn (20 corpora) | parallel | zh, ja, ko, bn | 12,000,000 | 520.0 MB | mixed: web-mined / CC-BY / NC | unknown | P0 | downloaded | `data/raw/opus_cjk` |
 | `opus_ccmatrix` | CCMatrix en-bn | parallel | en, bn | 10,074,620 | 591.6 MB | unknown / web-mined | unknown | P1 | planned | `data/raw/opus/CCMatrix-en-bn` |
 | `opus_nllb` | NLLB mined en-bn | parallel | en, bn | 62,006,746 | 3.2 GB | CC-BY-NC (verify) | nc | P1 | planned | `data/raw/opus/NLLB-en-bn` |
 | `samanantar_bn` | Samanantar bn | parallel | en, bn | 8,604,580 | 1.2 GB | CC-BY-NC-4.0 | nc | P0 | downloaded | `data/raw/samanantar` |
-| `bpcc` | BPCC (Bharat Parallel Corpus Collection) | parallel | en, bn | 2,200,000 | 129.6 GB | CC0/CC-BY-4.0 packaging; source text varies | attribution | P1 | sampled | `data/raw/bpcc` |
+| `bpcc` | BPCC (Bharat Parallel Corpus Collection) | parallel | en, bn | 2,200,000 | 129.6 GB | CC0/CC-BY-4.0 packaging; source text varies | unknown | P1 | sampled | `data/raw/bpcc` |
 | `wikipedia_bn` | Bengali Wikipedia dump | monolingual | bn | — | 529.0 MB | CC-BY-SA-4.0 | sharealike | P1 | downloaded | `data/raw/mono/bnwiki` |
 | `culturax_bn` | CulturaX bn | monolingual | bn | — | 4.9 GB | mixed / check shard | unknown | P2 | planned | `data/raw/mono/culturax` |
 | `oscar_bn` | OSCAR 23.01 bn | monolingual | bn | — | 2.9 GB | CC-BY-4.0 (verify) | attribution | P2 | planned | `data/raw/mono/oscar` |
@@ -55,6 +56,7 @@ _Updated: 2026-12-09_
 - **opus_qed** — Educational subtitles.
 - **opus_anuvaad** — Large, mixed-domain; filter hard.
 - **opus_ccaligned** — Web-mined; strict filtering.
+- **opus_cjk** — Direct CJK→bn: CCMatrix, MultiCCAligned, OpenSubtitles, XLEnt, WikiMatrix, ALT, TED2020, KDE4. Strict filtering.
 - **opus_ccmatrix** — Volume only; quality low. Use after baseline.
 - **opus_nllb** — 62M pairs, 3.2 GB compressed. NC — research only.
 - **samanantar_bn** — Public (not gated). 8.6M pairs, 1.2 GB download. NC — research only.

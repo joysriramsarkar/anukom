@@ -1,4 +1,4 @@
-﻿version: 1
+version: 1
 updated: '2026-12-09'
 storage:
   wsl_root: /home/joy/projects/onucom/data
@@ -24,7 +24,7 @@ sources:
   hf_id: openlanguagedata/flores_plus
   local: data/eval/flores
   status: downloaded
-  notes: "Selected dev/devtest files for en/zh/ja/ko/bn (10 files). Full repo is 365 MB."
+  notes: Selected dev/devtest files for en/zh/ja/ko/bn (10 files). Full repo is 365 MB.
 - id: in22_gen
   name: IN22-Gen
   kind: eval
@@ -239,20 +239,22 @@ sources:
   local: data/raw/opus/CCAligned-en-bn
   status: downloaded
   notes: Web-mined; strict filtering.
-
 - id: opus_cjk
   name: OPUS zh/ja/ko–bn (20 corpora)
   kind: parallel
-  langs: [zh, ja, ko, bn]
+  langs:
+  - zh
+  - ja
+  - ko
+  - bn
   pairs: 12000000
-  license: "mixed: web-mined / CC-BY / NC"
+  license: 'mixed: web-mined / CC-BY / NC'
   license_tier: unknown
   priority: P0
   size_mb: 520
   local: data/raw/opus_cjk
-  status: downloading
-  notes: "Direct CJK→bn: CCMatrix, MultiCCAligned, OpenSubtitles, XLEnt, WikiMatrix, ALT, TED2020, KDE4. Strict filtering."
-
+  status: downloaded
+  notes: 'Direct CJK→bn: CCMatrix, MultiCCAligned, OpenSubtitles, XLEnt, WikiMatrix, ALT, TED2020, KDE4. Strict filtering.'
 - id: opus_ccmatrix
   name: CCMatrix en-bn
   kind: parallel
