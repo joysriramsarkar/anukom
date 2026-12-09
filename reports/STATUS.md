@@ -32,6 +32,9 @@
 |---|---:|---:|---|
 | `research_v0` | ৬২,৭২,৪৮৯ | ১,২৭,২০৬ | open+attribution+sharealike+nc+unknown |
 | `release_v0` | ৮,১৩,৬৪৮ | ১৬,৩৩৯ | open+attribution+sharealike |
+| `research_v1` (৪ ভাষা) | ৬৫,৬৪,৩৪৬ | ১,৩৩,০২৪ | সব টিয়ার |
+| `release_v1` (৪ ভাষা) | ১০,৮৮,৩০১ | ২১,৮২২ | open+attribution+sharealike |
+| `train_v1_balanced` | ৮,৯১,৮৯৩ | — | en ৬০০k, ja ১৩৩.৮k, ko ৮০.৮k, zh ৭৭.২k |
 
 ### Baseline (NLLB-600M CT2 INT8, FLORES+ devtest)
 | ভাষা | N | chrF++ | BLEU |
