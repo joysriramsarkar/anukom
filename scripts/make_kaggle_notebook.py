@@ -11,7 +11,7 @@ OUT = ROOT / "kaggle" / "notebook"
 OUT.mkdir(parents=True, exist_ok=True)
 
 train = (ROOT / "kaggle" / "kernel" / "train.py").read_text(encoding="utf-8")
-install = """!pip install -q peft==0.22.0 sacrebleu sentencepiece==0.2.0 protobuf==5.29.5
+install = """!pip install -q peft==0.22.0 sacrebleu sentencepiece
 """
 
 nb = {
