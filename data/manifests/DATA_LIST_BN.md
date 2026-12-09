@@ -24,7 +24,7 @@ _হালনাগাদ: ৯ ডিসেম্বর ২০২৬_
 | Anuvaad en–bn | parallel | ৭৪ MB | ৪২৪ MB | ✅ |
 | GlobalVoices, GNOME, KDE4, Ubuntu, QED, TED2020, Tatoeba | parallel | ~৪৩ MB | ~১২৬ MB | ✅ |
 
-**পরিষ্কার interim:** Samanantar ১.৫M, BPCC ১,১৫,১৯৫, বাংলা Wikipedia ৩০ লাখ বাক্য; OPUS ক্লিনিং চলছে।
+**পরিষ্কার interim:** OPUS ৬৪.০ লাখ, Samanantar ১৫ লাখ, BPCC ১,১৫,১৯৫, বাংলা Wikipedia ৩০ লাখ বাক্য।
 
 ## ডাউনলোড বাকি (টোকেন/শর্ত দরকার)
 
