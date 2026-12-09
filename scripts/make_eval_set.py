@@ -72,26 +72,41 @@ def in22(data_dir: Path, out_dir: Path, max_rows: int = 0) -> None:
     for p in sorted(data_dir.glob("**/*.parquet")):
         df = pd.read_parquet(p)
         cols = {c.lower(): c for c in df.columns}
-        src_col = next((cols[c] for c in ("en", "eng", "english", "src") if c in cols), None)
-        tgt_col = next((cols[c] for c in ("bn", "ben", "bengali", "tgt") if c in cols), None)
+        src_col = next(
+            (cols[c] for c in ("eng_latn", "en", "eng", "english", "source", "src") if c in cols),
+            None,
+        )
+        tgt_col = next(
+            (cols[c] for c in ("ben_beng", "bn", "ben", "bengali", "target", "tgt") if c in cols),
+            None,
+        )
         if not src_col or not tgt_col:
             print(f"{p}: columns={list(df.columns)} (no en/bn pair; skipped)")
             continue
-        out_path = out_dir / f"{p.parent.name}_{p.stem}.jsonl"
+        # One combined file per benchmark (Gen / Conv).
+        bench = p.parent.parent.name if p.parent.name == "data" else p.parent.name
+        out_path = out_dir / f"{bench}.jsonl"
         n = 0
-        with out_path.open("w", encoding="utf-8") as f:
+        mode = "w"
+        with out_path.open(mode, encoding="utf-8") as f:
             for i, row in df.iterrows():
+                src = row[src_col]
+                tgt = row[tgt_col]
+                if not isinstance(src, str) or not isinstance(tgt, str):
+                    continue
                 f.write(
                     json.dumps(
                         {
-                            "id": f"in22-{p.parent.name}-{i}",
+                            "id": f"{bench}-{i}",
                             "src_lang": "en",
                             "tgt_lang": "bn",
-                            "source": str(row[src_col]),
-                            "target": str(row[tgt_col]),
+                            "source": src,
+                            "target": tgt,
                             "split": "test",
-                            "provenance": p.parent.name,
+                            "provenance": bench,
                             "license": "AI4Bharat terms",
+                            "domain": row.get("domain", None),
+                            "topic": row.get("topic", None),
                         },
                         ensure_ascii=False,
                     )

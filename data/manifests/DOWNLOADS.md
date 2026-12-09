@@ -6,7 +6,7 @@ _Updated: 2026-12-09_
 
 | Priority | Sources | Total archive size |
 |---|---:|---:|
-| P0 | 17 | 2.2 GB |
+| P0 | 17 | 1.9 GB |
 | P1 | 4 | 133.9 GB |
 | P2 | 2 | 7.8 GB |
 
@@ -14,9 +14,9 @@ _Updated: 2026-12-09_
 
 | ID | Name | Kind | Langs | Pairs | Archive | License | Tier | Priority | Status | Local |
 |---|---|---|---|---:|---:|---|---|---|---|---|
-| `flores_plus` | FLORES+ | eval | en, zh, ja, ko, bn | 1,012 | 365.0 MB | CC-BY-SA-4.0 | sharealike | P0 | blocked | `data/eval/flores` |
-| `in22_gen` | IN22-Gen | eval | en, bn | 1,024 | 7.7 MB | AI4Bharat terms (verify) | unknown | P0 | blocked | `data/eval/in22` |
-| `in22_conv` | IN22-Conv | eval | en, bn | 1,503 | 5.4 MB | AI4Bharat terms (verify) | unknown | P0 | blocked | `data/eval/in22` |
+| `flores_plus` | FLORES+ | eval | en, zh, ja, ko, bn | 1,012 | 4.8 MB | CC-BY-SA-4.0 | sharealike | P0 | downloaded | `data/eval/flores` |
+| `in22_gen` | IN22-Gen | eval | en, bn | 1,024 | 7.7 MB | AI4Bharat terms (verify) | unknown | P0 | downloaded | `data/eval/in22_gen` |
+| `in22_conv` | IN22-Conv | eval | en, bn | 1,503 | 5.4 MB | AI4Bharat terms (verify) | unknown | P0 | downloaded | `data/eval/in22_conv` |
 | `opus_alt` | ALT (Asian Language Treebank) | parallel | en, bn, ja, zh | 18,088 | 2.4 MB | CC-BY-4.0 | attribution | P0 | downloaded | `data/raw/opus/ALT` |
 | `opus_wikimatrix` | WikiMatrix en-bn | parallel | en, bn | 816,000 | 31.1 MB | CC-BY-SA-4.0 | sharealike | P0 | downloaded | `data/raw/opus/WikiMatrix-en-bn` |
 | `opus_opensubtitles` | OpenSubtitles en-bn | parallel | en, bn | 8,931,628 | 219.0 MB | unknown / source-dependent | unknown | P0 | downloaded | `data/raw/opus/OpenSubtitles-en-bn` |
@@ -32,7 +32,7 @@ _Updated: 2026-12-09_
 | `opus_ccmatrix` | CCMatrix en-bn | parallel | en, bn | 10,074,620 | 591.6 MB | unknown / web-mined | unknown | P1 | planned | `data/raw/opus/CCMatrix-en-bn` |
 | `opus_nllb` | NLLB mined en-bn | parallel | en, bn | 62,006,746 | 3.2 GB | CC-BY-NC (verify) | nc | P1 | planned | `data/raw/opus/NLLB-en-bn` |
 | `samanantar_bn` | Samanantar bn | parallel | en, bn | 8,604,580 | 1.2 GB | CC-BY-NC-4.0 | nc | P0 | downloaded | `data/raw/samanantar` |
-| `bpcc` | BPCC (Bharat Parallel Corpus Collection) | parallel | en, bn | 2,200,000 | 129.6 GB | CC0/CC-BY-4.0 packaging; source text varies | attribution | P1 | blocked | `data/raw/bpcc` |
+| `bpcc` | BPCC (Bharat Parallel Corpus Collection) | parallel | en, bn | 2,200,000 | 129.6 GB | CC0/CC-BY-4.0 packaging; source text varies | attribution | P1 | sampled | `data/raw/bpcc` |
 | `wikipedia_bn` | Bengali Wikipedia dump | monolingual | bn | — | 529.0 MB | CC-BY-SA-4.0 | sharealike | P1 | downloaded | `data/raw/mono/bnwiki` |
 | `culturax_bn` | CulturaX bn | monolingual | bn | — | 4.9 GB | mixed / check shard | unknown | P2 | planned | `data/raw/mono/culturax` |
 | `oscar_bn` | OSCAR 23.01 bn | monolingual | bn | — | 2.9 GB | CC-BY-4.0 (verify) | attribution | P2 | planned | `data/raw/mono/oscar` |
@@ -40,7 +40,7 @@ _Updated: 2026-12-09_
 
 ## Notes
 
-- **flores_plus** — HF gated auto — token + terms acceptance needed. dev 997 / devtest 1012.
+- **flores_plus** — Selected dev/devtest files for en/zh/ja/ko/bn (10 files). Full repo is 365 MB.
 - **in22_gen** — HF gated auto. En→Indic benchmark.
 - **in22_conv** — HF gated auto. Conversational benchmark.
 - **opus_alt** — bn/ja/zh present, ko absent. Some treebank subsets may be NC-SA.

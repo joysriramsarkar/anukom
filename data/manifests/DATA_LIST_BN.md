@@ -1,4 +1,4 @@
-# অনুকম — বড় ডেটার তালিকা
+﻿# অনুকম — বড় ডেটার তালিকা
 
 _হালনাগাদ: ৯ ডিসেম্বর ২০২৬_
 
@@ -24,15 +24,15 @@ _হালনাগাদ: ৯ ডিসেম্বর ২০২৬_
 | Anuvaad en–bn | parallel | ৭৪ MB | ৪২৪ MB | ✅ |
 | GlobalVoices, GNOME, KDE4, Ubuntu, QED, TED2020, Tatoeba | parallel | ~৪৩ MB | ~১২৬ MB | ✅ |
 
-**পরিষ্কার interim:** Samanantar ১.৫M জোড়া; OPUS ক্লিনিং চলছে।
+**পরিষ্কার interim:** Samanantar ১.৫M, BPCC ১,১৫,১৯৫, বাংলা Wikipedia ৩০ লাখ বাক্য; OPUS ক্লিনিং চলছে।
 
 ## ডাউনলোড বাকি (টোকেন/শর্ত দরকার)
 
 | ডেটাসেট | ধরন | আকার | কেন দরকার |
 |---|---|---:|---|
-| **BPCC en–bn** | parallel | ১৩০ GB (পুরো); en–bn স্যাম্পল ~১০–২০ GB | EN→BN উচ্চমানের মূল ভিত |
-| **FLORES+** | eval | ৩৬৫ MB | আন্তর্জাতিক benchmark |
-| **IN22-Gen/Conv** | eval | ~১৩ MB | En→Indic benchmark |
+| **BPCC en–bn** | parallel | ১৩০ GB (পুরো) | ✅ ১,১৫,১৯৫ জোড়া স্যাম্পল |
+| **FLORES+** | eval | ৩৬৫ MB | ✅ নির্বাচিত ১০ ফাইল |
+| **IN22-Gen/Conv** | eval | ~১৩ MB | ✅ ১,০২৪ + ১,৫০৩ |
 
 ## ঐচ্ছিক / বড় (পরে)
 

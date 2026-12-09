@@ -1,4 +1,4 @@
-version: 1
+﻿version: 1
 updated: '2026-12-09'
 storage:
   wsl_root: /home/joy/projects/onucom/data
@@ -19,12 +19,12 @@ sources:
   license: CC-BY-SA-4.0
   license_tier: sharealike
   priority: P0
-  size_mb: 365
+  size_mb: 4.8
   gated: auto
   hf_id: openlanguagedata/flores_plus
   local: data/eval/flores
-  status: blocked
-  notes: HF gated auto — token + terms acceptance needed. dev 997 / devtest 1012.
+  status: downloaded
+  notes: "Selected dev/devtest files for en/zh/ja/ko/bn (10 files). Full repo is 365 MB."
 - id: in22_gen
   name: IN22-Gen
   kind: eval
@@ -38,8 +38,8 @@ sources:
   size_mb: 7.7
   gated: auto
   hf_id: ai4bharat/IN22-Gen
-  local: data/eval/in22
-  status: blocked
+  local: data/eval/in22_gen
+  status: downloaded
   notes: HF gated auto. En→Indic benchmark.
 - id: in22_conv
   name: IN22-Conv
@@ -54,8 +54,8 @@ sources:
   size_mb: 5.4
   gated: auto
   hf_id: ai4bharat/IN22-Conv
-  local: data/eval/in22
-  status: blocked
+  local: data/eval/in22_conv
+  status: downloaded
   notes: HF gated auto. Conversational benchmark.
 - id: opus_alt
   name: ALT (Asian Language Treebank)
@@ -299,7 +299,7 @@ sources:
   gated: auto
   hf_id: ai4bharat/BPCC
   local: data/raw/bpcc
-  status: blocked
+  status: sampled
   notes: 132.7 GB total all languages; do NOT download whole. Stream/sample en-bn config only after token.
 - id: wikipedia_bn
   name: Bengali Wikipedia dump

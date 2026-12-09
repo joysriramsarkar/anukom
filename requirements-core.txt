@@ -1,6 +1,7 @@
 # Anukom core (CPU/data stage) — torch is installed separately from the CPU index.
-numpy<2.3
-pandas
+# Versions are pinned to the compatible set used by COMET 2.2.7 / transformers 4.x.
+numpy==2.2.6
+pandas==3.0.6
 pyarrow
 orjson
 tqdm
@@ -8,9 +9,9 @@ regex
 ftfy
 PyYAML
 rich
-datasets>=3.0
-huggingface_hub[hf_transfer]
-transformers>=4.46
+datasets==3.6.0
+huggingface_hub==0.36.2
+transformers==4.57.6
 accelerate
 sentencepiece
 sacrebleu
@@ -24,5 +25,5 @@ fastapi
 uvicorn[standard]
 pydantic
 gradio
-peft
-trl
+peft==0.22.0
+trl==1.19.0

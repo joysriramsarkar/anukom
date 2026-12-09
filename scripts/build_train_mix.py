@@ -38,10 +38,13 @@ def main() -> None:
     ap.add_argument("--max-per-corpus", type=int, default=2_000_000)
     ap.add_argument("--max-total", type=int, default=0)
     ap.add_argument("--dev-per-mille", type=int, default=20)
+    ap.add_argument("--include-mono", action="store_true", help="also read monolingual rows (skipped by default)")
     args = ap.parse_args()
 
     allowed = POLICIES[args.policy]
     files = sorted(f for f in ROOT.glob(args.glob) if f.stat().st_size > 0)
+    if not args.include_mono:
+        files = [f for f in files if "mono" not in f.parts]
     out_prefix = ROOT / args.out
     out_prefix.parent.mkdir(parents=True, exist_ok=True)
     train_path = out_prefix.with_name(out_prefix.name + "_train.jsonl")
@@ -62,6 +65,8 @@ def main() -> None:
             kept = 0
             print(f"\n{path}")
             for row in iter_jsonl(path):
+                if "source" not in row or "target" not in row:
+                    continue
                 tier = row.get("license_tier")
                 if tier not in allowed:
                     skipped_tier += 1

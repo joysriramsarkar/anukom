@@ -3,8 +3,9 @@
 > একটি ছোট, একক-কাজের বাংলা অনুবাদ AI।  
 > ইংরেজি, চীনা, জাপানি ও কোরিয়ান → সরল, প্রাঞ্জল, নির্ভুল বাংলা।
 
-**অবস্থা:** v0.1 — bootstrap (পরিবেশ + ডেটা সংগ্রহ)  
-**মাস্টারপ্ল্যান:** [`master-plan.md`](master-plan.md)
+**অবস্থা:** v0.1 — bootstrap + data v0 + baseline  
+**মাস্টারপ্ল্যান:** [`master-plan.md`](master-plan.md)  
+**বর্তমান অবস্থা:** [`reports/STATUS.md`](reports/STATUS.md)
 
 ## এই রিপোতে কী আছে
 
