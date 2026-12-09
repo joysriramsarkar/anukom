@@ -14,7 +14,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
 from anukom.data.dedup import pair_hash
 from anukom.data.io import iter_jsonl
-from anukom.data.normalize import word_count
+from anukom.data.normalize import length_ratio, word_count
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -47,7 +47,7 @@ def summarize(path: Path) -> dict:
         sw, tw = word_count(s), word_count(t)
         src_words.append(sw)
         tgt_words.append(tw)
-        ratios.append(tw / sw if sw else 0.0)
+        ratios.append(length_ratio(s, t, src_lang=row.get("src_lang")))
         domains[row.get("domain", "—")] += 1
         tiers[row.get("license_tier", "—")] += 1
         licenses[row.get("license", "—")] += 1

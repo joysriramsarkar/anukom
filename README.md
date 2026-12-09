@@ -17,7 +17,7 @@
 | `data/manifests/` | সব ডেটাসেটের তালিকা, লাইসেন্স, আকার, স্ট্যাটাস |
 | `data/raw/` … | আসল ডেটা (git-ignored) |
 | `eval/`, `reports/` | বেঞ্চমার্ক ও রিপোর্ট |
-| `docs/` | [সেটআপ](docs/SETUP.md), [স্টাইল গাইড](docs/style_guide.md), [অ্যানোটেশন স্পেক](docs/annotation_spec.md) |
+| `docs/` | [সেটআপ](docs/SETUP.md), [স্টাইল গাইড](docs/style_guide.md), [অ্যানোটেশন স্পেক](docs/annotation_spec.md), [ক্লাউড GPU](docs/CLOUD_GPU.md) |
 | `service/` | FastAPI + Gradio ডেমো (পরে) |
 
 ## দ্রুত শুরু
@@ -34,7 +34,14 @@ python scripts/catalog.py --markdown
 python scripts/download_eval.py --out data/eval
 
 # OPUS en–bn কর্পাস নামান
-python scripts/download_opus.py --out data/raw/opus --corpora alt,wikimatrix,ted2020,tatoeba
+python scripts/download_opus.py --priority P0 --keep-zip
+
+# Gated: FLORES+ / IN22 (hf auth login-এর পরে)
+bash scripts/download_gated.sh
+
+# CJK → বাংলা direct কর্পাস
+python scripts/download_opus_cjk.py
+python scripts/prepare_opus_cjk.py
 ```
 
 ## নীতি

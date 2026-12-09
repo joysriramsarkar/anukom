@@ -36,9 +36,11 @@
 | ভাষা | N | chrF++ | BLEU |
 |---|---:|---:|---:|
 | en | 1,012 | **45.85** | **15.16** |
-| zh | 200 | চলছে | — |
-| ja | 200 | অপেক্ষমাণ | — |
-| ko | 200 | অপেক্ষমাণ | — |
+| zh | 200 | **34.86** | **6.69** |
+| ja | 200 | **34.89** | **6.51** |
+| ko | 200 | **35.57** | **7.23** |
+
+বিস্তারিত: `reports/baseline_v0.md`। CJK-এ entity accuracy 78–90% — ফাইন-টিউনের বড় সুযোগ।
 
 ### কোড
 - নরমালাইজেশন, LID, entity/number check, dedup, decontamination — ১৪টি টেস্ট পাস।
@@ -48,7 +50,7 @@
 
 ## পরবর্তী
 
-1. zh/ja/ko baseline শেষ → `reports/baseline_v0.md`।
+1. চীনা/জাপানি/কোরিয়ান direct ডেটা ক্লিনিং শেষ → ৪-ভাষা `research_v1` মিক্স।
 2. Gold-4B annotation শুরু (প্রথম ২০০ জোড়া)।
 3. Cloud GPU বুকিং (A100 40/80GB) — MADLAD teacher ও synthetic data।
 4. প্রথম SFT/distillation রাউন্ড (mT5-580M)।

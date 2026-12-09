@@ -84,6 +84,17 @@ def word_count(text: str) -> int:
     return len(words(text))
 
 
+def char_count(text: str) -> int:
+    return len(re.sub(r"\s+", "", text))
+
+
+CJK_RE = regex.compile(r"[\p{Han}\p{Hiragana}\p{Katakana}\p{Hangul}]")
+
+
+def is_cjk(text: str) -> bool:
+    return bool(CJK_RE.search(text))
+
+
 def _script_counts(text: str) -> tuple[int, int]:
     # Bengali dependent vowels (matras) are marks, not letters; count the whole
     # script block and only exclude digits/punctuation.
@@ -104,7 +115,9 @@ def latin_ratio(text: str) -> float:
     return latin_chars / total if total else 0.0
 
 
-def length_ratio(src: str, tgt: str) -> float:
+def length_ratio(src: str, tgt: str, src_lang: str | None = None) -> float:
+    if src_lang in {"zh", "ja"}:
+        return char_count(tgt) / max(char_count(src), 1)
     sw, tw = word_count(src), word_count(tgt)
     if sw == 0:
         return 0.0

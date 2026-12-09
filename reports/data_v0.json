@@ -1,0 +1,69 @@
+[
+  {
+    "file": "data/processed/release_v0_train.jsonl",
+    "rows": 813648,
+    "empty": 0,
+    "duplicates": 0,
+    "src_words_mean": 15.1,
+    "tgt_words_mean": 12.8,
+    "src_words_p95": 34.0,
+    "tgt_words_p95": 29.0,
+    "ratio_p50": 0.85,
+    "ratio_p95": 1.33,
+    "domains": {
+      "mixed": 537959,
+      "encyclopedic": 221109,
+      "software": 33652,
+      "news": 16504,
+      "daily": 4011,
+      "education": 413
+    },
+    "license_tiers": {
+      "attribution": 558887,
+      "sharealike": 254761
+    },
+    "licenses": {
+      "CC-BY-4.0 (verify)": 537959,
+      "CC-BY-SA-4.0": 221109,
+      "GPL (verify)": 19128,
+      "CC-BY-4.0": 16504,
+      "GPL/LGPL (verify)": 14524
+    }
+  },
+  {
+    "file": "data/processed/research_v0_train.jsonl",
+    "rows": 6272489,
+    "empty": 0,
+    "duplicates": 0,
+    "src_words_mean": 10.5,
+    "tgt_words_mean": 9.0,
+    "src_words_p95": 31.0,
+    "tgt_words_p95": 28.0,
+    "ratio_p50": 0.88,
+    "ratio_p95": 1.33,
+    "domains": {
+      "web": 1960318,
+      "conversation": 1960267,
+      "mixed": 1949074,
+      "encyclopedic": 221095,
+      "news": 134749,
+      "software": 33177,
+      "speech": 9417,
+      "daily": 3981,
+      "education": 411
+    },
+    "license_tiers": {
+      "unknown": 4033499,
+      "nc": 1425863,
+      "attribution": 558855,
+      "sharealike": 254272
+    },
+    "licenses": {
+      "unknown / web-mined": 1960318,
+      "unknown / source-dependent": 1960267,
+      "CC-BY-NC-4.0": 1298201,
+      "CC-BY-4.0 (verify)": 537959,
+      "CC-BY-SA-4.0": 221095
+    }
+  }
+]

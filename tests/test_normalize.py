@@ -57,3 +57,8 @@ def test_filter_rejects_ratio():
     ok, reason = filter_pair("Hello.", "হ্যালো। " * 20, cfg=cfg)
     assert not ok
     assert reason in {"length_ratio_high", "too_many_words"}
+
+
+def test_filter_accepts_short_cjk_pair():
+    ok, reason = filter_pair("这是一个测试句子。", "এটি একটি পরীক্ষামূলক বাক্য।", src_lang="zh")
+    assert ok, reason
