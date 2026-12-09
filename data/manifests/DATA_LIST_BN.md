@@ -15,6 +15,7 @@ _হালনাগাদ: ৯ ডিসেম্বর ২০২৬_
 | ডেটাসেট | ধরন | আকার (আর্কাইভ) | লোকাল | স্ট্যাটাস |
 |---|---|---:|---:|---|
 | OPUS en–bn (১২ কর্পাস) | parallel | ~০.৬৩ GB | ~২.৮ GB extracted | ✅ |
+| OPUS zh/ja/ko–bn (২০ কর্পাস) | parallel | ~০.৫২ GB | ~২.৭ GB extracted | ✅ (৬.৪M cleaned) |
 | Samanantar bn | parallel | ১.২ GB | ১.২ GB | ✅ |
 | বাংলা Wikipedia dump | monolingual | ৫২৯ MB | ৫২৯ MB | ✅ |
 | ALT | parallel/eval | ২.৪ MB | ১১ MB | ✅ |
@@ -24,7 +25,7 @@ _হালনাগাদ: ৯ ডিসেম্বর ২০২৬_
 | Anuvaad en–bn | parallel | ৭৪ MB | ৪২৪ MB | ✅ |
 | GlobalVoices, GNOME, KDE4, Ubuntu, QED, TED2020, Tatoeba | parallel | ~৪৩ MB | ~১২৬ MB | ✅ |
 
-**পরিষ্কার interim:** OPUS ৬৪.০ লাখ, Samanantar ১৫ লাখ, BPCC ১,১৫,১৯৫, বাংলা Wikipedia ৩০ লাখ বাক্য।
+**পরিষ্কার interim:** OPUS en–bn ৬৪.০ লাখ, OPUS CJK ৬৪.০৭ লাখ, Samanantar ১৫ লাখ, BPCC ১,১৫,১৯৫, বাংলা Wikipedia ৩০ লাখ বাক্য।
 
 ## ডাউনলোড বাকি (টোকেন/শর্ত দরকার)
 

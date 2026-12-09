@@ -21,11 +21,11 @@
 
 ### ডেটা (পরিষ্কার)
 - **OPUS en–bn: ৬৪,০২,৫৪৭ জোড়া** (১২ কর্পাস)।
-- **OPUS zh/ja/ko–bn: ৮৭,১০,৬৭৫ জোড়া** (২০ কর্পাস); stricter quality filter চলছে।
+- **OPUS zh/ja/ko–bn: ৮৭,১০,৬৭৫ জোড়া** (২০ কর্পাস); stricter quality filter-এর পর **৬৪,০৭,১১১**।
 - Samanantar: ১৫,০০,০০০ জোড়া।
 - BPCC: ১,১৫,১৯৫ জোড়া।
 - বাংলা Wikipedia: ৩০,০০,০০০ বাক্য।
-- মোট interim: ~১.৮ কোটি rows।
+- মোট interim: ~১.৮ কোটি rows; ৪-ভাষা `research_v1` তৈরি হচ্ছে।
 
 ### ট্রেনিং মিক্স
 | মিক্স | Train | Dev | টিয়ার |
@@ -48,6 +48,12 @@
 - ডেটা ক্যাটালগ (২৩ উৎস), লাইসেন্স-টিয়ার, ডাউনলোড/ক্লিনিং/মিক্স স্ক্রিপ্ট।
 - `master-plan.md`-এ দুই-ট্র্যাক লাইসেন্স নীতি।
 - `docs/style_guide.md`, `docs/annotation_spec.md`, `train/train_seq2seq.py`।
+
+### AWS (blocked)
+- CLI login OK: account `935577987969`, region `ap-southeast-2`, role `AccountFullAccessRole`।
+- EC2/S3 এখনো সক্রিয় নয়: `OptInRequired` / `NotSignedUp`।
+- G-instance quota: on-demand 0, spot 0 vCPU।
+- প্রয়োজন: AWS account Paid Plan-এ upgrade + G quota 8 vCPU increase request।
 
 ## পরবর্তী
 
