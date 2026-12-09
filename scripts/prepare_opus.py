@@ -60,8 +60,15 @@ def load_licenses() -> dict[str, dict]:
         data = yaml.safe_load(f)
     out = {}
     for s in data["sources"]:
-        key = (s.get("name") or "").split(" (")[0]
-        out[key] = s
+        name = s.get("name") or ""
+        keys = {
+            name.split(" (")[0],
+            name.replace(" en-bn", "").split(" (")[0],
+            s.get("id", ""),
+        }
+        for key in keys:
+            if key:
+                out[key] = s
     return out
 
 
@@ -108,7 +115,14 @@ def main() -> None:
 
         reasons: Counter[str] = Counter()
         kept = 0
-        seen_src: set[str] = set()
+        seen_src: set[int] = set()
+
+        def src_key(text: str) -> int:
+            import hashlib
+
+            return int.from_bytes(
+                hashlib.blake2b(text.strip().casefold().encode("utf-8"), digest_size=8).digest(), "big"
+            )
 
         def rows():
             nonlocal kept
@@ -125,10 +139,11 @@ def main() -> None:
                         reasons[reason] += 1
                         continue
                     # Cheap within-corpus exact-source guard before the pair deduper.
-                    if src.casefold() in seen_src:
+                    key = src_key(src)
+                    if key in seen_src:
                         reasons["duplicate_source"] += 1
                         continue
-                    seen_src.add(src.casefold())
+                    seen_src.add(key)
                     kept += 1
                     if kept % 200_000 == 0:
                         print(f"  kept {kept:,}", flush=True)

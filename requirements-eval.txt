@@ -1,0 +1,5 @@
+# Evaluation / filtering stack (installed separately because COMET pins torch).
+unbabel-comet
+sentence-transformers
+optimum[onnxruntime]
+onnxruntime

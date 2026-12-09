@@ -1,0 +1,6 @@
+# Cloud GPU environment (A100 / 4090). Do not install on the 4 GB local GPU.
+--extra-index-url https://download.pytorch.org/whl/cu124
+torch
+bitsandbytes
+deepspeed
+flash-attn
