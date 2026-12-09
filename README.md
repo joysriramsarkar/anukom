@@ -17,6 +17,7 @@
 | `data/manifests/` | সব ডেটাসেটের তালিকা, লাইসেন্স, আকার, স্ট্যাটাস |
 | `data/raw/` … | আসল ডেটা (git-ignored) |
 | `eval/`, `reports/` | বেঞ্চমার্ক ও রিপোর্ট |
+| `docs/` | [সেটআপ](docs/SETUP.md), [স্টাইল গাইড](docs/style_guide.md), [অ্যানোটেশন স্পেক](docs/annotation_spec.md) |
 | `service/` | FastAPI + Gradio ডেমো (পরে) |
 
 ## দ্রুত শুরু
