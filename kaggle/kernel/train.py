@@ -76,6 +76,17 @@ def read_jsonl(path: Path) -> list[dict]:
     return rows
 
 
+def make_training_args(**kwargs):
+    """Drop arguments not supported by the installed transformers version."""
+    import inspect
+
+    allowed = set(inspect.signature(Seq2SeqTrainingArguments.__init__).parameters)
+    dropped = {k: v for k, v in kwargs.items() if k not in allowed}
+    if dropped:
+        print("dropped unsupported training args:", sorted(dropped))
+    return Seq2SeqTrainingArguments(**{k: v for k, v in kwargs.items() if k in allowed})
+
+
 class PairDataset(torch.utils.data.Dataset):
     def __init__(self, rows: list[dict], tok, max_len: int = MAX_LEN):
         self.items = []
@@ -125,14 +136,14 @@ def main() -> None:
     train_ds = PairDataset(train_rows, tok)
     collator = DataCollatorForSeq2Seq(tok, model=model, label_pad_token_id=-100, pad_to_multiple_of=8)
 
-    args = Seq2SeqTrainingArguments(
+    args = make_training_args(
         output_dir=str(WORK / "ckpt"),
         per_device_train_batch_size=1,
         gradient_accumulation_steps=16,
         learning_rate=1e-4,
         num_train_epochs=1,
         max_steps=3000,
-        warmup_ratio=0.03,
+        warmup_steps=100,
         weight_decay=0.01,
         logging_steps=50,
         save_steps=500,
@@ -154,7 +165,7 @@ def main() -> None:
         args=args,
         train_dataset=train_ds,
         data_collator=collator,
-        tokenizer=tok,
+        processing_class=tok,
     )
     trainer.train()
     trainer.save_model(str(OUT))
