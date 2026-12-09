@@ -41,6 +41,24 @@ from transformers import (
 )
 
 INPUT = Path("/kaggle/input/anukom-data-v1")
+
+
+def find_input() -> Path:
+    """Kaggle mounts datasets under /kaggle/input/<slug>; find the file robustly."""
+    candidates = [INPUT]
+    candidates += sorted(p for p in Path("/kaggle/input").glob("*") if p.is_dir())
+    for p in candidates:
+        if (p / "train_100k.jsonl").exists():
+            return p
+    hits = list(Path("/kaggle/input").rglob("train_100k.jsonl"))
+    if hits:
+        return hits[0].parent
+    print("input dirs:", [p.name for p in Path("/kaggle/input").iterdir()])
+    raise FileNotFoundError("train_100k.jsonl not found under /kaggle/input")
+
+
+INPUT = find_input()
+print("using input:", INPUT)
 WORK = Path("/kaggle/working")
 WORK.mkdir(parents=True, exist_ok=True)
 OUT = WORK / "anukom-base-v1"
