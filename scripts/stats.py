@@ -35,6 +35,7 @@ def summarize(path: Path) -> dict:
     domains: Counter[str] = Counter()
     tiers: Counter[str] = Counter()
     licenses: Counter[str] = Counter()
+    src_langs: Counter[str] = Counter()
     hashes: set[int] = set()
     dup = 0
     empty = 0
@@ -51,6 +52,7 @@ def summarize(path: Path) -> dict:
         domains[row.get("domain", "—")] += 1
         tiers[row.get("license_tier", "—")] += 1
         licenses[row.get("license", "—")] += 1
+        src_langs[row.get("src_lang", "—")] += 1
         h = pair_hash(s, t)
         if h in hashes:
             dup += 1
@@ -70,6 +72,7 @@ def summarize(path: Path) -> dict:
         "domains": dict(domains.most_common()),
         "license_tiers": dict(tiers.most_common()),
         "licenses": dict(licenses.most_common(5)),
+        "src_langs": dict(src_langs.most_common()),
     }
 
 
@@ -110,6 +113,9 @@ def main() -> None:
     lines += ["", "## Domains", ""]
     for r in rows:
         lines.append(f"- `{r['file']}`: " + ", ".join(f"{k}={v:,}" for k, v in r["domains"].items()))
+    lines += ["", "## Source languages", ""]
+    for r in rows:
+        lines.append(f"- `{r['file']}`: " + ", ".join(f"{k}={v:,}" for k, v in r["src_langs"].items()))
     lines += ["", "## Notes", "", "- Counts are from cleaned interim files; not yet the final training mix.",
               "- NC/unknown tiers must be filtered out of the Apache release mix."]
     (ROOT / args.out).write_text("\n".join(lines) + "\n", encoding="utf-8")
