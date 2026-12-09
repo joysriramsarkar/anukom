@@ -1,4 +1,4 @@
-# Anukom core (CPU/data stage) — torch is installed separately from the CPU index.
+﻿# Anukom core (CPU/data stage) — torch is installed separately from the CPU index.
 # Versions are pinned to the compatible set used by COMET 2.2.7 / transformers 4.x.
 numpy==2.2.6
 pandas==3.0.6
@@ -13,7 +13,8 @@ datasets==3.6.0
 huggingface_hub==0.36.2
 transformers==4.57.6
 accelerate
-sentencepiece
+sentencepiece==0.2.0
+protobuf==5.29.5
 sacrebleu
 sacremoses
 fasttext-wheel

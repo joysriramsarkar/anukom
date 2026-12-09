@@ -1,0 +1,19 @@
+# Teacher QLoRA — MADLAD-400-3B-MT (run on A100 40/80GB or 24GB with QLoRA)
+model: google/madlad400-3b-mt
+family: madlad
+method: qlora
+load_in_4bit: true
+lora_r: 64
+lora_alpha: 128
+lora_dropout: 0.05
+learning_rate: 1.0e-4
+epochs: 2
+batch_size: 2
+grad_accum: 16
+max_length: 512
+bf16: true
+gradient_checkpointing: true
+warmup_ratio: 0.03
+weight_decay: 0.01
+eval_steps: 500
+early_stopping_patience: 2

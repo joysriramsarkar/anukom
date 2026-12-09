@@ -1,0 +1,10 @@
+# Style DPO / CPO — run after style SFT
+model: checkpoints/anukom-base-style
+family: mt5
+beta: 0.1
+learning_rate: 5.0e-7
+epochs: 1
+batch_size: 2
+grad_accum: 8
+max_length: 512
+max_prompt_length: 256
