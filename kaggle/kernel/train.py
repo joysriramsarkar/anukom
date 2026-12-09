@@ -1,0 +1,168 @@
+"""Anukom Kaggle SFT — mT5-base + LoRA on a 100k balanced subset.
+
+Runs as a Kaggle script kernel (GPU T4). Outputs:
+  /kaggle/working/anukom-base-v1/   (adapter + tokenizer)
+  /kaggle/working/metrics.json
+  /kaggle/working/predictions.jsonl
+"""
+
+from __future__ import annotations
+
+import json
+import os
+import sys
+import time
+from pathlib import Path
+
+os.environ.setdefault("TOKENIZERS_PARALLELISM", "false")
+
+import sacrebleu
+import torch
+from peft import LoraConfig, get_peft_model
+from transformers import (
+    AutoModelForSeq2SeqLM,
+    AutoTokenizer,
+    DataCollatorForSeq2Seq,
+    Seq2SeqTrainer,
+    Seq2SeqTrainingArguments,
+)
+
+INPUT = Path("/kaggle/input/anukom-data-v1")
+WORK = Path("/kaggle/working")
+WORK.mkdir(parents=True, exist_ok=True)
+OUT = WORK / "anukom-base-v1"
+MAX_LEN = 256
+LANGS = {"en": "English", "zh": "Chinese", "ja": "Japanese", "ko": "Korean"}
+
+
+def read_jsonl(path: Path) -> list[dict]:
+    rows = []
+    with path.open(encoding="utf-8") as f:
+        for line in f:
+            line = line.strip()
+            if line:
+                rows.append(json.loads(line))
+    return rows
+
+
+class PairDataset(torch.utils.data.Dataset):
+    def __init__(self, rows: list[dict], tok, max_len: int = MAX_LEN):
+        self.items = []
+        for r in rows:
+            lang = r.get("src_lang", "en")
+            src = f"translate {LANGS.get(lang, 'English')} to Bengali: " + r["source"]
+            enc = tok(src, max_length=max_len, truncation=True)
+            labels = tok(r["target"], max_length=max_len, truncation=True)["input_ids"]
+            enc["labels"] = labels
+            self.items.append(enc)
+
+    def __len__(self) -> int:
+        return len(self.items)
+
+    def __getitem__(self, i: int) -> dict:
+        return self.items[i]
+
+
+def main() -> None:
+    t0 = time.time()
+    print("torch", torch.__version__, "cuda", torch.cuda.is_available())
+    if torch.cuda.is_available():
+        print("gpu", torch.cuda.get_device_name(0))
+
+    train_rows = read_jsonl(INPUT / "train_100k.jsonl")
+    print("train rows", len(train_rows))
+
+    tok = AutoTokenizer.from_pretrained("google/mt5-base")
+    model = AutoModelForSeq2SeqLM.from_pretrained("google/mt5-base", torch_dtype=torch.float16)
+    model.config.use_cache = False
+    model.gradient_checkpointing_enable()
+
+    model = get_peft_model(
+        model,
+        LoraConfig(
+            r=32,
+            lora_alpha=64,
+            lora_dropout=0.05,
+            target_modules=["q", "k", "v", "o", "wi_0", "wi_1", "wo"],
+            bias="none",
+            task_type="SEQ_2_SEQ_LM",
+        ),
+    )
+    model.enable_input_require_grads()
+    model.print_trainable_parameters()
+
+    train_ds = PairDataset(train_rows, tok)
+    collator = DataCollatorForSeq2Seq(tok, model=model, label_pad_token_id=-100, pad_to_multiple_of=8)
+
+    args = Seq2SeqTrainingArguments(
+        output_dir=str(WORK / "ckpt"),
+        per_device_train_batch_size=1,
+        gradient_accumulation_steps=16,
+        learning_rate=1e-4,
+        num_train_epochs=1,
+        max_steps=3000,
+        warmup_ratio=0.03,
+        weight_decay=0.01,
+        logging_steps=50,
+        save_steps=500,
+        save_total_limit=2,
+        eval_strategy="no",
+        predict_with_generate=True,
+        generation_max_length=MAX_LEN,
+        fp16=True,
+        bf16=False,
+        report_to="none",
+        gradient_checkpointing=True,
+        remove_unused_columns=False,
+        dataloader_num_workers=2,
+        lr_scheduler_type="cosine",
+    )
+
+    trainer = Seq2SeqTrainer(
+        model=model,
+        args=args,
+        train_dataset=train_ds,
+        data_collator=collator,
+        tokenizer=tok,
+    )
+    trainer.train()
+    trainer.save_model(str(OUT))
+    tok.save_pretrained(str(OUT))
+    print("saved", OUT)
+
+    model.eval()
+    metrics = {}
+    preds_all = []
+    for lang in ("en", "zh", "ja", "ko"):
+        path = INPUT / "eval" / f"flores_{lang}_200.jsonl"
+        if not path.exists():
+            continue
+        rows = read_jsonl(path)
+        preds = []
+        for i in range(0, len(rows), 4):
+            batch = rows[i : i + 4]
+            texts = [f"translate {LANGS[lang]} to Bengali: " + r["source"] for r in batch]
+            enc = tok(texts, return_tensors="pt", padding=True, truncation=True, max_length=MAX_LEN).to("cuda")
+            with torch.inference_mode():
+                gen = model.generate(
+                    **enc, max_new_tokens=MAX_LEN, num_beams=2,
+                    no_repeat_ngram_size=3,
+                )
+            preds.extend(tok.batch_decode(gen, skip_special_tokens=True))
+        refs = [r["target"] for r in rows]
+        chrf = sacrebleu.corpus_chrf(preds, [refs], word_order=2).score
+        bleu = sacrebleu.corpus_bleu(preds, [refs]).score
+        metrics[lang] = {"n": len(rows), "chrF++": chrf, "BLEU": bleu}
+        print(lang, metrics[lang])
+        for r, p in zip(rows, preds):
+            preds_all.append({**r, "pred": p})
+
+    (WORK / "metrics.json").write_text(json.dumps(metrics, ensure_ascii=False, indent=2), encoding="utf-8")
+    with (WORK / "predictions.jsonl").open("w", encoding="utf-8") as f:
+        for r in preds_all:
+            f.write(json.dumps(r, ensure_ascii=False) + "\n")
+    print("DONE", round(time.time() - t0, 1), "s", metrics)
+
+
+if __name__ == "__main__":
+    main()

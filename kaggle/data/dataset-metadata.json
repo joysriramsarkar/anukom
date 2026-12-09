@@ -1,0 +1,11 @@
+{
+  "title": "Anukom training data v1",
+  "id": "joysriramsarkar/anukom-data-v1",
+  "licenses": [
+    {
+      "name": "other"
+    }
+  ],
+  "isPrivate": true,
+  "description": "Anukom: balanced 100k en/zh/ja/ko->bn SFT subset + dev + FLORES eval slices."
+}
