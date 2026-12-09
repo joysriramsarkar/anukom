@@ -10,11 +10,24 @@ from __future__ import annotations
 
 import json
 import os
+import subprocess
 import sys
 import time
 from pathlib import Path
 
 os.environ.setdefault("TOKENIZERS_PARALLELISM", "false")
+
+
+def _ensure(module: str, spec: str | None = None) -> None:
+    try:
+        __import__(module)
+    except Exception:
+        subprocess.check_call([sys.executable, "-m", "pip", "install", "-q", spec or module])
+
+
+_ensure("peft", "peft==0.22.0")
+_ensure("sacrebleu", "sacrebleu")
+_ensure("sentencepiece", "sentencepiece")
 
 import sacrebleu
 import torch
