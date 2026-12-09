@@ -25,7 +25,9 @@
 - Samanantar: ১৫,০০,০০০ জোড়া।
 - BPCC: ১,১৫,১৯৫ জোড়া।
 - বাংলা Wikipedia: ৩০,০০,০০০ বাক্য।
-- মোট interim: ~১.৮ কোটি rows; ৪-ভাষা `research_v1` তৈরি হচ্ছে।
+- মোট interim: ~১.৮ কোটি rows; ৪-ভাষা `research_v1` ও `release_v1` তৈরি।
+- `research_v1` ভাষা-বিভাজন: en ৬২.৭২ লাখ, ja ১.৩৪ লাখ, ko ০.৮১ লাখ, zh ০.৭৭ লাখ।
+- CJK general ডেটা কম (~২.৯ লাখ); teacher-synthetic ডেটা দিয়ে বাড়াতে হবে।
 
 ### ট্রেনিং মিক্স
 | মিক্স | Train | Dev | টিয়ার |

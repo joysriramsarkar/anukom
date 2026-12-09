@@ -1,0 +1,81 @@
+[
+  {
+    "file": "data/processed/release_v1_train.jsonl",
+    "rows": 1088301,
+    "empty": 0,
+    "duplicates": 0,
+    "src_words_mean": 12.1,
+    "tgt_words_mean": 11.2,
+    "src_words_p95": 31.0,
+    "tgt_words_p95": 27.0,
+    "ratio_p50": 0.94,
+    "ratio_p95": 2.66,
+    "domains": {
+      "mixed": 715589,
+      "encyclopedic": 280674,
+      "software": 46038,
+      "news": 41576,
+      "daily": 4011,
+      "education": 413
+    },
+    "license_tiers": {
+      "attribution": 761589,
+      "sharealike": 326712
+    },
+    "licenses": {
+      "CC-BY-4.0 (verify)": 715589,
+      "CC-BY-SA-4.0": 280674,
+      "CC-BY-4.0": 41576,
+      "GPL (verify)": 31514,
+      "GPL/LGPL (verify)": 14524
+    },
+    "src_langs": {
+      "en": 813648,
+      "ja": 125794,
+      "zh": 76590,
+      "ko": 72269
+    }
+  },
+  {
+    "file": "data/processed/research_v1_train.jsonl",
+    "rows": 6564346,
+    "empty": 0,
+    "duplicates": 0,
+    "src_words_mean": 10.2,
+    "tgt_words_mean": 8.9,
+    "src_words_p95": 31.0,
+    "tgt_words_p95": 28.0,
+    "ratio_p50": 0.9,
+    "ratio_p95": 1.5,
+    "domains": {
+      "mixed": 2126577,
+      "web": 1960318,
+      "conversation": 1960267,
+      "encyclopedic": 280660,
+      "news": 159821,
+      "software": 45563,
+      "speech": 26748,
+      "daily": 3981,
+      "education": 411
+    },
+    "license_tiers": {
+      "unknown": 4033499,
+      "nc": 1443158,
+      "attribution": 761466,
+      "sharealike": 326223
+    },
+    "licenses": {
+      "unknown / web-mined": 1960318,
+      "unknown / source-dependent": 1960267,
+      "CC-BY-NC-4.0": 1298165,
+      "CC-BY-4.0 (verify)": 715498,
+      "CC-BY-SA-4.0": 280660
+    },
+    "src_langs": {
+      "en": 6272453,
+      "ja": 133830,
+      "ko": 80839,
+      "zh": 77224
+    }
+  }
+]

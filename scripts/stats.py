@@ -96,7 +96,7 @@ def main() -> None:
     (ROOT / args.json_out).write_text(json.dumps(rows, ensure_ascii=False, indent=2), encoding="utf-8")
 
     lines = [
-        "# Anukom — Data v0 snapshot",
+        "# Anukom — Data snapshot",
         "",
         f"Total rows: **{total:,}** across **{len(rows)}** files.",
         "",
