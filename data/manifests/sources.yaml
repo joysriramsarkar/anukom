@@ -293,7 +293,7 @@ sources:
   - bn
   pairs: 2200000
   license: CC0/CC-BY-4.0 packaging; source text varies
-  license_tier: attribution
+  license_tier: unknown
   priority: P1
   size_mb: 132702
   gated: auto

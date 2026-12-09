@@ -297,10 +297,10 @@ score = 0.55 × COMET-QE
 | টিয়ার | উদাহরণ | গবেষণা-মিক্স | Apache রিলিজ |
 |---|---|---|---|
 | `open` | নিজের Gold, CC0 | ✅ | ✅ |
-| `attribution` | BPCC, ALT, Tatoeba, CC-BY | ✅ | ✅ (attribution সহ) |
+| `attribution` | ALT, Tatoeba, CC-BY | ✅ | ✅ (attribution সহ) |
 | `sharealike` | Wikipedia, WikiMatrix, FLORES+ | ✅ | শুধু মডেল-ওজন; ডেটা পুনঃবিতরণে শর্ত |
 | `nc` | Samanantar, TED2020, GlobalVoices, NLLB | ✅ | ❌ |
-| `unknown` | OpenSubtitles, CCMatrix, CCAligned | ✅ | ❌ (legal review ছাড়া) |
+| `unknown` | BPCC, OpenSubtitles, CCMatrix, CCAligned | ✅ | ❌ (legal review ছাড়া) |
 
 **নিয়ম:** `data/interim`-এ সব টিয়ার থাকতে পারে; কিন্তু `data/processed/release/` শুধু `open + attribution (+ sharealike নীতি মেনে)` থেকে তৈরি হবে। দুই মিক্স আলাদা ফাইলে, আলাদা hash-এ। রিলিজ-মডেলের model card-এ কোন টিয়ার বাদ দেওয়া হয়েছে তা স্পষ্ট থাকবে।
 

@@ -49,7 +49,7 @@ _হালনাগাদ: ৯ ডিসেম্বর ২০২৬_
 - `open` / `attribution` → Apache রিলিজে ব্যবহারযোগ্য।
 - `sharealike` → মডেল-ওজনে ব্যবহার; ডেটা পুনঃবিতরণে শর্ত।
 - `nc` (Samanantar, TED2020, GlobalVoices, NLLB) → শুধু গবেষণা-মিক্স।
-- `unknown` (OpenSubtitles, CCMatrix, CCAligned) → legal review ছাড়া রিলিজে নয়।
+- `unknown` (BPCC, OpenSubtitles, CCMatrix, CCAligned) → legal review ছাড়া রিলিজে নয়।
 
 পূর্ণ মেশিন-রিডেবল তালিকা: [`sources.yaml`](sources.yaml)।  
 মানব-পাঠযোগ্য অটো-টেবিল: [`DOWNLOADS.md`](DOWNLOADS.md)।
