@@ -18,14 +18,39 @@ from pathlib import Path
 os.environ.setdefault("TOKENIZERS_PARALLELISM", "false")
 
 
-def _ensure(module: str, spec: str | None = None) -> None:
+def _ensure(module: str, spec: str | None = None, want_version: str | None = None) -> None:
+    """Install ``spec`` when the module is missing or the wrong version."""
     try:
-        __import__(module)
+        mod = __import__(module)
+        if want_version is None:
+            return
+        if str(getattr(mod, "__version__", "")).split("+")[0] == want_version:
+            return
+        print(f"{module} has version {getattr(mod, '__version__', '?')}, want {want_version}")
     except Exception:
-        subprocess.check_call([sys.executable, "-m", "pip", "install", "-q", spec or module])
+        pass
+    subprocess.check_call([sys.executable, "-m", "pip", "install", "-q", spec or module])
 
 
-_ensure("peft", "peft==0.22.0")
+def _drop_incompatible_torchao() -> None:
+    """Kaggle ships torchao 0.10, which peft refuses to work with (hard ImportError)."""
+    try:
+        from importlib.metadata import version
+
+        v = version("torchao")
+    except Exception:
+        return
+    try:
+        major, minor = (int(x) for x in v.split(".")[:2])
+    except ValueError:
+        return
+    if (major, minor) < (0, 16):
+        print(f"removing incompatible torchao {v}")
+        subprocess.check_call([sys.executable, "-m", "pip", "uninstall", "-y", "-q", "torchao"])
+
+
+_drop_incompatible_torchao()
+_ensure("peft", "peft==0.22.0", want_version="0.22.0")
 _ensure("sacrebleu", "sacrebleu")
 _ensure("sentencepiece", "sentencepiece")
 
