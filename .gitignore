@@ -47,3 +47,7 @@ Thumbs.db
 *.swp
 .vscode/
 .idea/
+
+# Kaggle downloads / notebook artefacts
+kaggle/output/
+*.html
