@@ -38,6 +38,7 @@ from transformers import (
     DataCollatorForSeq2Seq,
     Seq2SeqTrainer,
     Seq2SeqTrainingArguments,
+    TrainerCallback,
 )
 
 INPUT = Path("/kaggle/input/anukom-data-v1")
@@ -105,6 +106,19 @@ class PairDataset(torch.utils.data.Dataset):
         return self.items[i]
 
 
+class NaNGuard(TrainerCallback):
+    """Stop before a NaN adapter is saved."""
+
+    def on_step_end(self, args, state, control, model=None, **kwargs):
+        if model is None or state.global_step % 50 != 0:
+            return
+        for name, p in model.named_parameters():
+            if p.requires_grad and torch.isnan(p).any():
+                print(f"NaN detected at step {state.global_step}: {name}")
+                control.should_training_stop = True
+                return
+
+
 def main() -> None:
     t0 = time.time()
     print("torch", torch.__version__, "cuda", torch.cuda.is_available())
@@ -115,7 +129,7 @@ def main() -> None:
     print("train rows", len(train_rows))
 
     tok = AutoTokenizer.from_pretrained("google/mt5-base")
-    model = AutoModelForSeq2SeqLM.from_pretrained("google/mt5-base", torch_dtype=torch.float16)
+    model = AutoModelForSeq2SeqLM.from_pretrained("google/mt5-base", torch_dtype=torch.float32)
     model.config.use_cache = False
     model.gradient_checkpointing_enable()
 
@@ -140,13 +154,13 @@ def main() -> None:
         output_dir=str(WORK / "ckpt"),
         per_device_train_batch_size=1,
         gradient_accumulation_steps=16,
-        learning_rate=1e-4,
+        learning_rate=5e-5,
         num_train_epochs=1,
-        max_steps=3000,
-        warmup_steps=100,
+        max_steps=2000,
+        warmup_steps=200,
         weight_decay=0.01,
-        logging_steps=50,
-        save_steps=500,
+        logging_steps=25,
+        save_steps=250,
         save_total_limit=2,
         eval_strategy="no",
         predict_with_generate=True,
@@ -166,8 +180,12 @@ def main() -> None:
         train_dataset=train_ds,
         data_collator=collator,
         processing_class=tok,
+        callbacks=[NaNGuard()],
     )
     trainer.train()
+    bad = [n for n, p in model.named_parameters() if p.requires_grad and torch.isnan(p).any()]
+    if bad:
+        raise RuntimeError(f"NaN adapter weights ({len(bad)} tensors); not saving. {bad[:5]}")
     trainer.save_model(str(OUT))
     tok.save_pretrained(str(OUT))
     print("saved", OUT)
