@@ -182,7 +182,36 @@ def main() -> None:
         processing_class=tok,
         callbacks=[NaNGuard()],
     )
-    trainer.train()
+    def find_resume() -> Path | None:
+        """Resume from the newest checkpoint in /kaggle/working/ckpt, if any."""
+        root = WORK / "ckpt"
+        if not root.exists():
+            return None
+        found: list[tuple[int, Path]] = []
+        for p in root.glob("checkpoint-*"):
+            try:
+                found.append((int(p.name.split("-")[-1]), p))
+            except ValueError:
+                continue
+        if not found:
+            return None
+        step, path = max(found)
+        if not (path / "trainer_state.json").exists():
+            return None
+        print(f"resume candidate: step {step} at {path}")
+        return path
+
+    resume = find_resume()
+    if resume is not None:
+        print("resuming from", resume)
+        try:
+            trainer.train(resume_from_checkpoint=str(resume))
+        except Exception as exc:  # noqa: BLE001
+            print("resume failed, starting fresh:", repr(exc))
+            trainer.train()
+    else:
+        print("no checkpoint found, training from scratch")
+        trainer.train()
     bad = [n for n, p in model.named_parameters() if p.requires_grad and torch.isnan(p).any()]
     if bad:
         raise RuntimeError(f"NaN adapter weights ({len(bad)} tensors); not saving. {bad[:5]}")
