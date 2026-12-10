@@ -55,7 +55,7 @@
 - `docs/style_guide.md`, `docs/annotation_spec.md`, `train/train_seq2seq.py`।
 
 ### AWS (blocked)
-- CLI login OK: account `935577987969`, region `ap-southeast-2`, role `AccountFullAccessRole`।
+- CLI login OK: (account id omitted), region `ap-southeast-2`, role `AccountFullAccessRole`।
 - EC2/S3 এখনো সক্রিয় নয়: `OptInRequired` / `NotSignedUp`।
 - G-instance quota: on-demand 0, spot 0 vCPU।
 - প্রয়োজন: AWS account Paid Plan-এ upgrade + G quota 8 vCPU increase request।
