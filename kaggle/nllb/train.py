@@ -254,6 +254,9 @@ def main() -> None:
     print("saved", OUT)
 
     model.eval()
+    # A leftover max_length in generation_config conflicts with max_new_tokens and
+    # makes beam search return empty strings for many batches.
+    model.generation_config.max_length = None
     metrics = {}
     preds_all = []
     for lang, code in SRC_CODE.items():
@@ -277,7 +280,7 @@ def main() -> None:
                     **enc,
                     forced_bos_token_id=ben_id,
                     max_new_tokens=MAX_LEN,
-                    num_beams=2,
+                    num_beams=4,
                 )
             preds.extend(tok.batch_decode(gen, skip_special_tokens=True))
         refs = [r["target"] for r in rows]
