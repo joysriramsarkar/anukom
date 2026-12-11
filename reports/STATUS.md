@@ -11,6 +11,13 @@
   কারণ মডেল মাত্র **০.৬৪ epoch** (৬৪k উদাহরণ) দেখেছে; বাংলা লিখতে শিখেছে, অনুবাদ নয়।
 - বিস্তারিত: [`reports/sft_v1_kaggle.md`](sft_v1_kaggle.md)।
 
+## NLLB-600M LoRA (research track)
+
+- ১,৫০০ স্টেপ (৪৮k উদাহরণ), lr 2e-5 → locale-এ **zero-shot-এর চেয়ে খারাপ**।
+- Kaggle-এর ২৪.৮৭ chrF++ **অবৈধ** (generation bug — অর্ধেক prediction ফাঁকা)।
+- লোকাল ১০০-বাক্য en-এ: zero-shot **47.03** বনাম LoRA **42.70** → সত্যিই degradation।
+- বিস্তারিত: [`reports/nllb_v1.md`](nllb_v1.md)।
+
 ## সম্পন্ন
 
 ### পরিবেশ
