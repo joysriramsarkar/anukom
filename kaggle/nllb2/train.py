@@ -184,7 +184,7 @@ def main() -> None:
         model,
         LoraConfig(
             r=32,
-            lora_alpha=64,
+            lora_alpha=32,
             lora_dropout=0.05,
             target_modules=["q_proj", "k_proj", "v_proj", "out_proj", "fc1", "fc2"],
             bias="none",
