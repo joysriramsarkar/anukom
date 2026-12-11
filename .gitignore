@@ -50,4 +50,6 @@ Thumbs.db
 
 # Kaggle downloads / notebook artefacts
 kaggle/output/
+kaggle/output-nllb/
+kaggle/ckpt-dataset/
 *.html

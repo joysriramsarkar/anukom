@@ -181,7 +181,7 @@ def main() -> None:
         gradient_accumulation_steps=16,
         learning_rate=5e-5,
         num_train_epochs=1,
-        max_steps=2000,
+        max_steps=3200,
         warmup_steps=200,
         weight_decay=0.01,
         logging_steps=25,
@@ -208,16 +208,20 @@ def main() -> None:
         callbacks=[NaNGuard()],
     )
     def find_resume() -> Path | None:
-        """Resume from the newest checkpoint in /kaggle/working/ckpt, if any."""
-        root = WORK / "ckpt"
-        if not root.exists():
-            return None
+        """Resume from the newest checkpoint, first in working then in attached datasets."""
+        roots = [WORK / "ckpt"]
+        input_root = Path("/kaggle/input")
+        if input_root.exists():
+            roots += sorted(p for p in input_root.glob("*") if p.is_dir())
         found: list[tuple[int, Path]] = []
-        for p in root.glob("checkpoint-*"):
-            try:
-                found.append((int(p.name.split("-")[-1]), p))
-            except ValueError:
-                continue
+        for root in roots:
+            for p in root.glob("checkpoint-*"):
+                try:
+                    found.append((int(p.name.split("-")[-1]), p))
+                except ValueError:
+                    continue
+            if found:
+                break
         if not found:
             return None
         step, path = max(found)
