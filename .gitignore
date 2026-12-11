@@ -51,5 +51,7 @@ Thumbs.db
 # Kaggle downloads / notebook artefacts
 kaggle/output/
 kaggle/output-nllb/
+kaggle/output-nllb2/
 kaggle/ckpt-dataset/
+.anukom_state/
 *.html

@@ -1,0 +1,15 @@
+{
+  "id": "joysriramsarkar/anukom-nllb-lora-v2",
+  "title": "anukom nllb lora v2",
+  "code_file": "train.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": ["joysriramsarkar/anukom-data-v1"],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}
