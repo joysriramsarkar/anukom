@@ -6,7 +6,7 @@
 ## সর্বশেষ (১৩ ডিসেম্বর)
 
 - **খ-২ (NLLB v2)** COMPLETE; Kaggle metric **বাতিল** (১৯২-টোকেন repetition loop)। লোকাল en-100 eval: zero-shot **47.03** বনাম v2 **46.62** — v1-এর (42.70) চেয়ে অনেক ভালো, zero-shot-এর সমান। রেসিপি সফল; adapter research-এ রাখা যায়। বিস্তারিত: [`reports/nllb_v2.md`](nllb_v2.md)।
-- **ক (mT5 resume)** `joysriramsarkar/anukom-train-v1` **version 10 push**, status **QUEUED** — `checkpoint-2000` → `max_steps=3200`, ~৬.৭ ঘণ্টা।
+- **ক (mT5 resume)** প্রথম চেষ্টায় (`anukom-train-v1` v10) resume ব্যর্থ হয়েছিল — checkpoint dataset-এ ফাইল flat root-এ ছিল, কোড শুধু `checkpoint-*` সাবফোল্ডার খুঁজছিল, তাই scratch থেকে চলছিল। `find_resume()` ঠিক করে নতুন kernel **`anukom-train-v2`** push করা হয়েছে — log-এ নিশ্চিত `resuming from …/anukom-ckpt-2000` (step 2000 → 3200, বাকি 1200 step ~6.3 ঘণ্টা)। পুরোনো v1 fresh রানটি redundant, উপেক্ষা করা হচ্ছে।
 
 ## SFT v1 (mT5)
 

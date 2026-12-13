@@ -72,4 +72,4 @@ v2 v1-এর চেয়ে **+৩.৯ chrF++** উন্নত, এবং zero
 
 ## পাশাপাশি (Apache track)
 
-- mT5 continuation (`joysriramsarkar/anukom-train-v1`) **version 10 push করা হয়েছে**, статуস QUEUED — `checkpoint-2000` থেকে `max_steps=3200` resume, ~৬.৭ ঘণ্টা।
+- mT5 continuation-এ প্রথমে resume ব্যর্থ হয়েছিল (flat checkpoint dataset layout vs `checkpoint-*` glob) — `anukom-train-v1` v10 scratch থেকে চলছিল। `find_resume()` ঠিক করে **`anukom-train-v2`** push করা হয়েছে; log-এ `resuming from …/anukom-ckpt-2000` নিশ্চিত (step 2000 → 3200)।

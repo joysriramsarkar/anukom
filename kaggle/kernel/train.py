@@ -208,25 +208,27 @@ def main() -> None:
         callbacks=[NaNGuard()],
     )
     def find_resume() -> Path | None:
-        """Resume from the newest checkpoint, first in working then in attached datasets."""
-        roots = [WORK / "ckpt"]
-        input_root = Path("/kaggle/input")
-        if input_root.exists():
-            roots += sorted(p for p in input_root.glob("*") if p.is_dir())
+        """Resume from the newest checkpoint, first in working then in attached datasets.
+
+        Handles both layouts: checkpoint files in a checkpoint-* subdirectory, or
+        stored flat at a dataset root (trainer_state.json at the root). The step is
+        read from trainer_state.json so flat layouts work too.
+        """
+        roots = [WORK / "ckpt", Path("/kaggle/input")]
         found: list[tuple[int, Path]] = []
         for root in roots:
-            for p in root.glob("checkpoint-*"):
+            if not root.exists():
+                continue
+            for state_path in root.rglob("trainer_state.json"):
+                path = state_path.parent
                 try:
-                    found.append((int(p.name.split("-")[-1]), p))
-                except ValueError:
+                    step = int(json.loads(state_path.read_text(encoding="utf-8")).get("global_step", 0))
+                except Exception:
                     continue
-            if found:
-                break
+                found.append((step, path))
         if not found:
             return None
         step, path = max(found)
-        if not (path / "trainer_state.json").exists():
-            return None
         print(f"resume candidate: step {step} at {path}")
         return path
 
