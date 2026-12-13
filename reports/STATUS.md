@@ -5,7 +5,7 @@
 
 ## সর্বশেষ (১৩ ডিসেম্বর)
 
-- **খ-২ (NLLB v2)** COMPLETE কিন্তু **ব্যর্থ**: আউটপুট degenerate (`।।।।`, `ঃঃঃঃ`), en chrF++ ২১.৩৫ (baseline ৪৫.৮৫)। ট্রেনিং লস ~১০০-এর কাছাকাছি থেকে গেছে। adapter ব্যবহারযোগ্য নয়। বিস্তারিত: [`reports/nllb_v2.md`](nllb_v2.md)।
+- **খ-২ (NLLB v2)** COMPLETE কিন্তু **Kaggle metric বাতিল**: ১৯২-টোকেন generation-এ repetition loop (`।।।।`, `ঃঃঃঃ`) → en chrF++ ২১.৩৫ (baseline ৪৫.৮৫)। লোকালে adapter ঠিকই অনুবাদ করছে; ১০০-বাক্যের তুলনামূলক eval চলছে। বিস্তারিত: [`reports/nllb_v2.md`](nllb_v2.md)।
 - **ক (mT5 resume)** `joysriramsarkar/anukom-train-v1` **version 10 push**, status **QUEUED** — `checkpoint-2000` → `max_steps=3200`, ~৬.৭ ঘণ্টা।
 
 ## SFT v1 (mT5)

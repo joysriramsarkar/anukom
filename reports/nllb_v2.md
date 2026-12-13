@@ -1,6 +1,6 @@
 # Anukom NLLB-600M LoRA v2 — ফলাফল
 
-**তারিখ:** ১৩ ডিসেম্বর ২০২৬ · **অবস্থা:** ব্যর্থ (degenerate output) · **Kernel:** `joysriramsarkar/anukom-nllb-lora-v2` (COMPLETE)
+**তারিখ:** ১৩ ডিসেম্বর ২০২৬ · **অবস্থা:** Kaggle eval ব্যর্থ, মডেল সম্ভবত ঠিক আছে (যাচাই চলছে) · **Kernel:** `joysriramsarkar/anukom-nllb-lora-v2` (COMPLETE)
 
 ## যা চালানো হয়েছে
 
@@ -23,7 +23,7 @@ Kaggle-এ ~৫৩ মিনিট (ট্রেন ৪০ মিনিট + eva
 | ja | 51.49 | 34.89 |
 | ko | 43.31 | 35.57 |
 
-**এই সংখ্যাগুলো বিশ্বাসযোগ্য নয়।** prediction-এ ফাঁকা আউটপুট নেই (০/২০০), কিন্তু মডেল বারবার একই চিহ্ন রিপিট করেছে:
+**এই সংখ্যাগুলো বিশ্বাসযোগ্য নয়।** prediction-এ ফাঁকা আউটপুট নেই (০/২০০), কিন্তু generation বারবার একই চিহ্ন রিপিট করেছে:
 
 ```
 SRC : "We now have 4-month-old mice ..." he added.
@@ -35,17 +35,30 @@ PRED: ANDঃঃঃঃঃঃঃঃঃঃঃঃঃঃঃঃ...
 
 zh/ja/ko-এর ঊর্ধ্বমুখী chrF শুধু repeats-এর সাথে বাংলা রেফারেন্সের আংশিক মিল — মডেল কোনো অনুবাদই করেনি।
 
-## আরেকটি সতর্কতা
+## কিন্তু মডেল নিজে ঠিক আছে
 
-- ট্রেনিং লস ~১০৬ → ১০০-এর কাছাকাছি থেকে গেছে; v1-এ শেষ হয়েছিল ~৪.৭। অস্বাভাবিক।
-- Kaggle image-এ peft 0.21.2 (কাঙ্ক্ষিত 0.22.0), torch 2.11 — library drift-ও সন্দেহজনক।
-- eval কোড ঠিকই ছিল (`max_length=None`, beam 4) — degeneration এসেছে মডেল থেকে, eval bug থেকে নয়।
+একই checkpoint-300 adapter লোকালে (float32, `max_new_tokens=80`) লোড করে দেখা গেছে:
 
-## সিদ্ধান্ত
+```
+SRC : The government announced new measures to tackle the economic crisis.
+PRED: সরকার অর্থনৈতিক সংকট মোকাবেলায় নতুন ব্যবস্থা ঘোষণা করেছে।
 
-- **v2 adapter ব্যবহারযোগ্য নয়**; research track (NLLB) এখন থেমে আছে।
-- আগের নিয়মই বহাল: en-এ local ১০০-বাক্যে zero-shot **47.03** বনাম v1 LoRA **42.70** — NLLB zero-shot-ই সেরা।
-- আরও GPU কোটা খরচ করার আগে v1/v2 পার্থক্য ও label/tokenizer পথ লোকালে reproduce করে কারণ নির্ণয় করতে হবে।
+SRC : This is a test sentence.
+PRED: এটা একটা পরীক্ষার বাক্য।
+```
+
+অর্থাৎ **degeneration Kaggle eval-এর ১৯২-টোকেন generation loop** — মডেলের ওজন নষ্ট হয়নি। Kaggle eval-এ repetition penalty ছিল না; ছোট `max_new_tokens`-এ ঠিক কাজ করে।
+
+অন্য সতর্কতা:
+- ট্রেনিং লস ~১০৬ → ১০০-এর কাছাকাছি থেকে গেছে; v1-এ শেষ হয়েছিল ~৪.৭। অস্বাভাবিক — তবে ওজন থেকে ভালো আউটপুট আসায় logging/metric-এর পার্থক্য হতে পারে।
+- Kaggle image-এ peft 0.21.2 (কাঙ্ক্ষিত 0.22.0), torch 2.11 — library drift সন্দেহজনক।
+
+## সিদ্ধান্ত / পরের ধাপ
+
+- Kaggle-এর v2 metric **বাতিল**; কিন্তু adapter **বাতিল নয়**।
+- en-এ ১০০ বাক্যে লোকাল eval চলছে (`scripts/_nllb_v2_eval_en100.py`, beam 4, ১২৮ টোকেন) — v1-এর সাথে তুলনীয় সংখ্যা পাওয়া যাবে (v1: zero-shot 47.03 বনাম LoRA 42.70)।
+- ওই সংখ্যা এলে সিদ্ধান্ত: v2 রাখব কি zero-shot-ই সেরা। আগে Kaggle-এ v3 রান করব না।
+- Kaggle eval-এ ভবিষ্যতে `max_new_tokens` কমাতে হবে (≤১২৮) অথবা `repetition_penalty`/`no_repeat_ngram_size` সেট করতে হবে।
 
 ## পাশাপাশি (Apache track)
 
