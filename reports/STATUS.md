@@ -1,9 +1,14 @@
 # Anukom — বর্তমান অবস্থা
 
-**তারিখ:** ১১ ডিসেম্বর ২০২৬  
-**ফেজ:** P1 — প্রথম SFT রাউন্ড শেষ (mT5-base LoRA)
+**তারিখ:** ১৩ ডিসেম্বর ২০২৬  
+**ফেজ:** P1 — mT5 continuation (Apache track) চলছে; NLLB research track থেমে আছে
 
-## সর্বশেষ (SFT v1)
+## সর্বশেষ (১৩ ডিসেম্বর)
+
+- **খ-২ (NLLB v2)** COMPLETE কিন্তু **ব্যর্থ**: আউটপুট degenerate (`।।।।`, `ঃঃঃঃ`), en chrF++ ২১.৩৫ (baseline ৪৫.৮৫)। ট্রেনিং লস ~১০০-এর কাছাকাছি থেকে গেছে। adapter ব্যবহারযোগ্য নয়। বিস্তারিত: [`reports/nllb_v2.md`](nllb_v2.md)।
+- **ক (mT5 resume)** `joysriramsarkar/anukom-train-v1` **version 10 push**, status **QUEUED** — `checkpoint-2000` → `max_steps=3200`, ~৬.৭ ঘণ্টা।
+
+## SFT v1 (mT5)
 
 - Kaggle T4 ×2-এ ২০০০ স্টেপ, ১১.২ ঘণ্টা, CE ২৪.৩ → **৪.৭**, adapter NaN-মুক্ত।
 - FLORES devtest (২০০/ভাষা): chrF++ **en ১২.২৫ / zh ১০.৯৬ / ja ১০.৬১ / ko ১১.৭০**।
