@@ -5,7 +5,7 @@
 
 ## সর্বশেষ (১৩ ডিসেম্বর)
 
-- **খ-২ (NLLB v2)** COMPLETE কিন্তু **Kaggle metric বাতিল**: ১৯২-টোকেন generation-এ repetition loop (`।।।।`, `ঃঃঃঃ`) → en chrF++ ২১.৩৫ (baseline ৪৫.৮৫)। লোকালে adapter ঠিকই অনুবাদ করছে; ১০০-বাক্যের তুলনামূলক eval চলছে। বিস্তারিত: [`reports/nllb_v2.md`](nllb_v2.md)।
+- **খ-২ (NLLB v2)** COMPLETE; Kaggle metric **বাতিল** (১৯২-টোকেন repetition loop)। লোকাল en-100 eval: zero-shot **47.03** বনাম v2 **46.62** — v1-এর (42.70) চেয়ে অনেক ভালো, zero-shot-এর সমান। রেসিপি সফল; adapter research-এ রাখা যায়। বিস্তারিত: [`reports/nllb_v2.md`](nllb_v2.md)।
 - **ক (mT5 resume)** `joysriramsarkar/anukom-train-v1` **version 10 push**, status **QUEUED** — `checkpoint-2000` → `max_steps=3200`, ~৬.৭ ঘণ্টা।
 
 ## SFT v1 (mT5)
