@@ -34,15 +34,15 @@ LANG_CHOICES = [
 ]
 
 EXAMPLES = [
-    ["The government announced new measures to tackle the economic crisis.", "auto"],
-    ["This feature is currently available only in selected regions.", "auto"],
-    ["Please review the warnings carefully before using this product.", "auto"],
-    ["该功能目前仅对部分地区开放。", "auto"],
-    ["付款完成后，我们会向您发送确认邮件。", "auto"],
-    ["ご利用前に必ず注意事項をご確認ください。", "auto"],
-    ["お支払いが完了すると、確認メールをお送りします。", "auto"],
-    ["결제가 완료되면 확인 이메일을 보내드립니다.", "auto"],
-    ["이 기능은 현재 일부 지역에서만 사용할 수 있습니다.", "auto"],
+    ["The government announced new measures to tackle the economic crisis.", "auto", ""],
+    ["This feature is currently available only in selected regions.", "auto", ""],
+    ["Please review the warnings carefully before using this product.", "auto", ""],
+    ["该功能目前仅对部分地区开放。", "auto", ""],
+    ["付款完成后，我们会向您发送确认邮件。", "auto", ""],
+    ["ご利用前に必ず注意事項をご確認ください。", "auto", ""],
+    ["お支払いが完了すると、確認メールをお送りします。", "auto", ""],
+    ["결제가 완료되면 확인 이메일을 보내드립니다.", "auto", ""],
+    ["이 기능은 현재 일부 지역에서만 사용할 수 있습니다.", "auto", ""],
 ]
 
 
@@ -136,7 +136,7 @@ def build_demo() -> gr.Blocks:
                 meta = gr.Textbox(label="Info", lines=2, interactive=False)
                 status = gr.Textbox(label="Status", lines=1, interactive=False)
 
-        gr.Examples(examples=EXAMPLES, inputs=[inp, src_lang], label="Examples")
+        gr.Examples(examples=EXAMPLES, inputs=[inp, src_lang, replacements], label="Examples")
 
         btn.click(fn=translate, inputs=[inp, src_lang, replacements], outputs=[out, meta, status])
         inp.submit(fn=translate, inputs=[inp, src_lang, replacements], outputs=[out, meta, status])
