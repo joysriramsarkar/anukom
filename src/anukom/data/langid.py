@@ -27,6 +27,17 @@ class LangId:
         text = " ".join(text.split())
         if not text:
             return "unknown", 0.0
-        labels, scores = self.model.predict(text.replace("\n", " "), k=1)
-        raw = labels[0].replace("__label__", "")
-        return LABEL_MAP.get(raw, raw), float(scores[0])
+        line = text.replace("\n", " ")
+        try:
+            labels, scores = self.model.predict(line, k=1)
+            raw = labels[0].replace("__label__", "")
+            score = float(scores[0])
+        except ValueError:
+            # fasttext<=0.9.2 is incompatible with NumPy 2.x (copy=False).
+            res = self.model.f.predict(line, 1, 0.0, "strict")
+            if not res:
+                return "unknown", 0.0
+            score, raw = res[0]
+            raw = raw.replace("__label__", "")
+            score = float(score)
+        return LABEL_MAP.get(raw, raw), score

@@ -1,57 +1,55 @@
-# Virtual environments / caches
-.venv/
+
+.anukom_state/
+*.arrow
+*.bin
+*.bz2
+checkpoints/
+data/eval/
+data/gold/
+data/interim/
+!data/manifests/*.md
+!data/manifests/*.yaml
+data/processed/
+data/raw/
+data/synthetic/
+.DS_Store
+.env
+.env.*
+*.gz
+*.html
+.idea/
+.ipynb_checkpoints/
+*.jsonl
+*.jsonl.gz
+kaggle/ckpt-dataset/
+# Kaggle downloads / notebook artefacts
+kaggle/output/
+kaggle/output-mt5-v2/
+kaggle/output-nllb/
+kaggle/output-nllb2/
+# Large data — never commit
+logs/
+models/
+# Models / tokens
+*.onnx
+# OS / editor
+*.parquet
+*.pt
 __pycache__/
 *.py[cod]
 .pytest_cache/
+!requirements*.txt
 .ruff_cache/
-.ipynb_checkpoints/
-
-# Large data — never commit
-data/raw/
-data/interim/
-data/processed/
-data/synthetic/
-data/gold/
-data/eval/
-checkpoints/
-logs/
 runs/
-*.parquet
-*.arrow
-*.jsonl
-*.jsonl.gz
-*.zip
-*.gz
-*.bz2
-*.xz
+*.safetensors
+*.swp
+Thumbs.db
+*.token
+token
 *.tsv
 *.txt
-!data/manifests/*.md
-!data/manifests/*.yaml
-!requirements*.txt
-
-# Models / tokens
-models/
-*.safetensors
-*.bin
-*.pt
-*.onnx
-.env
-.env.*
-token
-*.token
-
-# OS / editor
-.DS_Store
-Thumbs.db
-*.swp
+.venv/
+# Virtual environments / caches
 .vscode/
-.idea/
-
-# Kaggle downloads / notebook artefacts
-kaggle/output/
-kaggle/output-nllb/
-kaggle/output-nllb2/
-kaggle/ckpt-dataset/
-.anukom_state/
-*.html
+*.xz
+*.zip
