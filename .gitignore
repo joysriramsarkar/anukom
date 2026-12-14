@@ -12,6 +12,8 @@ data/interim/
 data/processed/
 data/raw/
 data/synthetic/
+# Curated bn-ja corpus: tracked on purpose as the canonical verified copy
+!data/good quality/bn_ja_all_by_category.json
 .DS_Store
 .env
 .env.*
