@@ -98,7 +98,7 @@ def main() -> None:
     ap.add_argument("--max-steps", type=int, default=-1)
     ap.add_argument("--warmup-ratio", type=float, default=0.03)
     ap.add_argument("--weight-decay", type=float, default=0.01)
-    ap.add_argument("--label-smoothing", type=float, default=0.1)
+    ap.add_argument("--label-smoothing", type=float, default=0.0)
     ap.add_argument("--eval-steps", type=int, default=500)
     ap.add_argument("--bf16", action="store_true")
     ap.add_argument("--gradient-checkpointing", action="store_true")
@@ -144,6 +144,9 @@ def main() -> None:
                 task_type="SEQ_2_SEQ_LM",
             ),
         )
+        # Required for gradient checkpointing with a frozen base: makes the
+        # embedding outputs require grad so checkpointed segments get grad_fn.
+        model.enable_input_require_grads()
 
     collator = DataCollatorForSeq2Seq(tok, model=model, label_pad_token_id=-100, pad_to_multiple_of=8)
     train_ds = PairDataset(train_rows, tok, args.family, args.max_length)
@@ -161,7 +164,12 @@ def main() -> None:
         weight_decay=args.weight_decay,
         label_smoothing_factor=args.label_smoothing,
         logging_steps=10,
-        save_strategy="no" if args.max_steps > 0 else "epoch",
+        save_strategy="steps",
+        save_steps=args.eval_steps,
+        load_best_model_at_end=bool(dev_ds),
+        metric_for_best_model="eval_loss",
+        greater_is_better=False,
+        save_total_limit=3,
         eval_strategy="steps" if dev_ds else "no",
         eval_steps=args.eval_steps if dev_ds else None,
         predict_with_generate=True,
@@ -179,7 +187,7 @@ def main() -> None:
         train_dataset=train_ds,
         eval_dataset=dev_ds,
         data_collator=collator,
-        tokenizer=tok,
+        processing_class=tok,
     )
     trainer.train()
     trainer.save_model(str(ROOT / args.out))
