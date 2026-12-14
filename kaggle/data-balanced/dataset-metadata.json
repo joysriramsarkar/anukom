@@ -1,0 +1,11 @@
+{
+  "title": "Anukom balanced training mix v1",
+  "id": "joysriramsarkar/anukom-data-balanced",
+  "licenses": [
+    {
+      "name": "other"
+    }
+  ],
+  "isPrivate": true,
+  "description": "Anukom: balanced 4-language (en/zh/ja/ko -> bn) SFT mix (891k pairs) + FLORES eval slices."
+}
