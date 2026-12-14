@@ -150,7 +150,7 @@ def main() -> None:
     if torch.cuda.is_available():
         print("gpu", torch.cuda.get_device_name(0))
 
-    train_rows = read_jsonl(INPUT / "train_100k.jsonl")
+    train_rows = read_jsonl(INPUT / "train_v1_balanced.jsonl")
     print("train rows", len(train_rows))
 
     tok = AutoTokenizer.from_pretrained("google/mt5-base")
@@ -253,8 +253,16 @@ def main() -> None:
     model.eval()
     metrics = {}
     preds_all = []
+    eval_dir = INPUT / "eval"
+    if not eval_dir.exists() and (INPUT / "eval.zip").exists():
+        import zipfile
+
+        eval_dir = WORK / "eval"
+        with zipfile.ZipFile(INPUT / "eval.zip") as zf:
+            zf.extractall(eval_dir)
+        print("extracted eval.zip ->", eval_dir)
     for lang in ("en", "zh", "ja", "ko"):
-        path = INPUT / "eval" / f"flores_{lang}_200.jsonl"
+        path = eval_dir / f"flores_{lang}_200.jsonl"
         if not path.exists():
             continue
         rows = read_jsonl(path)
