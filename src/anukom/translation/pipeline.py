@@ -81,6 +81,7 @@ class Translator:
         *,
         src_lang: str = "auto",
         glossary: dict[str, str] | None = None,
+        post_replace: dict[str, str] | None = None,
         segment: bool = True,
     ) -> TranslationResult:
         text = normalize_text(text)
@@ -94,6 +95,11 @@ class Translator:
         pieces = [p for p in pieces if p.strip()]
         out_parts = [self._translate_one(p, lang) for p in pieces]
         out = " ".join(out_parts)
+
+        if post_replace:
+            for wrong, right in post_replace.items():
+                if wrong:
+                    out = out.replace(wrong, right)
 
         warnings: list[str] = []
         ok, reason = entity_ok(text, out)

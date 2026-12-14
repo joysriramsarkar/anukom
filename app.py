@@ -59,13 +59,35 @@ def get_translator() -> Translator:
     )
 
 
-def translate(text: str, src_lang: str):
+def _parse_replacements(raw: str) -> dict[str, str]:
+    rules: dict[str, str] = {}
+    for line in (raw or "").splitlines():
+        line = line.strip()
+        if not line or line.startswith("#"):
+            continue
+        if "=>" in line:
+            left, right = line.split("=>", 1)
+        elif "=" in line:
+            left, right = line.split("=", 1)
+        else:
+            continue
+        left, right = left.strip(), right.strip()
+        if left:
+            rules[left] = right
+    return rules
+
+
+def translate(text: str, src_lang: str, replacements: str = ""):
     text = (text or "").strip()
     if not text:
         return "", "—", "কিছু লিখুন / paste some text."
 
     try:
-        result = get_translator().translate(text, src_lang=src_lang)
+        result = get_translator().translate(
+            text,
+            src_lang=src_lang,
+            post_replace=_parse_replacements(replacements),
+        )
     except Exception as exc:  # noqa: BLE001
         return "", "error", f"Error: {exc}"
 
@@ -99,21 +121,29 @@ def build_demo() -> gr.Blocks:
                 inp = gr.Textbox(
                     label="Source text",
                     placeholder="Type or paste English / Chinese / Japanese / Korean text…",
-                    lines=7,
+                    lines=8,
+                )
+                replacements = gr.Textbox(
+                    label="Post-replace rules (optional, one per line: wrong => right)",
+                    placeholder="ফৌজবাড়ি => জ্বালামুখ\nআউটরায়েল পাহাড়ের => ক্যালডেরার বাইরের পর্বতবলয়ের (সোমা)",
+                    lines=3,
                 )
                 with gr.Row():
                     btn = gr.Button("Translate → বাংলা", variant="primary")
                     clear = gr.Button("Clear")
             with gr.Column():
-                out = gr.Textbox(label="Bangla translation", lines=7)
+                out = gr.Textbox(label="Bangla translation", lines=8)
                 meta = gr.Textbox(label="Info", lines=2, interactive=False)
                 status = gr.Textbox(label="Status", lines=1, interactive=False)
 
         gr.Examples(examples=EXAMPLES, inputs=[inp, src_lang], label="Examples")
 
-        btn.click(fn=translate, inputs=[inp, src_lang], outputs=[out, meta, status])
-        inp.submit(fn=translate, inputs=[inp, src_lang], outputs=[out, meta, status])
-        clear.click(fn=lambda: ("", "auto", "", "—", ""), outputs=[inp, src_lang, out, meta, status])
+        btn.click(fn=translate, inputs=[inp, src_lang, replacements], outputs=[out, meta, status])
+        inp.submit(fn=translate, inputs=[inp, src_lang, replacements], outputs=[out, meta, status])
+        clear.click(
+            fn=lambda: ("", "auto", "", "", "—", ""),
+            outputs=[inp, src_lang, replacements, out, meta, status],
+        )
 
         gr.Markdown(
             """
