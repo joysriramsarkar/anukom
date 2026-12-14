@@ -71,3 +71,27 @@ ko 0.37–0.60 (threshold-নির্ভর; আসল bad জোড়া shuf
 
 স্ক্রিপ্ট: `scripts/audit_cjk_v2.py`, `scripts/audit_cjk_v3.py`;
 নমুনা: `reports/_cjk_manual_sample.txt` (gitignored temp)।
+
+## প্রয়োগ: CJK ফিল্টার করা ফাইল
+
+`scripts/filter_cjk_whitened.py` — train_100k-এর সব CJK জোড়া (39,943)
+স্কোর করে threshold **0.20** + target wc≥3 প্রয়োগ করা হয়েছে
+(একই whitening pool-এ FLORES calibration পুনঃযাচাই:
+good keep-rate zh 93.0% / ja 94.3% / ko 94.5%;
+shuffled keep-rate 1.3–2.5%)।
+
+| ভাষা | মোট | রাখা | বাদ (score) | বাদ (wc-only) |
+|---|---|---|---|---|
+| zh | 15,000 | 5,154 (34%) | 9,846 | 0 |
+| ja | 14,943 | 5,677 (38%) | 9,266 | 0 |
+| ko | 10,000 | 3,603 (36%) | 6,397 | 0 |
+| **CJK মোট** | **39,943** | **14,434 (36%)** | | |
+
+- আউটপুট (gitignored, লোকাল): `data/processed/train_100k_cjk_filtered.jsonl`
+  এবং পূর্ণ পরিষ্কার মিক্স `data/processed/train_100k_clean.jsonl`
+  (en 60,000 অপরিবর্তিত + filtered CJK 14,434 = **74,434** সারি;
+  প্রতিটি CJK রেকর্ডে `align_score` যোগ করা)।
+- Borderline যাচাই: সবচেয়ে কম স্কোরে রাখা 24 জোড়া (ভাষা প্রতি 8)
+  হাতে পড়ে ~17 গ্রহণযোগ্য (~70%) — threshold-সীমান্তে precision;
+  সামগ্রিক kept precision এর চেয়ে বেশি হবে বলে অনুমান (~85%+)।
+- wc≥3 আলাদাভাবে কোনো জোড়া বাদ দেয়নি (score-ই ছোট খণ্ডাংশ সরিয়েছে)।
