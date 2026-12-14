@@ -1,0 +1,26 @@
+{
+  "n": 40,
+  "set": "bn_ja_goodquality_dev",
+  "results": {
+    "nllb-zeroshot-ct2": {
+      "chrF++": 39.18,
+      "BLEU": 7.61
+    },
+    "nllb-lora-v1": {
+      "chrF++": 33.17,
+      "BLEU": 7.24
+    },
+    "nllb-lora-v2": {
+      "chrF++": 37.96,
+      "BLEU": 7.85
+    },
+    "mt5-sft-v1-2000": {
+      "chrF++": 7.95,
+      "BLEU": 0.23
+    },
+    "mt5-sft-v2-3200": {
+      "chrF++": 8.64,
+      "BLEU": 0.26
+    }
+  }
+}
