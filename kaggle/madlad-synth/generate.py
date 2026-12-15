@@ -6,8 +6,15 @@ incrementally so partial output survives a session limit.
 """
 
 import json
+import subprocess
+import sys
 import time
 from pathlib import Path
+
+subprocess.run(
+    [sys.executable, "-m", "pip", "install", "-q", "-U", "bitsandbytes>=0.46.1"],
+    check=True,
+)
 
 import torch
 from transformers import AutoModelForSeq2SeqLM, AutoTokenizer, BitsAndBytesConfig
