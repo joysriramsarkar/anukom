@@ -1,0 +1,16 @@
+{
+  "input": "data/unified/by_language/en-bn/en_bn.jsonl",
+  "total": 10000,
+  "kept_clean_candidates": 9871,
+  "auto_rejected": 129,
+  "auto_repaired_rows": 277,
+  "fix_counts": {
+    "double_danda": 275,
+    "whitespace": 2
+  },
+  "reject_reason_counts": {
+    "latin_leak_target": 128,
+    "foreign_script_in_source": 1,
+    "foreign_script_in_target": 1
+  }
+}

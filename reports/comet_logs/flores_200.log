@@ -1,0 +1,23 @@
+[comet] checkpoint: /home/joy/.cache/huggingface/hub/models--Unbabel--wmt22-comet-da/snapshots/2760a223ac957f30acfb18c8aa649b01cf1d75f2/checkpoints/model.ckpt
+Encoder model frozen.
+/home/joy/projects/onucom/.venv/lib/python3.11/site-packages/pytorch_lightning/core/saving.py:216: Found keys that are not in the model state dict but in the checkpoint: ['encoder.model.embeddings.position_ids']
+nllb_en                  en   n= 200  COMET=0.8620
+nllb_ja                  ja   n= 200  COMET=0.8021
+nllb_ko                  ko   n= 200  COMET=0.7887
+nllb_zh                  zh   n= 200  COMET=0.8026
+mt5_v1                   en   n= 200  COMET=0.5598
+mt5_v1                   ja   n= 200  COMET=0.5015
+mt5_v1                   ko   n= 200  COMET=0.5179
+mt5_v1                   zh   n= 200  COMET=0.5287
+mt5_v1                   ALL  n= 800  COMET=0.5270
+mt5_v2                   en   n= 200  COMET=0.5695
+mt5_v2                   ja   n= 200  COMET=0.5163
+mt5_v2                   ko   n= 200  COMET=0.5326
+mt5_v2                   zh   n= 200  COMET=0.5322
+mt5_v2                   ALL  n= 800  COMET=0.5377
+mt5_balanced             en   n= 200  COMET=0.5286
+mt5_balanced             ja   n= 200  COMET=0.4930
+mt5_balanced             ko   n= 200  COMET=0.5104
+mt5_balanced             zh   n= 200  COMET=0.5086
+mt5_balanced             ALL  n= 800  COMET=0.5102
+[comet] results -> /home/joy/projects/onucom/reports/comet_flores_200.json

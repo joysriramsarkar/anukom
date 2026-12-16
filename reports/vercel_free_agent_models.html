@@ -1,0 +1,85 @@
+<!doctype html><html lang="bn"><head><meta charset="utf-8"><title>Vercel FREE Agent Models</title>
+<style>body{font-family:system-ui,sans-serif;margin:24px;line-height:1.5}table{border-collapse:collapse;width:100%}th,td{border:1px solid #ddd;padding:8px;vertical-align:top}th{background:#111;color:#fff;text-align:left}code{font-size:13px}.tag{display:inline-block;padding:2px 8px;border-radius:999px;font-size:11px;font-weight:700;color:#fff}.free{background:#16a34a}.credit{background:#d97706}.note{background:#f0fdf4;color:#14532d}.warn{background:#fffbeb;border:1px solid #f59e0b;padding:12px;border-radius:8px}button{cursor:pointer}</style></head>
+<body><h1>Vercel AI Gateway — FREE বড় এজেন্ট মডেল</h1>
+<p class="warn">⚠️ <code>?freeTier=true</code> মানে <b>Free Credit</b> ফিল্টার — দাম $0 নয়। আসল $0 ফ্রি প্রথম টেবিলে, পাশে <span class="tag free">FREE</span> ট্যাগ।</p>
+<h2>✅ FREE — $0 input / $0 output · বড় + agent (6টি)</h2>
+<table><tr><th>মডেল</th><th>Context</th><th>Max output</th><th>Input</th><th>ZDR / No-training</th><th></th></tr><tr><td><span class='tag free'>FREE</span> <code>subquadratic/subq-savant-1.4</code></td><td>4,194,304</td><td>4,194,304</td><td>text/image/pdf</td><td>none / none</td><td><button onclick="navigator.clipboard.writeText('subquadratic/subq-savant-1.4')">Copy ID</button></td></tr>
+<tr class='note'><td colspan='6'>সবচেয়ে বড় context (4M)। Vision/PDF input আছে।<br><small>SubQ Savant 1.4 is Subquadratic&#x27;s long-context reasoning model. It reads up to 4,194,304 tokens in one request, always reasons before it answers, and supports tool calling, JSON schema structured outputs, and image and PDF input.</small></td></tr>
+<tr><td><span class='tag free'>FREE</span> <code>reflection/beam-contributor</code></td><td>1,048,576</td><td>131,072</td><td>text</td><td>none / none</td><td><button onclick="navigator.clipboard.writeText('reflection/beam-contributor')">Copy ID</button></td></tr>
+<tr class='note'><td colspan='6'>Free under **contributor terms** — প্রম্পট/আউটপুট মডেল উন্নয়নে ব্যবহার হতে পারে।<br><small>Beam 1.0 Contributor is Reflection&#x27;s Beam reasoning model for coding and agentic workflows, offered free under contributor terms: Reflection may use prompts and outputs to improve its models.</small></td></tr>
+<tr><td><span class='tag free'>FREE</span> <code>meta/muse-ember-1.1</code></td><td>1,048,576</td><td>1,048,576</td><td>text/image/pdf</td><td>all / all</td><td><button onclick="navigator.clipboard.writeText('meta/muse-ember-1.1')">Copy ID</button></td></tr>
+<tr class='note'><td colspan='6'>পেজে tags-এ `free` নেই ও `availableToFreeTier=false`, তবু input/output দাম $0 (API ও পেজ দুটোতেই)। ⚠️ `web_search` আলাদা দামে ($2.5 API pricing-এ) — web search tool চালালে খরচ হতে পারে। ZDR: all, No-training: all (API)।<br><small>Muse Ember 1.1 is Meta&#x27;s multimodal language model for conversational, reasoning, and agentic applications, succeeding Muse Ember 1.0. It supports text and image understanding, tool calling, structured outputs, and document input, with a 1,048,576-token context window and six reasoning levels from minimal to max. Implicit prompt caching supports reuse of shared input across requests.</small></td></tr>
+<tr><td><span class='tag free'>FREE</span> <code>nvidia/nemotron-3.5-lightning-free</code></td><td>1,000,000</td><td>65,000</td><td>text</td><td>none / none</td><td><button onclick="navigator.clipboard.writeText('nvidia/nemotron-3.5-lightning-free')">Copy ID</button></td></tr>
+<tr class='note'><td colspan='6'>Open-weight, 30B total / 3B active। Provider প্রম্পট/রেসপন্স ধরে রাখতে পারে (description)।<br><small>Nemotron 3.5 Lightning is an open-weight reasoning and chat model for long-running agents, sub-agent work, chatbots, and RAG systems. The model has 30B parameters with 3B active per token, in a hybrid Mixture-of-Experts design that interleaves Mamba-2 and MoE layers with a few attention layers. It has a 1M token context window and supports tool calling and structured outputs. The provider may retain prompts and responses for model improvement.</small></td></tr>
+<tr><td><span class='tag free'>FREE</span> <code>recursive/flint-v1.1</code></td><td>262,144</td><td>262,144</td><td>text</td><td>none / none</td><td><button onclick="navigator.clipboard.writeText('recursive/flint-v1.1')">Copy ID</button></td></tr>
+<tr class='note'><td colspan='6'>Open-weight MoE, 40B total / 2.5B active, agentic coding-এর জন্য।<br><small>Flint v1.1 is an updated release of Recursive&#x27;s open-weight mixture-of-experts model for agentic coding, with 40 billion total parameters and 2.5 billion active per token. It returns its reasoning alongside the answer and supports tool calling and structured outputs.</small></td></tr>
+<tr><td><span class='tag free'>FREE</span> <code>stealth/glyph-cluster</code></td><td>256,000</td><td>256,000</td><td>text</td><td>none / none</td><td><button onclick="navigator.clipboard.writeText('stealth/glyph-cluster')">Copy ID</button></td></tr>
+<tr class='note'><td colspan='6'>Anonymous মডেল, early access — প্রম্পট/আউটপুট provider ধরে রাখবে।<br><small>Glyph Cluster is an anonymous reasoning model in early access. Prompts and outputs will be retained by the provider.</small></td></tr>
+</table>
+<h3>FREE কিন্তু বাদ দেওয়া</h3><ul><li><span class='tag free'>FREE</span> <code>subquadratic/subq-snap-1.3</code> — বাদ: SubQ Snap 1.3 is Subquadratic&#x27;s decision model for classification, routing, and scoring across text and images. It answers typed yes/no, multiple-choice, and sc</li><li><span class='tag free'>FREE</span> <code>scaledown/toolcall</code> — বাদ: ScaleDown Toolcall is a task-specific model for tool selection. Given a conversation and up to 64 function tool definitions, it returns exactly one tool call in</li></ul>
+<h2>🟡 FREE-CREDIT — পেইড দাম, credit-এ চলবে (63টি)</h2>
+<details><summary>দেখুন (63টি)</summary><table><tr><th>মডেল</th><th>Context</th><th>Input $/1M</th><th>Output $/1M</th></tr><tr><td><span class='tag credit'>FREE-CREDIT</span> <code>thinkingmachines/inkling-2-mini</code></td><td>1,048,576</td><td>$0.075</td><td>$0.3</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>meta/muse-ember</code></td><td>1,048,576</td><td>$0.10</td><td>$0.50</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>minimax/minimax-m3.1-flash</code></td><td>1,048,576</td><td>$0.1</td><td>$0.5</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>google/gemini-2.5-flash-lite</code></td><td>1,048,576</td><td>$0.1</td><td>$0.4</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>xiaomi/mimo-v2.6-flash</code></td><td>1,048,576</td><td>$0.14</td><td>$0.28</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>nvidia/nemotron-3.5-super-vl</code></td><td>1,048,576</td><td>$0.15</td><td>$0.5</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>paperinstruments/ultramarine-1-flash</code></td><td>1,048,576</td><td>$0.15</td><td>$0.50</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>thinkingmachines/inkling-2-small</code></td><td>1,048,576</td><td>$0.24</td><td>$0.8</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>meituan/longcat-2.5</code></td><td>1,048,576</td><td>$0.30</td><td>$1.20</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>amazon/ergo-1.0</code></td><td>1,048,576</td><td>$0.8</td><td>$2.5</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>meta/muse-spark-open</code></td><td>1,048,576</td><td>$1.25</td><td>$4.25</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>tencent/hy4-flash</code></td><td>1,024,000</td><td>$0.07</td><td>$0.281</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>alibaba/qwen4-35b-a3b</code></td><td>1,000,000</td><td>$0.06</td><td>$0.36</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>inception/mercury-3</code></td><td>1,000,000</td><td>$0.10</td><td>$0.35</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>alibaba/qwen3.5-flash</code></td><td>1,000,000</td><td>$0.1</td><td>$0.4</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>alibaba/qwen3.8-omni-flash</code></td><td>1,000,000</td><td>$0.15</td><td>$0.47</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>google/gemini-2.5-flash</code></td><td>1,000,000</td><td>$0.3</td><td>$2.5</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>minimax/minimax-m2.5</code></td><td>1,000,000</td><td>$0.30</td><td>$1.20</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>inclusionai/ling-3.1-flash-1019</code></td><td>1,000,000</td><td>$0.3</td><td>$0.9</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>amazon/nova-2-lite</code></td><td>1,000,000</td><td>$0.33</td><td>$2.75</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>alibaba/qwen3.5-plus</code></td><td>1,000,000</td><td>$0.4</td><td>$2.4</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>nvidia/nemotron-3-ultra-550b-a55b</code></td><td>1,000,000</td><td>$0.5</td><td>$2.2</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>alibaba/qwen3.6-plus</code></td><td>1,000,000</td><td>$0.5</td><td>$3</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>interfaze/interfaze-beta</code></td><td>1,000,000</td><td>$1.5</td><td>$3.5</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>alibaba/qwen3.7-flash</code></td><td>991,000</td><td>$0.03</td><td>$0.13</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>openai/gpt-5-nano</code></td><td>400,000</td><td>$0.05</td><td>$0.40</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>openai/gpt-5.4-nano</code></td><td>400,000</td><td>$0.20</td><td>$1.25</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>openai/gpt-5-mini</code></td><td>400,000</td><td>$0.25</td><td>$2.0</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>openai/gpt-5.1-codex-mini</code></td><td>400,000</td><td>$0.25</td><td>$2</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>openai/gpt-5.1-thinking</code></td><td>400,000</td><td>$1.25</td><td>$10</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>openai/gpt-5</code></td><td>400,000</td><td>$1.25</td><td>$10.0</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>openai/gpt-5.1-codex-max</code></td><td>400,000</td><td>$1.25</td><td>$10</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>openai/gpt-5.1-codex</code></td><td>400,000</td><td>$1.25</td><td>$10</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>openai/gpt-5-codex</code></td><td>400,000</td><td>$1.25</td><td>$10.0</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>openai/gpt-5.2</code></td><td>400,000</td><td>$1.75</td><td>$14</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>openai/gpt-5.1-thinking-fast</code></td><td>400,000</td><td>$2.5</td><td>$20</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>openai/gpt-5.2-fast</code></td><td>400,000</td><td>$3.5</td><td>$28</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>alibaba/qwen3.6-35b-a3b</code></td><td>262,144</td><td>$0.10</td><td>$0.90</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>google/gemma-4-26b-a4b-it</code></td><td>262,144</td><td>$0.13</td><td>$0.4</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>tencent/hy3</code></td><td>262,144</td><td>$0.132</td><td>$0.528</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>inclusionai/ling-3.1-flash</code></td><td>262,144</td><td>$0.3</td><td>$0.9</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>callstack/apex</code></td><td>262,144</td><td>$0.5</td><td>$3</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>bytedance/seed-2.1-turbo</code></td><td>262,144</td><td>$0.5</td><td>$2.5</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>mistral/mistral-medium-3.5</code></td><td>262,144</td><td>$1.5</td><td>$7.5</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>inclusionai/ling-3.0-flash</code></td><td>256,000</td><td>$0.021</td><td>$0.063</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>inclusionai/ling-3.0-flash-fin</code></td><td>256,000</td><td>$0.075</td><td>$0.22</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>inclusionai/ling-3.0-flash-sante</code></td><td>256,000</td><td>$0.075</td><td>$0.22</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>inclusionai/ling-3.0-flash-vl</code></td><td>256,000</td><td>$0.075</td><td>$0.22</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>nvidia/nemotron-3-super-120b-a12b</code></td><td>256,000</td><td>$0.15</td><td>$0.65</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>stepfun/step-3.7-flash</code></td><td>256,000</td><td>$0.2</td><td>$1.15</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>alibaba/qwen3.6-27b</code></td><td>256,000</td><td>$0.6</td><td>$3.6</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>moonshotai/kimi-k2.7-code</code></td><td>256,000</td><td>$0.95</td><td>$4</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>thinkingmachines/inkling</code></td><td>256,000</td><td>$1</td><td>$4.05</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>minimax/minimax-m2.7</code></td><td>204,800</td><td>$0.3</td><td>$1.2</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>minimax/minimax-m2.1</code></td><td>204,800</td><td>$0.3</td><td>$1.2</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>zai/glm-4.7</code></td><td>204,800</td><td>$0.4</td><td>$1.75</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>zai/glm-4.6</code></td><td>204,800</td><td>$0.6</td><td>$2.2</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>zai/glm-4.7-flashx</code></td><td>200,000</td><td>$0.06</td><td>$0.4</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>zai/glm-4.7-flash</code></td><td>200,000</td><td>$0.07</td><td>$0.4</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>openai/o3-mini</code></td><td>200,000</td><td>$1.1</td><td>$4.4</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>openai/o4-mini</code></td><td>200,000</td><td>$1.1</td><td>$4.4</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>zai/glm-5v-turbo</code></td><td>200,000</td><td>$1.2</td><td>$4</td></tr>
+<tr><td><span class='tag credit'>FREE-CREDIT</span> <code>openai/o1</code></td><td>200,000</td><td>$15.0</td><td>$60.0</td></tr>
+</table></details>
+<p><small>উৎস: ai-gateway.vercel.sh/v1/models + vercel.com পেজ ডেটা · ১৫ ডিসেম্বর ২০২৬</small></p></body></html>

@@ -1,0 +1,158 @@
+raw bn lines: 18083 | raw ja lines: 18083 | interim: 12788 | clean: 12726
+interim keys: dict_keys(['id', 'src_lang', 'tgt_lang', 'source', 'target', 'domain', 'style', 'provenance', 'license', 'license_tier', 'corpus', 'split'])
+sample interim: {"id": "opus-ja-alt-0", "src_lang": "ja", "tgt_lang": "bn", "source": "フランスのパリ、パルク・デ・プランスで行われた2007年ラグビーワールドカップのプールCで、イタリアは31対5でポルトガルを下した。", "target": "ফ্রান্সের প্যারিসের পার্ক দি প্রিন্সেস-এ হওয়া ২০০৭-এর রাগবি বিশ্বকাপের পুল সি-তে ইটালি পর্তুগালকে ৩১-৫ গোলে হারিয়েছে।", "domain": "news", "style": 
+
+--- BN typo presence ---
+bn: raw_bn=1 int_tgt=1 clean_tgt=0  [আন্তরীক্ষ ও সামুদ্রিক নজরদারি আছে]
+bn: raw_bn=1 int_tgt=1 clean_tgt=1  [উপকুলবর্তী নিরাপত্তার]
+bn: raw_bn=5 int_tgt=4 clean_tgt=4  [ব্যাবধানে]
+bn: raw_bn=1 int_tgt=1 clean_tgt=1  [প্যলেস্তাইনের]
+bn: raw_bn=1 int_tgt=1 clean_tgt=1  [নির্ধারণে করতে সাহায্য]
+bn: raw_bn=0 int_tgt=0 clean_tgt=0  [অগ্রগতির সম্ভাবনা]
+bn: raw_bn=1 int_tgt=0 clean_tgt=0  [বার্ষিক্ক অর্থনৈতিক]
+bn: raw_bn=1 int_tgt=1 clean_tgt=1  [মৃত্যবরণকারী]
+bn: raw_bn=1 int_tgt=0 clean_tgt=0  [বুহুমূত্ররোগ]
+bn: raw_bn=1 int_tgt=0 clean_tgt=0  [স্টিভেন মোঞ্জে্যা]
+bn: raw_bn=0 int_tgt=1 clean_tgt=1  [বায়ুমণ্ডলে্র উপরে]
+bn: raw_bn=0 int_tgt=1 clean_tgt=1  [এনভায়রনমেন্টার হাইজিন]
+bn: raw_bn=1 int_tgt=1 clean_tgt=1  [শুল্ক ও আবগারি বিভাগ(C&FD)]
+bn: raw_bn=0 int_tgt=0 clean_tgt=0  [আগুণ লেগে যাওয়ার]
+bn: raw_bn=1 int_tgt=1 clean_tgt=1  [মনে করে হচ্ছে না]
+bn: raw_bn=1 int_tgt=1 clean_tgt=1  [কা্লৌন্ড্রার]
+bn: raw_bn=14 int_tgt=10 clean_tgt=10  [ফলস্বরুপ]
+bn: raw_bn=10 int_tgt=7 clean_tgt=7  [পরিমানে]
+bn: raw_bn=1 int_tgt=1 clean_tgt=1  [বাজা্রের বিকাশ]
+bn: raw_bn=1 int_tgt=1 clean_tgt=1  [ঘটনাস্থlলে]
+bn: raw_bn=1 int_tgt=1 clean_tgt=1  [পারমাণবিক শক্তি নির্গমের প্রধান]
+bn: raw_bn=1 int_tgt=1 clean_tgt=1  [সলিডা্রিটির]
+bn: raw_bn=6 int_tgt=6 clean_tgt=6  [সমালচনা]
+bn: raw_bn=1 int_tgt=0 clean_tgt=0  [গৃহীয় উদ্যোগের]
+bn: raw_bn=1 int_tgt=1 clean_tgt=1  [গোষ্ঠী্কে]
+bn: raw_bn=1 int_tgt=0 clean_tgt=0  [সদস্যেরামূল নিরাপত্তা]
+bn: raw_bn=1 int_tgt=0 clean_tgt=0  [বিদ্যায়লের কর্মকর্তারা]
+bn: raw_bn=1 int_tgt=0 clean_tgt=0  [সেন্টর ডান]
+bn: raw_bn=1 int_tgt=0 clean_tgt=0  [রুখে দিতে পারে দেওয়ার সম্ভাবনা]
+bn: raw_bn=0 int_tgt=1 clean_tgt=1  [আর্ডেন খাঁড়ি]
+bn: raw_bn=1 int_tgt=1 clean_tgt=1  [নটিক্যাল মেইল]
+bn: raw_bn=1 int_tgt=1 clean_tgt=1  [কিলোমিটা্র]
+bn: raw_bn=1 int_tgt=1 clean_tgt=1  [সমস্ত পন্য]
+bn: raw_bn=1 int_tgt=0 clean_tgt=0  [য়ামেরিকান সশস্ত্র বাহিনীর]
+bn: raw_bn=1 int_tgt=1 clean_tgt=1  [গসার্চ ইঞ্জিন]
+bn: raw_bn=1 int_tgt=1 clean_tgt=1  [কৃত্রিম উপহগ্রহ]
+bn: raw_bn=1 int_tgt=1 clean_tgt=1  [ওপরাধমূলক উপাদানগুলিকে]
+bn: raw_bn=1 int_tgt=0 clean_tgt=0  [ফিলাডেলফিয়া্তে]
+bn: raw_bn=1 int_tgt=1 clean_tgt=1  [হামাসত নামক]
+bn: raw_bn=1 int_tgt=0 clean_tgt=0  [বিলুপ্ত হপ্যে যাবে]
+bn: raw_bn=2 int_tgt=1 clean_tgt=1  [পূর্বাভাষে]
+bn: raw_bn=3 int_tgt=1 clean_tgt=1  [সর্বাধীক]
+bn: raw_bn=1 int_tgt=1 clean_tgt=1  [প্রকাঠামো]
+bn: raw_bn=1 int_tgt=1 clean_tgt=1  [সামগ্রী্র]
+bn: raw_bn=1 int_tgt=0 clean_tgt=0  [স্প্রে'র বদলে বদলে ব্রাশ দিয়ে]
+bn: raw_bn=1 int_tgt=1 clean_tgt=1  [বা্সটিকে]
+bn: raw_bn=1 int_tgt=1 clean_tgt=1  [ডেপুরিরা]
+bn: raw_bn=1 int_tgt=1 clean_tgt=1  [সরকার দবারা অনুমদিত]
+bn: raw_bn=1 int_tgt=1 clean_tgt=1  [কানিক পূর্বে]
+bn: raw_bn=1 int_tgt=1 clean_tgt=1  [চিথিপত্র]
+bn: raw_bn=1 int_tgt=0 clean_tgt=0  [ক্যাপ্টেন য়ই]
+bn: raw_bn=1 int_tgt=1 clean_tgt=1  [উইকলিলেস থেকে সরানো হোক]
+bn: raw_bn=1 int_tgt=0 clean_tgt=0  [সাবেক অ্যাাংকারিজ মেয়র]
+bn: raw_bn=1 int_tgt=0 clean_tgt=0  [পানিয় জল আর আর পাওয়া যায় না]
+bn: raw_bn=1 int_tgt=0 clean_tgt=0  [স্কটিশ ও সাউদার্ন এরার্জি]
+bn: raw_bn=1 int_tgt=0 clean_tgt=0  [ভেসে বেড়িয়ে আসছে]
+bn: raw_bn=1 int_tgt=1 clean_tgt=1  [মার্বেল এর আর্থিক সাফল্যের]
+bn: raw_bn=1 int_tgt=1 clean_tgt=1  [আমি খুব আনব্দিত যে]
+bn: raw_bn=1 int_tgt=0 clean_tgt=0  [বের হয়ে আসেন করে]
+bn: raw_bn=1 int_tgt=0 clean_tgt=0  [৩০ শতাংশেরএর মধ্যে]
+bn: raw_bn=1 int_tgt=1 clean_tgt=1  [উমুক্ত করা শুরু করবে]
+bn: raw_bn=1 int_tgt=0 clean_tgt=0  [২৪৫ মিনিয়ন পাউন্ড]
+bn: raw_bn=1 int_tgt=0 clean_tgt=0  [২০০৩ এর ফ্রেব্রুয়ারিতে]
+bn: raw_bn=1 int_tgt=1 clean_tgt=1  [যাব্বজীবন]
+bn: raw_bn=1 int_tgt=1 clean_tgt=1  [মুস্তাভেনী]
+bn: raw_bn=1 int_tgt=0 clean_tgt=0  [বক্রৃতাটিকে বলা হয়]
+
+--- JA typo presence ---
+ja: raw_ja=1 int_src=1 clean_src=1  [?龍斌]
+ja: raw_ja=1 int_src=1 clean_src=1  [Timi?郡]
+ja: raw_ja=1 int_src=0 clean_src=0  [チャールズ・ウッド?セントジェイムズ?アッシニボイア]
+ja: raw_ja=1 int_src=1 clean_src=1  [PearsonDrivingAssessments]
+ja: raw_ja=1 int_src=1 clean_src=1  [JoanaDudushi]
+ja: raw_ja=1 int_src=0 clean_src=0  [LenoxIndustrialTools301]
+ja: raw_ja=1 int_src=1 clean_src=1  [ShafqatMalik]
+ja: raw_ja=2 int_src=1 clean_src=1  [VoiceofAmerica]
+ja: raw_ja=2 int_src=2 clean_src=1  [MacOSX]
+ja: raw_ja=1 int_src=0 clean_src=0  [11月24日の〆切]
+ja: raw_ja=1 int_src=1 clean_src=1  [台湾クオリファイヤ−]
+
+--- semantic contexts (interim records containing keyword) ---
+
+[rugby-score] kw=৩১-৫ field=target hits=2
+  SRC: フランスのパリ、パルク・デ・プランスで行われた2007年ラグビーワールドカップのプールCで、イタリアは31対5でポルトガルを下した。
+  TGT: ফ্রান্সের প্যারিসের পার্ক দি প্রিন্সেস-এ হওয়া ২০০৭-এর রাগবি বিশ্বকাপের পুল সি-তে ইটালি পর্তুগালকে ৩১-৫ গোলে হারিয়েছে।
+  SRC: Plateの決勝では、ニュージーランドチームであるOrientalRongotaiを31-5で負かすというBorneoEaglesの強力なパフォーマンスを見ることができました。
+  TGT: প্লেট ফাইনালে শক্তিশালী পারফরম্যান্স করে বোর্নিও ঈগলস নিউজিল্যান্ড দলকে ৩১-৫ এ হারায়।
+
+[masi] kw=মেসি চার মিনিট field=target hits=0
+
+[bortolussi-ja] kw=ボルトルッシ field=source hits=0
+
+[hamlin-ja] kw=ハミルトンと互角 field=source hits=0
+
+[kyle-bn] kw=কেলি বুশ field=target hits=0
+
+[vtd-bn] kw=৯২% শতাংশের field=target hits=1
+  SRC: ある研究では、ヨーロッパ北部の92％もの青年女子は、ビタミンDのレベルが不十分である可能性があり、37％は深刻に不足していると示唆した。
+  TGT: একটি সমীক্ষায় দেখা গেছে যে নর্দার্ন ইউরোপের যুবতীদের ৯২% শতাংশের দেহে ভিটামিন ডি-র অভাব রয়েছে এবং ৩৭%-এর দেহে এর অভাব প্রকট।
+
+[vtd-ja] kw=温暖な地域 field=source hits=1
+  SRC: その研究者らは、人口の大部分において体内のビタミンDレベルが健康のために最適な濃度を大きく下回っているという「幅広いコンセンサス」が専門家の間で広がっているとし、特に温暖な地域と、冬とその直後では日照と屋外で過ごす時間が少ないので顕著だとした。
+  TGT: গবেষকেরা বলেছেন যে এই বিষয়ে বিশেষজ্ঞদের মধ্যে "ব্যাপক ঐক্যমত্য" দেখা যাচ্ছে যে জনসংখ্যার একটা বিশাল অংশের, বিশেষত নাতিশীতোষ্ণ অঞ্চলে, কম রোদ্দুর এবং অথবা বাইরে কম সময় ক
+
+[ronpaul-bn] kw=১৯৯৮-এর লিবারটেরিয়ান field=target hits=0
+
+[falkirk-bn] kw=কিলমার্নক-কে হারাতে না পেরে field=target hits=1
+  SRC: ファルカークは、キルマーノックをホームで下すことができず、スコティッシュ・プレミアリーグ（SPL）から格下げされた。
+  TGT: ফালকার্ক আজ প্রতিপক্ষের মাঠে কিলমার্নক-কে হারাতে না পেরে স্কটিশ প্রিমিয়ার লিগ (SPL) থেকে বিদায় নিল।
+
+[falkirk-ja] kw=キルマーノックをホームで下すことができず field=source hits=1
+  SRC: ファルカークは、キルマーノックをホームで下すことができず、スコティッシュ・プレミアリーグ（SPL）から格下げされた。
+  TGT: ফালকার্ক আজ প্রতিপক্ষের মাঠে কিলমার্নক-কে হারাতে না পেরে স্কটিশ প্রিমিয়ার লিগ (SPL) থেকে বিদায় নিল।
+
+[tres-bn] kw=কিউবিক মিটারে মাত্র 0.2 গ্রাম field=target hits=0
+
+[tres-ja] kw=立法cm field=source hits=0
+
+[pge-bn] kw=বাণিজ্যিক বিমানের সহায়তায় বিস্ফোরণ field=target hits=0
+
+[graff-bn] kw=৬৯ অগাস্ট field=target hits=0
+
+[chamunda-bn] kw=নয়না দেবী মন্দিরে field=target hits=0
+
+[popov-bn] kw=এক-পঞ্চমাংশ কমানোর field=target hits=0
+
+[popov-ja] kw=2012年までに field=source hits=0
+
+[medgames-bn] kw=টিই ছিল সোনার field=target hits=0
+
+[medgames-ja] kw=57個は金メダル field=source hits=0
+
+[qantas-bn] kw=সাইরাইয়ের জন্য ফেরত field=target hits=0
+
+[mitch-bn] kw=মিচ বেন আই field=target hits=1
+  SRC: 独演コメディアンのミッチ・ベン氏は、ライセンス料から資金を得るその会社が商業的な競合他社や右翼的報道機関から受けた批判に対して「I'mProudoftheBBC」を書いた。
+  TGT: সমালচনার জবাবে, স্ট্যান্ড-আপ কমিক শিল্পী মিচ বেন আই বলেন অ্যাম প্রাউড অফ বিবিসি লাইসেন্স ফী-পরিচালিত কর্পোরেশনের বিরুদ্ধে তার বাণিজ্যিক প্রতিদ্বন্দ্বী এবং ডান-পন্থী প্রেস
+
+[dell-bn] kw=ডেল কম্পিউটারের প্রতিষ্ঠাতা ও চেয়ারম্যান field=target hits=0
+
+[dell-ja] kw=マイケル・デル field=source hits=0
+
+--- duplicates ---
+bn kingsway dup: raw hits at lines [151, 152]
+bn falkirk dup: raw hits at lines [274, 277]
+ja falkirk dup: raw hits at lines [274, 277]
+ja jurong dup: raw hits at lines [757, 758]
+
+--- formatting counts (interim target bn) ---
+digit comma space digit: records=9/12788
+latin digit in bn: records=136/12788
+danda no space: records=318/12788
+no space before (: records=25/12788

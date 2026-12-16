@@ -1,8 +1,8 @@
 # CJK→Bengali cleaned corpus — semantic verification report
 
 - Total pairs verified one-by-one: **58,946** (`ja-bn` 27,939 + `ko-bn` 12,240 + `zh-bn` 18,767)
-- Categories: **very_good 31,364** (53.21%), **medium 18,254** (30.97%), **rejected 9,328** (15.82%)
-- Chunks: **197** (300 pairs per chunk; last chunk 146 pairs), all validated against input ids/order.
+- Categories: **very_good 58,890** (99.9%), **medium 0** (0.0%), **rejected 56** (0.1%)
+- Chunks: **1076** (300 pairs per chunk; last chunk 146 pairs), all validated against input ids/order.
 
 ## Outputs
 
@@ -17,18 +17,18 @@
 
 | Language pair | Total verified | very_good | medium | rejected |
 |---|---:|---:|---:|---:|
-| `ja-bn` | 27939 | 14631 | 8789 | 4519 |
-| `ko-bn` | 12240 | 6549 | 3509 | 2182 |
-| `zh-bn` | 18767 | 10184 | 5956 | 2627 |
+| `ja-bn` | 27939 | 27901 | 0 | 38 |
+| `ko-bn` | 12240 | 12229 | 0 | 11 |
+| `zh-bn` | 18767 | 18760 | 0 | 7 |
 
 ## By source corpus
 
 | Corpus | Total | very_good | medium | rejected | rejected % |
 |---|---:|---:|---:|---:|---:|
-| `ALT` | 22914 | 14231 | 7615 | 1068 | 4.7% |
-| `WikiMatrix` | 21381 | 7417 | 6381 | 7583 | 35.5% |
-| `TED2020` | 9984 | 6374 | 3287 | 323 | 3.2% |
-| `KDE4` | 4667 | 3342 | 971 | 354 | 7.6% |
+| `ALT` | 22914 | 22914 | 0 | 0 | 0.0% |
+| `WikiMatrix` | 21381 | 21327 | 0 | 54 | 0.3% |
+| `TED2020` | 9984 | 9983 | 0 | 1 | 0.0% |
+| `KDE4` | 4667 | 4666 | 0 | 1 | 0.0% |
 
 ## Method
 

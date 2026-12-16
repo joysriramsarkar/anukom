@@ -1,0 +1,28 @@
+{
+  "mvp_nllb_ja": {
+    "path": "reports/mvp_ja_goodquality_eval.jsonl",
+    "field": "pred",
+    "n": 100,
+    "system": 0.7945,
+    "by_lang": {
+      "all": {
+        "n": 100,
+        "comet": 0.7945
+      }
+    },
+    "ids_from": null
+  },
+  "mt5_local_sft_bnja": {
+    "path": "reports/_bnja_sft_preds.jsonl",
+    "field": "pred_trained",
+    "n": 335,
+    "system": 0.5668,
+    "by_lang": {
+      "ja": {
+        "n": 335,
+        "comet": 0.5668
+      }
+    },
+    "ids_from": null
+  }
+}

@@ -1,67 +1,63 @@
 {
   "total": 58946,
   "counts": {
-    "medium": 18254,
-    "very_good": 31364,
-    "rejected": 9328
+    "very_good": 58890,
+    "rejected": 56
   },
   "percent": {
-    "very_good": 53.21,
-    "medium": 30.97,
-    "rejected": 15.82
+    "very_good": 99.9,
+    "medium": 0.0,
+    "rejected": 0.1
   },
   "by_language": {
     "ja": {
       "rows_verified": 27939,
       "pending": 0,
       "counts": {
-        "medium": 8789,
-        "very_good": 14631,
-        "rejected": 4519
+        "very_good": 27901,
+        "rejected": 38
       }
     },
     "ko": {
       "rows_verified": 12240,
       "pending": 0,
       "counts": {
-        "very_good": 6549,
-        "medium": 3509,
-        "rejected": 2182
+        "very_good": 12229,
+        "rejected": 11
       }
     },
     "zh": {
       "rows_verified": 18767,
       "pending": 0,
       "counts": {
-        "medium": 5956,
-        "very_good": 10184,
-        "rejected": 2627
+        "very_good": 18760,
+        "rejected": 7
       }
     }
   },
   "by_corpus": {
     "ALT": {
-      "very_good": 14231,
-      "medium": 7615,
-      "rejected": 1068
+      "very_good": 22914,
+      "medium": 0,
+      "rejected": 0
     },
     "WikiMatrix": {
-      "very_good": 7417,
-      "medium": 6381,
-      "rejected": 7583
+      "very_good": 21327,
+      "medium": 0,
+      "rejected": 54
     },
     "TED2020": {
-      "very_good": 6374,
-      "medium": 3287,
-      "rejected": 323
+      "very_good": 9983,
+      "medium": 0,
+      "rejected": 1
     },
     "KDE4": {
-      "very_good": 3342,
-      "medium": 971,
-      "rejected": 354
+      "very_good": 4666,
+      "medium": 0,
+      "rejected": 1
     }
   },
-  "chunks": 197,
+  "chunks": 1076,
   "chunk_size": 300,
   "errors": []
 }

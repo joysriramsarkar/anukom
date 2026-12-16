@@ -1,0 +1,15 @@
+{
+  "nllb_en_full": {
+    "path": "reports/preds/nllb_ct2_flores_en.jsonl",
+    "field": "pred",
+    "n": 1012,
+    "system": 0.8546,
+    "by_lang": {
+      "en": {
+        "n": 1012,
+        "comet": 0.8546
+      }
+    },
+    "ids_from": null
+  }
+}

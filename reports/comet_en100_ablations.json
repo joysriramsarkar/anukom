@@ -1,0 +1,41 @@
+{
+  "nllb_zero": {
+    "path": "reports/preds/nllb_ct2_flores_en.jsonl",
+    "field": "pred",
+    "n": 100,
+    "system": 0.8587,
+    "by_lang": {
+      "en": {
+        "n": 100,
+        "comet": 0.8587
+      }
+    },
+    "ids_from": null
+  },
+  "nllb_lora_v2": {
+    "path": "reports/nllb_v2_local_eval_en100.jsonl",
+    "field": "pred_lora_v2",
+    "n": 100,
+    "system": 0.8592,
+    "by_lang": {
+      "en": {
+        "n": 100,
+        "comet": 0.8592
+      }
+    },
+    "ids_from": null
+  },
+  "nllb_lora_v1": {
+    "path": "reports/nllb_local_eval_en100.jsonl",
+    "field": "pred_lora",
+    "n": 100,
+    "system": 0.8061,
+    "by_lang": {
+      "en": {
+        "n": 100,
+        "comet": 0.8061
+      }
+    },
+    "ids_from": null
+  }
+}
