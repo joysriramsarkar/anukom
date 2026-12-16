@@ -2,12 +2,14 @@
 
 Model: `facebook/nllb-200-distilled-600M` → CTranslate2 INT8 · beam 4 · CPU
 
-| Lang | N | chrF++ | BLEU | Entity OK | Bengali script | Len ratio |
-|---|---:|---:|---:|---:|---:|---:|
-| en | 1012 | 45.85 | 15.16 | 96.8% | 100.0% | 0.84 |
-| ja | 200 | 34.89 | 6.51 | 78.0% | 100.0% | 1.80 |
-| ko | 200 | 35.57 | 7.23 | 86.0% | 100.0% | 1.16 |
-| zh | 200 | 34.86 | 6.69 | 90.0% | 99.5% | 2.66 |
+| Lang | N | chrF++ | BLEU | COMET | Entity OK | Bengali script | Len ratio |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| en | 1012 | 45.85 | 15.16 | 0.8546 (1012; 0.8620 on the MT5-200 subset) | 96.8% | 100.0% | 0.84 |
+| ja | 200 | 34.89 | 6.51 | 0.8021 | 78.0% | 100.0% | 1.80 |
+| ko | 200 | 35.57 | 7.23 | 0.7887 | 86.0% | 100.0% | 1.16 |
+| zh | 200 | 34.86 | 6.69 | 0.8026 | 90.0% | 99.5% | 2.66 |
+
+COMET (`wmt22-comet-da`) was added on 15 Dec 2026 — full comparison with the mT5 runs and the gates: [`reports/comet_baseline.md`](comet_baseline.md).
 
 ## Sample outputs
 

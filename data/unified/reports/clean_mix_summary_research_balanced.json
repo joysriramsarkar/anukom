@@ -1,0 +1,31 @@
+{
+  "out": "kaggle/data-clean/train_v1_clean_mix.jsonl",
+  "rows": 171081,
+  "bytes": 105623877,
+  "selected_by_lang": {
+    "en": 109391,
+    "zh": 18767,
+    "ja": 30683,
+    "ko": 12240
+  },
+  "dropped_dup_by_lang": {
+    "en": 609
+  },
+  "dropped_decontam_by_lang": {},
+  "en_cap": 110000,
+  "seed": 42,
+  "eval_sets_used_for_decontam": [
+    "data/eval/flores200_en_dev.jsonl",
+    "data/eval/flores200_en_devtest.jsonl",
+    "data/eval/flores200_ja_dev.jsonl",
+    "data/eval/flores200_ja_devtest.jsonl",
+    "data/eval/flores200_ko_dev.jsonl",
+    "data/eval/flores200_ko_devtest.jsonl",
+    "data/eval/flores200_zh_dev.jsonl",
+    "data/eval/flores200_zh_devtest.jsonl",
+    "data/eval/in22_gen.jsonl",
+    "data/eval/in22_conv.jsonl",
+    "data/eval/bn_ja_goodquality_dev.jsonl",
+    "data/eval/bn_ja_goodquality_test.jsonl"
+  ]
+}

@@ -18,7 +18,8 @@
 | `data/raw/` … | আসল ডেটা (git-ignored) |
 | `eval/`, `reports/` | বেঞ্চমার্ক ও রিপোর্ট |
 | `docs/` | [সেটআপ](docs/SETUP.md), [স্টাইল গাইড](docs/style_guide.md), [অ্যানোটেশন স্পেক](docs/annotation_spec.md), [ক্লাউড GPU](docs/CLOUD_GPU.md), [AWS GPU](docs/AWS_GPU.md) |
-| `service/` | FastAPI + Gradio ডেমো (পরে) |
+| `app.py` | Gradio + CTranslate2 INT8 রিসার্চ ডেমো (NLLB-600M; Apache রিলিজ নয়) |
+| `eval/` | chrF++/BLEU + COMET (`eval/eval_comet.py`) মূল্যায়ন |
 
 ## দ্রুত শুরু
 

@@ -1,5 +1,5 @@
 version: 1
-updated: '2026-12-09'
+updated: '2026-12-15'
 storage:
   wsl_root: /home/joy/projects/onucom/data
   wsl_free_gb: 839
@@ -201,14 +201,14 @@ sources:
   - en
   - bn
   pairs: 2043
-  license: CC-BY (verify)
-  license_tier: attribution
+  license: Research only (QCRI; verified 2026-12-15)
+  license_tier: unknown
   priority: P0
   size_mb: 1.0
   url: https://object.pouta.csc.fi/OPUS-QED/v2.0a/moses/bn-en.txt.zip
   local: data/raw/opus/QED-en-bn
   status: downloaded
-  notes: Educational subtitles.
+  notes: Educational subtitles. QCRI license is research-only (not CC-BY) — excluded from release and public datasets.
 - id: opus_anuvaad
   name: Anuvaad en-bn
   kind: parallel
@@ -216,14 +216,14 @@ sources:
   - en
   - bn
   pairs: 1001740
-  license: CC-BY-4.0 (verify)
+  license: CC-BY-4.0
   license_tier: attribution
   priority: P0
   size_mb: 74.3
   url: https://object.pouta.csc.fi/OPUS-Anuvaad/v1/moses/bn-en.txt.zip
   local: data/raw/opus/Anuvaad-en-bn
   status: downloaded
-  notes: Large, mixed-domain; filter hard.
+  notes: Large, mixed-domain; filter hard. License verified 2026-12-15 (OPUS page + upstream GitHub LICENSE = CC-BY-4.0).
 - id: opus_ccaligned
   name: CCAligned en-bn
   kind: parallel
@@ -267,9 +267,8 @@ sources:
   priority: P1
   size_mb: 591.6
   url: https://object.pouta.csc.fi/OPUS-CCMatrix/v1/moses/bn-en.txt.zip
-  local: data/raw/opus/CCMatrix-en-bn
   status: planned
-  notes: Volume only; quality low. Use after baseline.
+  notes: Volume only; quality low. Use after baseline. Not downloaded; no local path on disk.
 - id: opus_nllb
   name: NLLB mined en-bn
   kind: parallel
@@ -282,9 +281,8 @@ sources:
   priority: P1
   size_mb: 3282.3
   url: https://object.pouta.csc.fi/OPUS-NLLB/v1/moses/bn-en.txt.zip
-  local: data/raw/opus/NLLB-en-bn
   status: planned
-  notes: 62M pairs, 3.2 GB compressed. NC — research only.
+  notes: 62M pairs, 3.2 GB compressed. NC — research only. Not downloaded; no local path on disk.
 - id: samanantar_bn
   name: Samanantar bn
   kind: parallel
@@ -314,9 +312,9 @@ sources:
   size_mb: 132702
   gated: auto
   hf_id: ai4bharat/BPCC
-  local: data/raw/bpcc
+  local: data/interim/bpcc_bn.jsonl
   status: sampled
-  notes: 132.7 GB total all languages; do NOT download whole. Stream/sample en-bn config only after token.
+  notes: 132.7 GB total all languages; do NOT download whole. The extracted en-bn sample is at data/interim/bpcc_bn.jsonl (data/raw/bpcc was never created).
 - id: wikipedia_bn
   name: Bengali Wikipedia dump
   kind: monolingual
@@ -344,9 +342,8 @@ sources:
   gated: auto
   hf_id: uonlp/CulturaX
   hf_config: bn
-  local: data/raw/mono/culturax
   status: planned
-  notes: 20 TB total; bn shard estimate ~5 GB. Sample 1-2M sentences only.
+  notes: 20 TB total; bn shard estimate ~5 GB. Sample 1-2M sentences only. Not downloaded; no local path on disk.
 - id: oscar_bn
   name: OSCAR 23.01 bn
   kind: monolingual
@@ -359,9 +356,8 @@ sources:
   size_mb: 3000
   gated: manual
   hf_id: oscar-corpus/OSCAR-2301
-  local: data/raw/mono/oscar
   status: planned
-  notes: 4 TB total; bn shard estimate 2-3 GB. Manual gated.
+  notes: 4 TB total; bn shard estimate 2-3 GB. Manual gated. Not downloaded; no local path on disk.
 - id: gold_4b
   name: Anukom Gold-4B
   kind: gold
@@ -379,3 +375,48 @@ sources:
   local: data/gold
   status: planned
   notes: 20-50k human-verified simple-Bangla pairs; 4 languages x 8 domains.
+- id: en_bn_dedup
+  name: Anukom en→bn exact-deduplicated union
+  kind: parallel
+  langs:
+  - en
+  - bn
+  pairs: 7751907
+  license: mixed (upstream opus/samanantar/bpcc)
+  license_tier: mixed / varies by row
+  priority: P0
+  local: data/processed/en_bn_dedup.jsonl
+  status: derived
+  notes: Exact normalized-pair dedup of opus/*.jsonl (6,402,547) + samanantar_bn_clean (1,405,283) + bpcc_bn_clean (115,162); 7,922,992 input rows -> 7,751,907 unique, 171,085 duplicates dropped. See reports/cross_corpus_dedup.md.
+- id: release_v1_train_clean_dedup
+  name: Anukom release_v1_train_clean exact-deduplicated against en→bn union
+  kind: parallel
+  langs:
+  - en
+  - zh
+  - ja
+  - ko
+  - bn
+  pairs: 48990
+  license: mixed (follows source rows)
+  license_tier: attribution/sharealike/nc/unknown per row
+  priority: P0
+  local: data/processed/release_v1_train_clean_dedup.jsonl
+  status: derived
+  notes: release_v1_train_clean.jsonl (842,406 rows) deduplicated against en_bn_dedup plus itself; 48,990 new unique rows, 793,416 duplicates dropped. Exact-pair disjoint from en_bn_dedup.
+- id: train_v1_balanced_clean_dedup
+  name: Anukom train_v1_balanced_clean exact-deduplicated against en→bn + release
+  kind: parallel
+  langs:
+  - en
+  - zh
+  - ja
+  - ko
+  - bn
+  pairs: 10050
+  license: mixed (follows source rows)
+  license_tier: mixed / varies by row
+  priority: P0
+  local: data/processed/train_v1_balanced_clean_dedup.jsonl
+  status: derived
+  notes: train_v1_balanced_clean.jsonl (538,006 rows) deduplicated against en_bn_dedup, release_v1_train_clean_dedup, and itself; 10,050 new unique rows, 527,956 duplicates dropped. Exact-pair disjoint from both earlier outputs.

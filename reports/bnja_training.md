@@ -1,5 +1,7 @@
 # BN–JA Corpus Training (mT5 LoRA, local GPU) — ১৪ ডিসেম্বর ২০২৬
 
+> **নোট (১৫ ডিসেম্বর ২০২৬):** নিচের 335-বাক্যের held-out সেটটি ১৫ ডিসেম্বরের split-rebuild-এর আগের পুরনো স্প্লিট — নতুন স্প্লিটে (`data/interim/bnja_heldout_sentences.jsonl`, ৫১১ বাক্য) এই স্কোর সরাসরি তুলনীয় নয়। একই 335-বাক্যের প্রেডিকশনে COMET = **0.5668** (chrF++ 17.08); বিস্তারিত [`reports/comet_baseline.md`](comet_baseline.md)।
+
 ## নতুন ডেটা মার্জ
 
 `bn_ja_pairs_1001_1300.json` (300 জোড়া, id 1001–1300; ক্যাটাগরি:

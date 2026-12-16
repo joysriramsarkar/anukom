@@ -1,0 +1,328 @@
+{
+  "total": 44317,
+  "chunk_size": 1000,
+  "source_input": "kaggle/output-madlad-synth/madlad_synth_bn_clean.jsonl",
+  "normalized_fields": {
+    "target": "strip leading/trailing whitespace"
+  },
+  "rows_with_target_whitespace_trimmed": 27490,
+  "duplicate_ids": 0,
+  "duplicate_pairs": 0,
+  "chunks": [
+    {
+      "chunk": "synthetic_ja_000.jsonl",
+      "start_index": 0,
+      "count": 1000,
+      "first_id": "madlad-opus-ja-alt-0",
+      "last_id": "madlad-opus-ja-alt-1408"
+    },
+    {
+      "chunk": "synthetic_ja_001.jsonl",
+      "start_index": 1000,
+      "count": 1000,
+      "first_id": "madlad-opus-ja-alt-1409",
+      "last_id": "madlad-opus-ja-alt-2756"
+    },
+    {
+      "chunk": "synthetic_ja_002.jsonl",
+      "start_index": 2000,
+      "count": 1000,
+      "first_id": "madlad-opus-ja-alt-2757",
+      "last_id": "madlad-opus-ja-alt-4297"
+    },
+    {
+      "chunk": "synthetic_ja_003.jsonl",
+      "start_index": 3000,
+      "count": 1000,
+      "first_id": "madlad-opus-ja-alt-4299",
+      "last_id": "madlad-opus-ja-alt-5798"
+    },
+    {
+      "chunk": "synthetic_ja_004.jsonl",
+      "start_index": 4000,
+      "count": 1000,
+      "first_id": "madlad-opus-ja-alt-5799",
+      "last_id": "madlad-opus-ja-alt-7257"
+    },
+    {
+      "chunk": "synthetic_ja_005.jsonl",
+      "start_index": 5000,
+      "count": 1000,
+      "first_id": "madlad-opus-ja-alt-7258",
+      "last_id": "madlad-opus-ja-alt-8910"
+    },
+    {
+      "chunk": "synthetic_ja_006.jsonl",
+      "start_index": 6000,
+      "count": 1000,
+      "first_id": "madlad-opus-ja-alt-8911",
+      "last_id": "madlad-opus-ja-alt-10231"
+    },
+    {
+      "chunk": "synthetic_ja_007.jsonl",
+      "start_index": 7000,
+      "count": 1000,
+      "first_id": "madlad-opus-ja-alt-10234",
+      "last_id": "madlad-opus-ja-alt-11796"
+    },
+    {
+      "chunk": "synthetic_ja_008.jsonl",
+      "start_index": 8000,
+      "count": 1000,
+      "first_id": "madlad-opus-ja-alt-11800",
+      "last_id": "madlad-opus-ja-alt-13148"
+    },
+    {
+      "chunk": "synthetic_ja_009.jsonl",
+      "start_index": 9000,
+      "count": 1000,
+      "first_id": "madlad-opus-ja-alt-13149",
+      "last_id": "madlad-opus-ja-alt-14483"
+    },
+    {
+      "chunk": "synthetic_ja_010.jsonl",
+      "start_index": 10000,
+      "count": 1000,
+      "first_id": "madlad-opus-ja-alt-14485",
+      "last_id": "madlad-opus-ja-alt-15939"
+    },
+    {
+      "chunk": "synthetic_ja_011.jsonl",
+      "start_index": 11000,
+      "count": 1000,
+      "first_id": "madlad-opus-ja-alt-15941",
+      "last_id": "madlad-opus-ja-alt-17436"
+    },
+    {
+      "chunk": "synthetic_ja_012.jsonl",
+      "start_index": 12000,
+      "count": 1000,
+      "first_id": "madlad-opus-ja-alt-17437",
+      "last_id": "madlad-opus-ja-kde4-4198"
+    },
+    {
+      "chunk": "synthetic_ja_013.jsonl",
+      "start_index": 13000,
+      "count": 1000,
+      "first_id": "madlad-opus-ja-kde4-4200",
+      "last_id": "madlad-opus-ja-kde4-6997"
+    },
+    {
+      "chunk": "synthetic_ja_014.jsonl",
+      "start_index": 14000,
+      "count": 1000,
+      "first_id": "madlad-opus-ja-kde4-6998",
+      "last_id": "madlad-opus-ja-kde4-10434"
+    },
+    {
+      "chunk": "synthetic_ja_015.jsonl",
+      "start_index": 15000,
+      "count": 1000,
+      "first_id": "madlad-opus-ja-kde4-10435",
+      "last_id": "madlad-opus-ja-kde4-17180"
+    },
+    {
+      "chunk": "synthetic_ja_016.jsonl",
+      "start_index": 16000,
+      "count": 1000,
+      "first_id": "madlad-opus-ja-kde4-17181",
+      "last_id": "madlad-opus-ja-kde4-21028"
+    },
+    {
+      "chunk": "synthetic_ja_017.jsonl",
+      "start_index": 17000,
+      "count": 1000,
+      "first_id": "madlad-opus-ja-kde4-21047",
+      "last_id": "madlad-opus-ja-kde4-24912"
+    },
+    {
+      "chunk": "synthetic_ja_018.jsonl",
+      "start_index": 18000,
+      "count": 1000,
+      "first_id": "madlad-opus-ja-kde4-24913",
+      "last_id": "madlad-opus-ja-kde4-27996"
+    },
+    {
+      "chunk": "synthetic_ja_019.jsonl",
+      "start_index": 19000,
+      "count": 1000,
+      "first_id": "madlad-opus-ja-kde4-27997",
+      "last_id": "madlad-opus-ja-ted2020-448"
+    },
+    {
+      "chunk": "synthetic_ja_020.jsonl",
+      "start_index": 20000,
+      "count": 1000,
+      "first_id": "madlad-opus-ja-ted2020-449",
+      "last_id": "madlad-opus-ja-ted2020-1732"
+    },
+    {
+      "chunk": "synthetic_ja_021.jsonl",
+      "start_index": 21000,
+      "count": 1000,
+      "first_id": "madlad-opus-ja-ted2020-1733",
+      "last_id": "madlad-opus-ja-ted2020-3050"
+    },
+    {
+      "chunk": "synthetic_ja_022.jsonl",
+      "start_index": 22000,
+      "count": 1000,
+      "first_id": "madlad-opus-ja-ted2020-3051",
+      "last_id": "madlad-opus-ja-ted2020-4357"
+    },
+    {
+      "chunk": "synthetic_ja_023.jsonl",
+      "start_index": 23000,
+      "count": 1000,
+      "first_id": "madlad-opus-ja-ted2020-4358",
+      "last_id": "madlad-opus-ja-ted2020-5673"
+    },
+    {
+      "chunk": "synthetic_ja_024.jsonl",
+      "start_index": 24000,
+      "count": 1000,
+      "first_id": "madlad-opus-ja-ted2020-5674",
+      "last_id": "madlad-opus-ja-ted2020-6979"
+    },
+    {
+      "chunk": "synthetic_ja_025.jsonl",
+      "start_index": 25000,
+      "count": 1000,
+      "first_id": "madlad-opus-ja-ted2020-6980",
+      "last_id": "madlad-opus-ja-ted2020-8290"
+    },
+    {
+      "chunk": "synthetic_ja_026.jsonl",
+      "start_index": 26000,
+      "count": 1000,
+      "first_id": "madlad-opus-ja-ted2020-8293",
+      "last_id": "madlad-opus-ja-ted2020-9630"
+    },
+    {
+      "chunk": "synthetic_ja_027.jsonl",
+      "start_index": 27000,
+      "count": 1000,
+      "first_id": "madlad-opus-ja-ted2020-9631",
+      "last_id": "madlad-opus-ja-wikimatrix-630"
+    },
+    {
+      "chunk": "synthetic_ja_028.jsonl",
+      "start_index": 28000,
+      "count": 1000,
+      "first_id": "madlad-opus-ja-wikimatrix-631",
+      "last_id": "madlad-opus-ja-wikimatrix-2040"
+    },
+    {
+      "chunk": "synthetic_ja_029.jsonl",
+      "start_index": 29000,
+      "count": 1000,
+      "first_id": "madlad-opus-ja-wikimatrix-2041",
+      "last_id": "madlad-opus-ja-wikimatrix-3458"
+    },
+    {
+      "chunk": "synthetic_ja_030.jsonl",
+      "start_index": 30000,
+      "count": 1000,
+      "first_id": "madlad-opus-ja-wikimatrix-3459",
+      "last_id": "madlad-opus-ja-wikimatrix-4912"
+    },
+    {
+      "chunk": "synthetic_ja_031.jsonl",
+      "start_index": 31000,
+      "count": 1000,
+      "first_id": "madlad-opus-ja-wikimatrix-4914",
+      "last_id": "madlad-opus-ja-wikimatrix-6313"
+    },
+    {
+      "chunk": "synthetic_ja_032.jsonl",
+      "start_index": 32000,
+      "count": 1000,
+      "first_id": "madlad-opus-ja-wikimatrix-6315",
+      "last_id": "madlad-opus-ja-wikimatrix-7767"
+    },
+    {
+      "chunk": "synthetic_ja_033.jsonl",
+      "start_index": 33000,
+      "count": 1000,
+      "first_id": "madlad-opus-ja-wikimatrix-7768",
+      "last_id": "madlad-opus-ja-wikimatrix-9196"
+    },
+    {
+      "chunk": "synthetic_ja_034.jsonl",
+      "start_index": 34000,
+      "count": 1000,
+      "first_id": "madlad-opus-ja-wikimatrix-9197",
+      "last_id": "madlad-opus-ja-wikimatrix-10666"
+    },
+    {
+      "chunk": "synthetic_ja_035.jsonl",
+      "start_index": 35000,
+      "count": 1000,
+      "first_id": "madlad-opus-ja-wikimatrix-10667",
+      "last_id": "madlad-opus-ja-wikimatrix-12192"
+    },
+    {
+      "chunk": "synthetic_ja_036.jsonl",
+      "start_index": 36000,
+      "count": 1000,
+      "first_id": "madlad-opus-ja-wikimatrix-12194",
+      "last_id": "madlad-opus-ja-wikimatrix-13638"
+    },
+    {
+      "chunk": "synthetic_ja_037.jsonl",
+      "start_index": 37000,
+      "count": 1000,
+      "first_id": "madlad-opus-ja-wikimatrix-13639",
+      "last_id": "madlad-opus-ja-wikimatrix-15094"
+    },
+    {
+      "chunk": "synthetic_ja_038.jsonl",
+      "start_index": 38000,
+      "count": 1000,
+      "first_id": "madlad-opus-ja-wikimatrix-15097",
+      "last_id": "madlad-opus-ja-wikimatrix-16585"
+    },
+    {
+      "chunk": "synthetic_ja_039.jsonl",
+      "start_index": 39000,
+      "count": 1000,
+      "first_id": "madlad-opus-ja-wikimatrix-16588",
+      "last_id": "madlad-opus-ja-wikimatrix-18092"
+    },
+    {
+      "chunk": "synthetic_ja_040.jsonl",
+      "start_index": 40000,
+      "count": 1000,
+      "first_id": "madlad-opus-ja-wikimatrix-18093",
+      "last_id": "madlad-opus-ja-wikimatrix-19569"
+    },
+    {
+      "chunk": "synthetic_ja_041.jsonl",
+      "start_index": 41000,
+      "count": 1000,
+      "first_id": "madlad-opus-ja-wikimatrix-19570",
+      "last_id": "madlad-opus-ja-wikimatrix-21022"
+    },
+    {
+      "chunk": "synthetic_ja_042.jsonl",
+      "start_index": 42000,
+      "count": 1000,
+      "first_id": "madlad-opus-ja-wikimatrix-21023",
+      "last_id": "madlad-opus-ja-wikimatrix-22437"
+    },
+    {
+      "chunk": "synthetic_ja_043.jsonl",
+      "start_index": 43000,
+      "count": 1000,
+      "first_id": "madlad-opus-ja-wikimatrix-22439",
+      "last_id": "madlad-opus-ja-wikimatrix-23944"
+    },
+    {
+      "chunk": "synthetic_ja_044.jsonl",
+      "start_index": 44000,
+      "count": 317,
+      "first_id": "madlad-opus-ja-wikimatrix-23945",
+      "last_id": "madlad-opus-ja-wikimatrix-24413"
+    }
+  ]
+}

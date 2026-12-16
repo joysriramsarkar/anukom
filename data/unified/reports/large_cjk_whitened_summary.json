@@ -1,0 +1,64 @@
+{
+  "threshold": 0.2,
+  "calibration": {
+    "zh": {
+      "good_keep": 0.9,
+      "shuffled_keep": 0.018
+    },
+    "ja": {
+      "good_keep": 0.925,
+      "shuffled_keep": 0.007
+    },
+    "ko": {
+      "good_keep": 0.935,
+      "shuffled_keep": 0.013
+    }
+  },
+  "files": [
+    {
+      "file": "data/processed/train_v1_balanced_clean.jsonl",
+      "kept_total": 538006,
+      "kept_en": 479060,
+      "kept_cjk": {
+        "ja": 27939,
+        "ko": 12240,
+        "zh": 18767
+      },
+      "dropped_cjk": {
+        "ja": 24930,
+        "ko": 13789,
+        "zh": 12719
+      }
+    },
+    {
+      "file": "data/processed/release_v1_train_clean.jsonl",
+      "kept_total": 842406,
+      "kept_en": 793444,
+      "kept_cjk": {
+        "ja": 23549,
+        "ko": 6824,
+        "zh": 18589
+      },
+      "dropped_cjk": {
+        "ja": 21273,
+        "ko": 10683,
+        "zh": 12257
+      }
+    },
+    {
+      "file": "data/processed/research_v1_train_clean.jsonl",
+      "kept_total": 5071254,
+      "kept_en": 5012308,
+      "kept_cjk": {
+        "ja": 27939,
+        "ko": 12240,
+        "zh": 18767
+      },
+      "dropped_cjk": {
+        "ja": 24930,
+        "ko": 13789,
+        "zh": 12719
+      }
+    }
+  ]
+}

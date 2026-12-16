@@ -1,0 +1,31 @@
+{
+  "input": "/tmp/_syn_test.jsonl",
+  "output": "/tmp/_syn_test_clean.jsonl",
+  "total": 3,
+  "kept": 1,
+  "dropped": 2,
+  "keep_pct": 33.33,
+  "by_lang_in": {
+    "en": 3
+  },
+  "by_lang_out": {
+    "en": 1
+  },
+  "reasons": {
+    "duplicate": 2
+  },
+  "eval_decontam_sets": [
+    "data/eval/flores200_en_dev.jsonl",
+    "data/eval/flores200_en_devtest.jsonl",
+    "data/eval/flores200_ja_dev.jsonl",
+    "data/eval/flores200_ja_devtest.jsonl",
+    "data/eval/flores200_ko_dev.jsonl",
+    "data/eval/flores200_ko_devtest.jsonl",
+    "data/eval/flores200_zh_dev.jsonl",
+    "data/eval/flores200_zh_devtest.jsonl",
+    "data/eval/in22_gen.jsonl",
+    "data/eval/in22_conv.jsonl",
+    "data/eval/bn_ja_goodquality_dev.jsonl",
+    "data/eval/bn_ja_goodquality_test.jsonl"
+  ]
+}

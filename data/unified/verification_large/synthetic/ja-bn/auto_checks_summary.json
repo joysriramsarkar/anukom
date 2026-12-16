@@ -1,0 +1,21 @@
+{
+  "rows": 44317,
+  "flag_counts": {
+    "latin_words_source": 4461,
+    "unbalanced_quotes": 1202,
+    "latin_words_target": 693,
+    "digit_number_mismatch": 559,
+    "low_ja_kana": 276,
+    "foreign_arabic": 25,
+    "foreign_greek": 18,
+    "foreign_cyrillic": 11,
+    "cjk_in_target": 8,
+    "low_bengali_script": 5,
+    "hangul_in_source": 2,
+    "foreign_hebrew": 2,
+    "foreign_devanagari": 1,
+    "hangul_in_target": 1,
+    "foreign_thai": 1
+  },
+  "note": "Deterministic diagnostic flags only; verdicts are semantic judgments."
+}

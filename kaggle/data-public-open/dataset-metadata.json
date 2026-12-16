@@ -1,0 +1,11 @@
+{
+  "title": "Anukom Bengali clean parallel dataset (CC-BY-SA)",
+  "id": "joysriramsarkar/anukom-bn-clean-open",
+  "licenses": [
+    {
+      "name": "CC-BY-SA-4.0"
+    }
+  ],
+  "isPrivate": false,
+  "description": "Cleaned 814,625-pair parallel dataset for en/zh/ja/ko -> bn translation (Anuvaad + ALT + WikiMatrix via OPUS; FLORES-200 eval slices). Quality filtered, exact-deduped, 13-gram decontaminated. Dataset licensed CC-BY-SA-4.0; see ATTRIBUTION.md for per-source licenses, links and modifications."
+}

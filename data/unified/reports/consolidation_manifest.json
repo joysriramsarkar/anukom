@@ -1,0 +1,1096 @@
+{
+  "created_at": "2026-12-15T10:44:05Z",
+  "canonical_by_language": {
+    "counts": {
+      "en-bn": 7752001,
+      "ja-bn": 27939,
+      "ko-bn": 12240,
+      "zh-bn": 18767
+    },
+    "total": 7810947,
+    "per_source": {
+      "en-bn": {
+        "data/processed/en_bn_dedup.jsonl": 7751907,
+        "data/processed/release_v1_train_clean_dedup.jsonl": 28,
+        "data/processed/train_v1_balanced_clean_dedup.jsonl": 66
+      },
+      "ja-bn": {
+        "data/processed/release_v1_train_clean_dedup.jsonl": 23549,
+        "data/processed/train_v1_balanced_clean_dedup.jsonl": 4390
+      },
+      "ko-bn": {
+        "data/processed/release_v1_train_clean_dedup.jsonl": 6824,
+        "data/processed/train_v1_balanced_clean_dedup.jsonl": 5416
+      },
+      "zh-bn": {
+        "data/processed/release_v1_train_clean_dedup.jsonl": 18589,
+        "data/processed/train_v1_balanced_clean_dedup.jsonl": 178
+      }
+    },
+    "files": {
+      "en-bn": "data/unified/by_language/en-bn/en_bn.jsonl",
+      "ja-bn": "data/unified/by_language/ja-bn/ja_bn.jsonl",
+      "ko-bn": "data/unified/by_language/ko-bn/ko_bn.jsonl",
+      "zh-bn": "data/unified/by_language/zh-bn/zh_bn.jsonl"
+    }
+  },
+  "curated_ja_bn": {
+    "canonical_rows": 3481,
+    "v2_rows": 1482,
+    "new_rows_added": 1999,
+    "new_files": [
+      {
+        "file": "Qwen_json_20261215_m08np10o8.json",
+        "input_rows": 100,
+        "added_canonical": 100,
+        "bytes": 116034
+      },
+      {
+        "file": "Qwen_json_20261215_s9lsdctof.json",
+        "input_rows": 101,
+        "added_canonical": 101,
+        "bytes": 110829
+      },
+      {
+        "file": "bn_ja_pairs_1301_1600.json",
+        "input_rows": 300,
+        "added_canonical": 300,
+        "bytes": 152422
+      },
+      {
+        "file": "bn_ja_pairs_1601_1900.json",
+        "input_rows": 300,
+        "added_canonical": 300,
+        "bytes": 159057
+      },
+      {
+        "file": "deepseek bn-jp.json",
+        "input_rows": 300,
+        "added_canonical": 299,
+        "bytes": 85442
+      },
+      {
+        "file": "deepseek_json_20261215_78a84d.json",
+        "input_rows": 500,
+        "added_canonical": 500,
+        "bytes": 90628
+      },
+      {
+        "file": "deepseek_json_20261215_b7586b.json",
+        "input_rows": 200,
+        "added_canonical": 199,
+        "bytes": 47750
+      },
+      {
+        "file": "deepseek_json_20261215_bca247.json",
+        "input_rows": 100,
+        "added_canonical": 100,
+        "bytes": 33716
+      },
+      {
+        "file": "gpt bn-jp.json",
+        "input_rows": 100,
+        "added_canonical": 100,
+        "bytes": 101885
+      }
+    ],
+    "dropped_exact_duplicates": 2,
+    "dropped_duplicate_details": [
+      {
+        "source_file": "deepseek bn-jp.json",
+        "orig_id": 3156,
+        "duplicate_of": 2340,
+        "bn": "ভাইবোনের ঝগড়া থাকতে পারে, কিন্তু বিপদে প্রথম পাশে দাঁড়ায় তারাই।",
+        "ja": "きょうだいは喧嘩することもありますが、困ったとき最初にそばに来てくれます。",
+        "category": "ভাইবোন"
+      },
+      {
+        "source_file": "deepseek_json_20261215_b7586b.json",
+        "orig_id": 3406,
+        "duplicate_of": 2641,
+        "bn": "বন্ধুর সঙ্গে সৎ থাকলে সম্পর্ক দীর্ঘ হয়।",
+        "ja": "友人に誠実でいれば、関係は長続きします。",
+        "category": "বন্ধুত্ব"
+      }
+    ],
+    "resolved_orig_id_conflicts": [
+      {
+        "orig_id": 3900,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3901,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3902,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3903,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3904,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3905,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3906,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3907,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3908,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3909,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3910,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3911,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3912,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3913,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3914,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3915,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3916,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3917,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3918,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3919,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3920,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3921,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3922,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3923,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3924,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3925,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3926,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3927,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3928,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3929,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3930,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3931,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3932,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3933,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3934,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3935,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3936,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3937,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3938,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3939,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3940,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3941,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3942,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3943,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3944,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3945,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3946,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3947,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3948,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3949,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3950,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3951,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3952,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3953,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3954,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3955,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3956,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3957,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3958,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3959,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3960,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3961,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3962,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3963,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3964,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3965,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3966,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3967,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3968,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3969,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3970,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3971,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3972,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3973,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3974,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3975,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3976,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3977,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3978,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3979,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3980,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3981,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3982,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3983,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3984,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3985,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3986,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3987,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3988,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3989,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3990,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3991,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3992,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3993,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3994,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3995,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3996,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3997,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3998,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      },
+      {
+        "orig_id": 3999,
+        "source_files": [
+          "deepseek_json_20261215_78a84d.json",
+          "deepseek_json_20261215_bca247.json"
+        ],
+        "distinct_pairs": 2
+      }
+    ],
+    "output": "data/unified/curated/ja-bn/curated_ja_bn.jsonl"
+  },
+  "snapshots": [
+    {
+      "source": "data/processed/en_bn_dedup.jsonl",
+      "snapshot": "data/unified/snapshots/data/processed/en_bn_dedup.jsonl",
+      "mode": "hardlink",
+      "bytes": 3505859917
+    },
+    {
+      "source": "data/processed/release_v1_train_clean_dedup.jsonl",
+      "snapshot": "data/unified/snapshots/data/processed/release_v1_train_clean_dedup.jsonl",
+      "mode": "hardlink",
+      "bytes": 33725535
+    },
+    {
+      "source": "data/processed/train_v1_balanced_clean_dedup.jsonl",
+      "snapshot": "data/unified/snapshots/data/processed/train_v1_balanced_clean_dedup.jsonl",
+      "mode": "hardlink",
+      "bytes": 7232386
+    },
+    {
+      "source": "data/processed/research_v1_train_clean.jsonl",
+      "snapshot": "data/unified/snapshots/data/processed/research_v1_train_clean.jsonl",
+      "mode": "hardlink",
+      "bytes": 2639211354
+    },
+    {
+      "source": "data/processed/release_v1_train_clean.jsonl",
+      "snapshot": "data/unified/snapshots/data/processed/release_v1_train_clean.jsonl",
+      "mode": "hardlink",
+      "bytes": 510005671
+    },
+    {
+      "source": "data/processed/train_v1_balanced_clean.jsonl",
+      "snapshot": "data/unified/snapshots/data/processed/train_v1_balanced_clean.jsonl",
+      "mode": "hardlink",
+      "bytes": 289248848
+    },
+    {
+      "source": "data/processed/train_100k_clean_v2.jsonl",
+      "snapshot": "data/unified/snapshots/data/processed/train_100k_clean_v2.jsonl",
+      "mode": "hardlink",
+      "bytes": 44645758
+    },
+    {
+      "source": "data/processed/train_100k_cjk_filtered.jsonl",
+      "snapshot": "data/unified/snapshots/data/processed/train_100k_cjk_filtered.jsonl",
+      "mode": "hardlink",
+      "bytes": 8337222
+    },
+    {
+      "source": "data/interim/samanantar_bn_clean.jsonl",
+      "snapshot": "data/unified/snapshots/data/interim/samanantar_bn_clean.jsonl",
+      "mode": "hardlink",
+      "bytes": 654250960
+    },
+    {
+      "source": "data/interim/bpcc_bn_clean.jsonl",
+      "snapshot": "data/unified/snapshots/data/interim/bpcc_bn_clean.jsonl",
+      "mode": "hardlink",
+      "bytes": 71246121
+    }
+  ],
+  "total_canonical_cleaned_pairs": 7810947,
+  "total_curated_ja_bn_pairs": 3481,
+  "all_pairs_total": 7814428,
+  "seconds": 101.2,
+  "semantic_verification": {
+    "scope": "data/unified/curated/ja-bn/curated_ja_bn.jsonl (all curated bn-ja pairs)",
+    "counts": {
+      "very_good": 3014,
+      "medium": 377,
+      "rejected": 90
+    },
+    "percent": {
+      "very_good": 86.58,
+      "medium": 10.83,
+      "rejected": 2.59
+    },
+    "report": "data/unified/reports/curated_verification_report.md",
+    "summary": "data/unified/reports/curated_verification_summary.json",
+    "categories": {
+      "very_good": "data/unified/curated/ja-bn/by_quality/very_good/curated_ja_bn.jsonl",
+      "medium": "data/unified/curated/ja-bn/by_quality/medium/curated_ja_bn.jsonl",
+      "rejected": "data/unified/curated/ja-bn/by_quality/rejected/curated_ja_bn.jsonl"
+    },
+    "large_corpora_note": "The 7,810,947 canonical big-corpus pairs retain deterministic cleaning + dedup; they were not individually LLM/human semantically re-labeled in this pass."
+  },
+  "semantic_verification_cjk": {
+    "scope": "CJK→Bengali cleaned corpus (ja-bn + ko-bn + zh-bn)",
+    "total": 58946,
+    "counts": {
+      "medium": 18254,
+      "very_good": 31364,
+      "rejected": 9328
+    },
+    "percent": {
+      "very_good": 53.21,
+      "medium": 30.97,
+      "rejected": 15.82
+    },
+    "by_language": {
+      "ja": {
+        "rows_verified": 27939,
+        "pending": 0,
+        "counts": {
+          "medium": 8789,
+          "very_good": 14631,
+          "rejected": 4519
+        }
+      },
+      "ko": {
+        "rows_verified": 12240,
+        "pending": 0,
+        "counts": {
+          "very_good": 6549,
+          "medium": 3509,
+          "rejected": 2182
+        }
+      },
+      "zh": {
+        "rows_verified": 18767,
+        "pending": 0,
+        "counts": {
+          "medium": 5956,
+          "very_good": 10184,
+          "rejected": 2627
+        }
+      }
+    },
+    "report": "data/unified/reports/cjk_verification_report.md",
+    "summary": "data/unified/reports/cjk_verification_summary.json",
+    "outputs_root": "data/unified/verified/cjk/",
+    "complete": true
+  },
+  "synthetic_ja_bn": {
+    "path": "data/unified/synthetic/ja-bn/synthetic_ja_bn_verified.jsonl",
+    "rows": 44317,
+    "by_quality": {
+      "very_good": "data/unified/synthetic/ja-bn/by_quality/very_good/synthetic_ja_bn.jsonl",
+      "medium": "data/unified/synthetic/ja-bn/by_quality/medium/synthetic_ja_bn.jsonl",
+      "rejected": "data/unified/synthetic/ja-bn/by_quality/rejected/synthetic_ja_bn.jsonl"
+    },
+    "provenance": "synthetic:madlad400-3b-mt",
+    "teacher": "google/madlad400-3b-mt",
+    "license": "Apache-2.0 teacher; synthetic output",
+    "license_tier": "open",
+    "source_clean_input": "kaggle/output-madlad-synth/madlad_synth_bn_clean.jsonl",
+    "normalized_fields": {
+      "target": "strip leading/trailing whitespace"
+    },
+    "verification_base": "data/unified/verification_large/synthetic/ja-bn",
+    "note": "Synthetic teacher-generated ja→bn pool kept separate from by_language canonical public/attribution corpus to preserve provenance and license-tier separation."
+  },
+  "total_synthetic_ja_bn_pairs": 44317,
+  "semantic_verification_synthetic": {
+    "scope": "MADLAD-400-3B synthetic ja→bn cleaned pairs",
+    "total": 44317,
+    "counts": {
+      "very_good": 18283,
+      "medium": 19706,
+      "rejected": 6328
+    },
+    "percent": {
+      "very_good": 41.26,
+      "medium": 44.47,
+      "rejected": 14.28
+    },
+    "method": "pair-by-pair decision-model semantic verification (2-model ensemble where available, pplx-only fallback)",
+    "model": "opencode/jev-1.13-free + openrouter/perplexity/pplx-decider-v1.3:free",
+    "report": "data/unified/reports/synthetic_verification_report.md",
+    "summary": "data/unified/reports/synthetic_verification_summary.json",
+    "progress": "data/unified/reports/synthetic_verification_progress.json",
+    "outputs_root": "data/unified/synthetic/ja-bn/",
+    "verification_base": "data/unified/verification_large/synthetic/ja-bn",
+    "complete": true
+  }
+}

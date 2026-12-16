@@ -1,0 +1,33 @@
+{
+  "total": 44317,
+  "completed_rows": 44317,
+  "pending_rows": 0,
+  "completed_chunks": 45,
+  "total_chunks": 45,
+  "chunk_size": 1000,
+  "counts": {
+    "very_good": 18283,
+    "medium": 19706,
+    "rejected": 6328
+  },
+  "percent": {
+    "very_good": 41.26,
+    "medium": 44.47,
+    "rejected": 14.28
+  },
+  "errors": [],
+  "complete": true,
+  "validated_and_finalized": true,
+  "finalized_at_utc": "2026-12-16T12:28:19.303693+00:00",
+  "method": "pair-by-pair decision-model semantic verification (2-model ensemble where available, pplx-only fallback)",
+  "model": "opencode/jev-1.13-free + openrouter/perplexity/pplx-decider-v1.3:free",
+  "calibration": {
+    "sample": "200 stratified rows from human-audited ja-bn semantic verdicts",
+    "ensemble2_exact_accuracy": 0.825,
+    "ensemble2_reject_precision": 0.939,
+    "ensemble2_reject_recall": 0.939,
+    "pplx_only_threshold_0.60_exact_accuracy": 0.805,
+    "pplx_only_threshold_0.60_reject_precision": 0.92,
+    "pplx_only_threshold_0.60_reject_recall": 0.92
+  }
+}

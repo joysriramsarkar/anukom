@@ -44,3 +44,17 @@ BN: ২০০৭ সালের রাগবি বিশ্বকাপের 
 - ja-এর মোট ১,৩৩,৮৪৮-এর মধ্যে মাত্র ৪৫ হাজার (~৩৪%) হয়েছে; ko (৮০.৮k) ও zh (৭৭.২k) বাকি — পরের কোটা-সেশনে চালাতে হবে।
 - আউটপুট `kaggle/output-madlad-synth/madlad_synth_bn.jsonl` (২৬ MB) ও পরিষ্কার সংস্করণ `madlad_synth_bn_clean.jsonl` (gitignored)।
 - পরের ধাপ: এই সিনথেটিক (teacher) টার্গেট দিয়ে mT5-এ distillation/SFT — মাস্টারপ্ল্যানের Track A P3।
+
+## সেমান্টিক যাচাই ও ইউনিফায়েড কর্পাসে স্থান
+
+৪৪,৩১৭টি পরিষ্কার সিনথেটিক ja→bn জোড়া pair-by-pair decision-model যাচাই শেষ (Calibrated ensemble):
+
+| ক্যাটাগরি | জোড়া | শতাংশ |
+|---|---:|---:|
+| `very_good` | ১৮,২৮৩ | ৪১.২৬% |
+| `medium` | ১৯,৭০৬ | ৪৪.৪৭% |
+| `rejected` | ৬,৩২৮ | ১৪.২৮% |
+
+- Canonical অবস্থান: `data/unified/synthetic/ja-bn/synthetic_ja_bn_verified.jsonl` ও `by_quality/{very_good,medium,rejected}/synthetic_ja_bn.jsonl` (আলাদা synthetic tree; `by_language/ja-bn` পাবলিক পুলে মেশানো হয়নি—license tier `open` ও provenance আলাদা রাখতে)।
+- যাচাই ورکস্পেস: `data/unified/verification_large/synthetic/ja-bn/`; রিপোর্ট: `data/unified/reports/synthetic_verification_report.md`; manifest/README-তে রেজিস্টার্ড।
+- সব ৪৪,৩১৭ আইডি exactly once যাচাইকৃত, ০ error; target-এর leading-space artifact strip করা হয়েছে।

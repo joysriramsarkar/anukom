@@ -1,0 +1,324 @@
+{
+  "total": 7752001,
+  "completed_rows": 929400,
+  "pending_rows": 6822601,
+  "completed_chunks": 9294,
+  "total_chunks": 77521,
+  "chunk_size": 100,
+  "counts": {
+    "very_good": 300841,
+    "medium": 375217,
+    "rejected": 253342
+  },
+  "workers": 4,
+  "sub_batch": 100,
+  "model": "google/gemma-4-31b-it",
+  "prompt_version": "en-bn-compact-v1",
+  "prompt_sha256": "80e2bc05e52676f9db3a2778e9755f7523fb98208fc01cde7c8249d03fb5958d",
+  "server_url": "http://172.19.192.1:4200/api/experimental/generate",
+  "overall_rate_rows_per_sec": 102.839,
+  "recent_rate_rows_per_sec": 4.988,
+  "eta_hours_at_recent_rate": 379.94,
+  "failed_chunks_count": 5,
+  "failed_chunks": [
+    {
+      "chunk": 9223,
+      "error": "ChunkError: chunk 9223 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 16000, model: gemma-4-",
+      "at": 1797414798
+    },
+    {
+      "chunk": 9224,
+      "error": "ChunkError: chunk 9224 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 16000, model: gemma-4-",
+      "at": 1797414948
+    },
+    {
+      "chunk": 9241,
+      "error": "ChunkError: chunk 9241 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"service\":\"google\"}",
+      "at": 1797416363
+    },
+    {
+      "chunk": 9243,
+      "error": "ChunkError: chunk 9243 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 16000, model: gemma-4-",
+      "at": 1797416369
+    },
+    {
+      "chunk": 9287,
+      "error": "ChunkError: chunk 9287 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"service\":\"google\"}",
+      "at": 1797420749
+    }
+  ],
+  "errors": [
+    {
+      "chunk": 9204,
+      "attempt": 1,
+      "error": "ChunkError: chunk 9204 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
+      "at": 1797412759
+    },
+    {
+      "chunk": 9206,
+      "attempt": 1,
+      "error": "ChunkError: chunk 9206 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
+      "at": 1797412759
+    },
+    {
+      "chunk": 9207,
+      "attempt": 1,
+      "error": "ChunkError: chunk 9207 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
+      "at": 1797412759
+    },
+    {
+      "chunk": 9206,
+      "attempt": 2,
+      "error": "ChunkError: chunk 9206 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
+      "at": 1797412973
+    },
+    {
+      "chunk": 9215,
+      "attempt": 1,
+      "error": "ChunkError: chunk 9215 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
+      "at": 1797413469
+    },
+    {
+      "chunk": 9216,
+      "attempt": 1,
+      "error": "ChunkError: chunk 9216 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
+      "at": 1797413579
+    },
+    {
+      "chunk": 9216,
+      "attempt": 2,
+      "error": "ChunkError: chunk 9216 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"service\":\"google\"}",
+      "at": 1797413825
+    },
+    {
+      "chunk": 9223,
+      "attempt": 1,
+      "error": "ChunkError: chunk 9223 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"service\":\"google\"}",
+      "at": 1797414370
+    },
+    {
+      "chunk": 9224,
+      "attempt": 1,
+      "error": "ChunkError: chunk 9224 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"service\":\"google\"}",
+      "at": 1797414452
+    },
+    {
+      "chunk": 9223,
+      "attempt": 2,
+      "error": "ChunkError: chunk 9223 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
+      "at": 1797414584
+    },
+    {
+      "chunk": 9224,
+      "attempt": 2,
+      "error": "ChunkError: chunk 9224 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"service\":\"google\"}",
+      "at": 1797414759
+    },
+    {
+      "chunk": 9223,
+      "attempt": 3,
+      "error": "ChunkError: chunk 9223 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
+      "at": 1797414798
+    },
+    {
+      "chunk": 9224,
+      "attempt": 3,
+      "error": "ChunkError: chunk 9224 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
+      "at": 1797414948
+    },
+    {
+      "chunk": 9237,
+      "attempt": 1,
+      "error": "ChunkError: chunk 9237 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"service\":\"google\"}",
+      "at": 1797415178
+    },
+    {
+      "chunk": 9238,
+      "attempt": 1,
+      "error": "ChunkError: chunk 9238 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"service\":\"google\"}",
+      "at": 1797415316
+    },
+    {
+      "chunk": 9239,
+      "attempt": 1,
+      "error": "ChunkError: chunk 9239 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"service\":\"google\"}",
+      "at": 1797415386
+    },
+    {
+      "chunk": 9239,
+      "attempt": 2,
+      "error": "ChunkError: chunk 9239 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"service\":\"google\"}",
+      "at": 1797415630
+    },
+    {
+      "chunk": 9241,
+      "attempt": 1,
+      "error": "ChunkError: chunk 9241 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"service\":\"google\"}",
+      "at": 1797415877
+    },
+    {
+      "chunk": 9243,
+      "attempt": 1,
+      "error": "ChunkError: chunk 9243 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"service\":\"google\"}",
+      "at": 1797415978
+    },
+    {
+      "chunk": 9241,
+      "attempt": 2,
+      "error": "ChunkError: chunk 9241 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
+      "at": 1797416148
+    },
+    {
+      "chunk": 9243,
+      "attempt": 2,
+      "error": "ChunkError: chunk 9243 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
+      "at": 1797416155
+    },
+    {
+      "chunk": 9244,
+      "attempt": 1,
+      "error": "ChunkError: chunk 9244 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"service\":\"google\"}",
+      "at": 1797416239
+    },
+    {
+      "chunk": 9241,
+      "attempt": 3,
+      "error": "ChunkError: chunk 9241 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"service\":\"google\"}",
+      "at": 1797416363
+    },
+    {
+      "chunk": 9243,
+      "attempt": 3,
+      "error": "ChunkError: chunk 9243 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
+      "at": 1797416369
+    },
+    {
+      "chunk": 9244,
+      "attempt": 2,
+      "error": "ChunkError: chunk 9244 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
+      "at": 1797416453
+    },
+    {
+      "chunk": 9247,
+      "attempt": 1,
+      "error": "ChunkError: chunk 9247 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"service\":\"google\"}",
+      "at": 1797416584
+    },
+    {
+      "chunk": 9249,
+      "attempt": 1,
+      "error": "ChunkError: chunk 9249 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"service\":\"google\"}",
+      "at": 1797416590
+    },
+    {
+      "chunk": 9251,
+      "attempt": 1,
+      "error": "ChunkError: chunk 9251 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"service\":\"google\"}",
+      "at": 1797416855
+    },
+    {
+      "chunk": 9261,
+      "attempt": 1,
+      "error": "ChunkError: chunk 9261 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
+      "at": 1797417806
+    },
+    {
+      "chunk": 9262,
+      "attempt": 1,
+      "error": "ChunkError: chunk 9262 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
+      "at": 1797417867
+    },
+    {
+      "chunk": 9263,
+      "attempt": 1,
+      "error": "ChunkError: chunk 9263 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"service\":\"google\"}",
+      "at": 1797417940
+    },
+    {
+      "chunk": 9264,
+      "attempt": 1,
+      "error": "ChunkError: chunk 9264 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
+      "at": 1797418132
+    },
+    {
+      "chunk": 9271,
+      "attempt": 1,
+      "error": "ChunkError: chunk 9271 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"service\":\"google\"}",
+      "at": 1797418729
+    },
+    {
+      "chunk": 9277,
+      "attempt": 1,
+      "error": "ChunkError: chunk 9277 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
+      "at": 1797419303
+    },
+    {
+      "chunk": 9278,
+      "attempt": 1,
+      "error": "ChunkError: chunk 9278 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"service\":\"google\"}",
+      "at": 1797419320
+    },
+    {
+      "chunk": 9280,
+      "attempt": 1,
+      "error": "ChunkError: chunk 9280 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
+      "at": 1797419435
+    },
+    {
+      "chunk": 9278,
+      "attempt": 2,
+      "error": "ChunkError: chunk 9278 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
+      "at": 1797419534
+    },
+    {
+      "chunk": 9280,
+      "attempt": 2,
+      "error": "ChunkError: chunk 9280 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"service\":\"google\"}",
+      "at": 1797419650
+    },
+    {
+      "chunk": 9284,
+      "attempt": 1,
+      "error": "ChunkError: chunk 9284 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"service\":\"google\"}",
+      "at": 1797419954
+    },
+    {
+      "chunk": 9286,
+      "attempt": 1,
+      "error": "ChunkError: chunk 9286 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"service\":\"google\"}",
+      "at": 1797420135
+    },
+    {
+      "chunk": 9287,
+      "attempt": 1,
+      "error": "ChunkError: chunk 9287 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"service\":\"google\"}",
+      "at": 1797420314
+    },
+    {
+      "chunk": 9287,
+      "attempt": 2,
+      "error": "ChunkError: chunk 9287 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
+      "at": 1797420534
+    },
+    {
+      "chunk": 9290,
+      "attempt": 1,
+      "error": "ChunkError: chunk 9290 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
+      "at": 1797420624
+    },
+    {
+      "chunk": 9291,
+      "attempt": 1,
+      "error": "ChunkError: chunk 9291 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
+      "at": 1797420681
+    },
+    {
+      "chunk": 9287,
+      "attempt": 3,
+      "error": "ChunkError: chunk 9287 sub-batch at row 0: RuntimeError: HTTP 503: {\"_tag\":\"ServiceUnavailableError\",\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"service\":\"google\"}",
+      "at": 1797420749
+    }
+  ],
+  "updated_at_epoch": 1797421624,
+  "complete": false
+}

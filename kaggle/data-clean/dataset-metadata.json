@@ -1,0 +1,11 @@
+{
+  "title": "Anukom cleaned balanced SFT mix (v2)",
+  "id": "joysriramsarkar/anukom-data-clean",
+  "licenses": [
+    {
+      "name": "other"
+    }
+  ],
+  "isPrivate": false,
+  "description": "Anukom cleaned 4-language (en/zh/ja/ko -> bn) SFT mix: 171,081 rows. Quality filtered (script/length/whitened/garble/repetition/entity), exact-deduped inside the mix, 13-gram decontaminated against FLORES-200/IN22/bn-ja eval. MIXED UPSTREAM LICENSES — research use; each JSONL row carries its own license, license_tier, corpus and provenance fields. Sources in this mix: Anuvaad/ALT (CC-BY-4.0), WikiMatrix (CC-BY-SA-4.0), Samanantar (CC-BY-NC-4.0), GlobalVoices (CC-BY-NC-SA), TED2020 (CC-BY-NC-ND-4.0), KDE4/GNOME/Ubuntu (GPL/LGPL), Tatoeba (CC-BY-2.0-FR), QED (research-only), BPCC/CCAligned/OpenSubtitles (unclear/web-mined), and 2,744 AI-generated curated bn-ja pairs (license undetermined). Reuse must follow each upstream license; contact for takedown. FLORES-200 eval slices in eval.zip. License field 'Other' means mixed/upstream licenses, not a new grant."
+}

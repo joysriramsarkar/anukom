@@ -1,0 +1,40 @@
+{
+  "source": "data/processed/release_v1_train_clean.jsonl",
+  "kept": 814625,
+  "by_lang": {
+    "en": 770330,
+    "ja": 20945,
+    "ko": 4761,
+    "zh": 18589
+  },
+  "by_source": {
+    "Anuvaad": 536180,
+    "ALT": 39373,
+    "WikiMatrix": 239072
+  },
+  "by_license": {
+    "Anuvaad|CC-BY-4.0": 536180,
+    "ALT|CC-BY-4.0": 39373,
+    "WikiMatrix|CC-BY-SA-4.0": 239072
+  },
+  "dropped_duplicate": 0,
+  "dropped_decontam": {
+    "ALT": 29
+  },
+  "excluded_counts": {
+    "GNOME": 9424,
+    "KDE4": 12287,
+    "QED": 393,
+    "Tatoeba": 3495,
+    "Ubuntu": 2153
+  },
+  "excluded_reasons": {
+    "QED": "QCRI research-only license (verified 2026-12-15 on opus.nlpl.eu/QED)",
+    "GNOME": "GPL/LGPL (copyleft; not compatible with CC-BY-SA/CC0)",
+    "KDE4": "GPL (copyleft; not compatible with CC-BY-SA/CC0)",
+    "Ubuntu": "GPL (copyleft; not compatible with CC-BY-SA/CC0)",
+    "Tatoeba": "CC-BY-2.0-FR (ported license; compatibility not verified)"
+  },
+  "output": "kaggle/data-public-open/bn_parallel_clean_train.jsonl",
+  "output_bytes": 492593194
+}

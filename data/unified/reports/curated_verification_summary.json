@@ -1,0 +1,342 @@
+{
+  "total": 3481,
+  "counts": {
+    "very_good": 3014,
+    "medium": 377,
+    "rejected": 90
+  },
+  "percent": {
+    "very_good": 86.58,
+    "medium": 10.83,
+    "rejected": 2.59
+  },
+  "by_source_file": {
+    "very_good": {
+      "v2": 1405,
+      "Qwen_json_20261215_m08np10o8.json": 80,
+      "Qwen_json_20261215_s9lsdctof.json": 82,
+      "bn_ja_pairs_1301_1600.json": 273,
+      "bn_ja_pairs_1601_1900.json": 279,
+      "deepseek bn-jp.json": 275,
+      "deepseek_json_20261215_78a84d.json": 331,
+      "deepseek_json_20261215_b7586b.json": 186,
+      "deepseek_json_20261215_bca247.json": 14,
+      "gpt bn-jp.json": 89
+    },
+    "medium": {
+      "v2": 74,
+      "Qwen_json_20261215_m08np10o8.json": 5,
+      "Qwen_json_20261215_s9lsdctof.json": 4,
+      "bn_ja_pairs_1301_1600.json": 26,
+      "bn_ja_pairs_1601_1900.json": 21,
+      "deepseek bn-jp.json": 12,
+      "deepseek_json_20261215_78a84d.json": 131,
+      "deepseek_json_20261215_b7586b.json": 7,
+      "deepseek_json_20261215_bca247.json": 86,
+      "gpt bn-jp.json": 11
+    },
+    "rejected": {
+      "v2": 3,
+      "Qwen_json_20261215_m08np10o8.json": 15,
+      "Qwen_json_20261215_s9lsdctof.json": 15,
+      "bn_ja_pairs_1301_1600.json": 1,
+      "deepseek bn-jp.json": 12,
+      "deepseek_json_20261215_78a84d.json": 38,
+      "deepseek_json_20261215_b7586b.json": 6
+    }
+  },
+  "auto_flag_overrides_to_rejected": 5,
+  "override_details": [
+    {
+      "id": 1677,
+      "from": "medium",
+      "to": "rejected",
+      "flags": [
+        "bad_latin"
+      ],
+      "bad_latin": [
+        "ja:brought"
+      ],
+      "reason": "জাপানি উৎসে ভুলবশত ইংরেজি ‘brought’ আটকে আছে; বাংলা অর্থ ঠিক কিন্তু উৎস দূষিত।"
+    },
+    {
+      "id": 2350,
+      "from": "medium",
+      "to": "rejected",
+      "flags": [
+        "bad_latin"
+      ],
+      "bad_latin": [
+        "ja:risk"
+      ],
+      "reason": "বাংলা অনুবাদ ঠিক, কিন্তু জাপানি মূল বাক্যে \"risk\" ইংরেজি শব্দ ঢুকে আছে।"
+    },
+    {
+      "id": 2449,
+      "from": "medium",
+      "to": "rejected",
+      "flags": [
+        "bad_latin"
+      ],
+      "bad_latin": [
+        "ja:risk"
+      ],
+      "reason": "জাপানি অংশে ইংরেজি 'risk' শব্দ ল্যাটিন অক্ষরে ঢুকে পড়েছে; বাংলা অনুবাদটি সঠিক।"
+    },
+    {
+      "id": 2776,
+      "from": "very_good",
+      "to": "rejected",
+      "flags": [
+        "foreign_hangul"
+      ],
+      "bad_latin": [],
+      "reason": "অর্থ, তথ্য ও ভাষা সঠিকভাবে সংরক্ষিত; স্বাভাবিক বাংলা।"
+    },
+    {
+      "id": 2949,
+      "from": "very_good",
+      "to": "rejected",
+      "flags": [
+        "bad_latin"
+      ],
+      "bad_latin": [
+        "ja:risk"
+      ],
+      "reason": "Meaning and nuance fully preserved; fluent Bengali."
+    }
+  ],
+  "punctuation_downgrades_to_medium": 124,
+  "chunk_summaries": [
+    {
+      "chunk": "chunk_00.jsonl",
+      "n": 150,
+      "counts": {
+        "very_good": 142,
+        "medium": 8
+      }
+    },
+    {
+      "chunk": "chunk_01.jsonl",
+      "n": 150,
+      "counts": {
+        "very_good": 143,
+        "rejected": 1,
+        "medium": 6
+      }
+    },
+    {
+      "chunk": "chunk_02.jsonl",
+      "n": 150,
+      "counts": {
+        "very_good": 138,
+        "medium": 12
+      }
+    },
+    {
+      "chunk": "chunk_03.jsonl",
+      "n": 150,
+      "counts": {
+        "very_good": 147,
+        "medium": 3
+      }
+    },
+    {
+      "chunk": "chunk_04.jsonl",
+      "n": 150,
+      "counts": {
+        "very_good": 145,
+        "medium": 4,
+        "rejected": 1
+      }
+    },
+    {
+      "chunk": "chunk_05.jsonl",
+      "n": 150,
+      "counts": {
+        "very_good": 143,
+        "medium": 7
+      }
+    },
+    {
+      "chunk": "chunk_06.jsonl",
+      "n": 150,
+      "counts": {
+        "very_good": 144,
+        "medium": 6
+      }
+    },
+    {
+      "chunk": "chunk_07.jsonl",
+      "n": 150,
+      "counts": {
+        "very_good": 141,
+        "rejected": 1,
+        "medium": 8
+      }
+    },
+    {
+      "chunk": "chunk_08.jsonl",
+      "n": 150,
+      "counts": {
+        "very_good": 136,
+        "medium": 14
+      }
+    },
+    {
+      "chunk": "chunk_09.jsonl",
+      "n": 150,
+      "counts": {
+        "very_good": 140,
+        "medium": 6,
+        "rejected": 4
+      }
+    },
+    {
+      "chunk": "chunk_10.jsonl",
+      "n": 150,
+      "counts": {
+        "very_good": 124,
+        "medium": 7,
+        "rejected": 19
+      }
+    },
+    {
+      "chunk": "chunk_11.jsonl",
+      "n": 150,
+      "counts": {
+        "very_good": 126,
+        "medium": 18,
+        "rejected": 6
+      }
+    },
+    {
+      "chunk": "chunk_12.jsonl",
+      "n": 150,
+      "counts": {
+        "very_good": 143,
+        "medium": 6,
+        "rejected": 1
+      }
+    },
+    {
+      "chunk": "chunk_13.jsonl",
+      "n": 150,
+      "counts": {
+        "very_good": 140,
+        "medium": 10
+      }
+    },
+    {
+      "chunk": "chunk_14.jsonl",
+      "n": 150,
+      "counts": {
+        "very_good": 139,
+        "medium": 11
+      }
+    },
+    {
+      "chunk": "chunk_15.jsonl",
+      "n": 150,
+      "counts": {
+        "very_good": 130,
+        "medium": 12,
+        "rejected": 8
+      }
+    },
+    {
+      "chunk": "chunk_16.jsonl",
+      "n": 150,
+      "counts": {
+        "very_good": 147,
+        "medium": 2,
+        "rejected": 1
+      }
+    },
+    {
+      "chunk": "chunk_17.jsonl",
+      "n": 150,
+      "counts": {
+        "very_good": 137,
+        "medium": 7,
+        "rejected": 6
+      }
+    },
+    {
+      "chunk": "chunk_18.jsonl",
+      "n": 150,
+      "counts": {
+        "very_good": 142,
+        "rejected": 6,
+        "medium": 2
+      }
+    },
+    {
+      "chunk": "chunk_19.jsonl",
+      "n": 150,
+      "counts": {
+        "very_good": 125,
+        "rejected": 24,
+        "medium": 1
+      }
+    },
+    {
+      "chunk": "chunk_20.jsonl",
+      "n": 150,
+      "counts": {
+        "medium": 83,
+        "rejected": 3,
+        "very_good": 64
+      }
+    },
+    {
+      "chunk": "chunk_21.jsonl",
+      "n": 150,
+      "counts": {
+        "very_good": 139,
+        "rejected": 4,
+        "medium": 7
+      }
+    },
+    {
+      "chunk": "chunk_22.jsonl",
+      "n": 150,
+      "counts": {
+        "very_good": 137,
+        "medium": 13
+      }
+    },
+    {
+      "chunk": "chunk_23.jsonl",
+      "n": 31,
+      "counts": {
+        "medium": 3,
+        "very_good": 28
+      }
+    }
+  ],
+  "top_issues": {
+    "foreign_script": 278,
+    "punctuation": 213,
+    "nuance": 81,
+    "mistranslation": 74,
+    "latin_leak": 42,
+    "awkward": 37,
+    "addition": 32,
+    "omission": 30,
+    "source_error": 20,
+    "grammar": 15,
+    "cjk_in_bn": 15,
+    "foreign_arabic": 12,
+    "number": 4,
+    "foreign_hangul": 4,
+    "negation": 3,
+    "foreign_devanagari": 3,
+    "register": 3,
+    "word_choice": 2,
+    "meaning_change": 1,
+    "tense": 1,
+    "name": 1,
+    "low_bn_script": 1
+  }
+}

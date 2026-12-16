@@ -1,0 +1,89 @@
+{
+  "scope": "MADLAD-400-3B synthetic ja→bn cleaned pairs",
+  "total": 44317,
+  "counts": {
+    "very_good": 18283,
+    "medium": 19706,
+    "rejected": 6328
+  },
+  "percent": {
+    "very_good": 41.26,
+    "medium": 44.47,
+    "rejected": 14.28
+  },
+  "by_quality_files": {
+    "very_good": "data/unified/synthetic/ja-bn/by_quality/very_good/synthetic_ja_bn.jsonl",
+    "medium": "data/unified/synthetic/ja-bn/by_quality/medium/synthetic_ja_bn.jsonl",
+    "rejected": "data/unified/synthetic/ja-bn/by_quality/rejected/synthetic_ja_bn.jsonl"
+  },
+  "verified_file": "data/unified/synthetic/ja-bn/synthetic_ja_bn_verified.jsonl",
+  "verification_base": "data/unified/verification_large/synthetic/ja-bn",
+  "chunks": 45,
+  "chunk_size": 1000,
+  "method": "pair-by-pair decision-model semantic verification (2-model ensemble where available, pplx-only fallback)",
+  "model": "opencode/jev-1.13-free + openrouter/perplexity/pplx-decider-v1.3:free",
+  "method_counts": {
+    "ensemble2": 626,
+    "single_model_pplx": 43691
+  },
+  "issue_counts_non_very_good": {
+    "mistranslation": 10270,
+    "awkward": 7549,
+    "omission": 4736,
+    "name": 1872,
+    "addition": 699,
+    "repetition": 405,
+    "negation": 370,
+    "number": 111,
+    "foreign_script": 20,
+    "grammar": 2
+  },
+  "raw_model_issue_counts": {
+    "mistranslation": 10384,
+    "omission": 4807,
+    "name": 1947,
+    "addition": 725,
+    "repetition": 407,
+    "awkward": 397,
+    "negation": 382,
+    "number": 117,
+    "foreign_script": 20,
+    "grammar": 2
+  },
+  "auto_flag_counts": {
+    "latin_words_source": 4461,
+    "unbalanced_quotes": 1202,
+    "latin_words_target": 693,
+    "digit_number_mismatch": 559,
+    "low_ja_kana": 276,
+    "foreign_arabic": 25,
+    "foreign_greek": 18,
+    "foreign_cyrillic": 11,
+    "cjk_in_target": 8,
+    "low_bengali_script": 5,
+    "hangul_in_source": 2,
+    "foreign_hebrew": 2,
+    "foreign_devanagari": 1,
+    "hangul_in_target": 1,
+    "foreign_thai": 1
+  },
+  "calibration": {
+    "sample": "200 stratified rows from human-audited ja-bn semantic verdicts",
+    "ensemble2_exact_accuracy": 0.825,
+    "ensemble2_reject_precision": 0.939,
+    "ensemble2_reject_recall": 0.939,
+    "pplx_only_threshold_0.60_exact_accuracy": 0.805,
+    "pplx_only_threshold_0.60_reject_precision": 0.92,
+    "pplx_only_threshold_0.60_reject_recall": 0.92
+  },
+  "normalized_fields": {
+    "target": "strip leading/trailing whitespace"
+  },
+  "rows_with_target_whitespace_trimmed": 27490,
+  "license": "Apache-2.0 teacher; synthetic output",
+  "license_tier": "open",
+  "teacher": "google/madlad400-3b-mt",
+  "provenance": "synthetic:madlad400-3b-mt",
+  "complete": true,
+  "finalized_at_utc": "2026-12-16T12:28:19.303693+00:00"
+}

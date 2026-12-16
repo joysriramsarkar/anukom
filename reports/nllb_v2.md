@@ -55,6 +55,8 @@ PRED: এটা একটা পরীক্ষার বাক্য।
 
 ## লোকাল যাচাই (en, ১০০ বাক্য, beam 4, ১২৮ টোকেন)
 
+> **Erratum (15 Dec 2026):** ইনপুট JSONL দুটির `pred` কলামে ভাঙা Kaggle generation-এর আউটপুট আছে (`reports/nllb_v2_local_eval_en100.jsonl`: ৬৮/১০০ repetition; `reports/nllb_local_eval_en100.jsonl`: ৪৫/১০০ ফাঁকা) — সেগুলো zero-shot নয়। উপরের টেবিলের zero-shot সারিটি বৈধ CT2 রান থেকে (`reports/preds/nllb_ct2_flores_en.jsonl` প্রথম ১০০ বাক্য; COMET 0.8587)। COMET যাচাই: v2 0.8592 বনাম v1 0.8061 — [`reports/comet_baseline.md`](comet_baseline.md)।
+
 | মডেল | chrF++ | BLEU | ফাঁকা |
 |---|---:|---:|---:|
 | NLLB zero-shot | **47.03** | 15.17 | 0/100 |

@@ -1,4 +1,4 @@
-# Anukom — Data v0 snapshot
+# Anukom — Data v1 snapshot
 
 Total rows: **7,652,647** across **2** files.
 
@@ -17,7 +17,19 @@ Total rows: **7,652,647** across **2** files.
 - `data/processed/release_v1_train.jsonl`: en=813,648, ja=125,794, zh=76,590, ko=72,269
 - `data/processed/research_v1_train.jsonl`: en=6,272,453, ja=133,830, ko=80,839, zh=77,224
 
+## Cross-corpus dedup outputs (2026-12-15)
+
+Exact normalized-pair dedup outputs produced by `scripts/dedup_corpora.py`; details in `reports/cross_corpus_dedup.md` and `data/processed/dedup_summary.json`:
+
+| Output file | Input rows | Unique rows kept | Dup rate | Note |
+|---|---:|---:|---:|---|
+| `data/processed/en_bn_dedup.jsonl` | 7,922,992 | 7,751,907 | 2.16% | opus + samanantar_bn_clean + bpcc_bn_clean union |
+| `data/processed/release_v1_train_clean_dedup.jsonl` | 842,406 | 48,990 | 94.18% | deduped against en→bn union + itself |
+| `data/processed/train_v1_balanced_clean_dedup.jsonl` | 538,006 | 10,050 | 98.13% | deduped against en→bn union + release dedup + itself |
+
+The three outputs are mutually disjoint; combined unique rows = **7,810,947** from **9,303,404** input rows (16.04% duplicate). The earlier 7,922,992 en→bn headline was not a unique count.
+
 ## Notes
 
-- Counts are from cleaned interim files; not yet the final training mix.
+- The table above is the original Data v1 snapshot; later cleaned mixes (`*_clean`) and dedup outputs are measured in `reports/dataset_inventory.md`.
 - NC/unknown tiers must be filtered out of the Apache release mix.

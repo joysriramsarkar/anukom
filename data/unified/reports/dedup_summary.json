@@ -1,0 +1,922 @@
+{
+  "created_at": "2026-12-15T09:15:29.428840+00:00",
+  "mode": "all",
+  "backend": "sqlite",
+  "threshold_mb": 200,
+  "normalization": "NFC + lowercase + collapse whitespace (hash only)",
+  "hash_key": "sha1(norm_source + '\\t' + src_lang + '\\t' + norm_target + '\\t' + tgt_lang)",
+  "precedence": "first-seen wins; inputs processed in listed order",
+  "stages": {
+    "en_bn": {
+      "stage": "en_bn",
+      "output": "data/processed/en_bn_dedup.jsonl",
+      "output_bytes": 3505859917,
+      "backend": "sqlite",
+      "input_rows": 7922992,
+      "unique_rows": 7751907,
+      "duplicates_dropped": 171085,
+      "dup_rate": 0.021593,
+      "keep_rate": 0.978407,
+      "parse_errors": 0,
+      "by_source": {
+        "opus": {
+          "input_files": 12,
+          "files": [
+            "opus/ALT",
+            "opus/Anuvaad",
+            "opus/CCAligned",
+            "opus/GNOME",
+            "opus/GlobalVoices",
+            "opus/KDE4",
+            "opus/OpenSubtitles",
+            "opus/QED",
+            "opus/TED2020",
+            "opus/Tatoeba",
+            "opus/Ubuntu",
+            "opus/WikiMatrix"
+          ],
+          "rows": 6402547,
+          "kept": 6401130,
+          "duplicates_dropped": 1417,
+          "dup_rate": 0.000221,
+          "parse_errors": 0,
+          "duplicates_by_origin": {
+            "opus/CCAligned": 799,
+            "opus/GNOME": 504,
+            "opus/Anuvaad": 51,
+            "opus/GlobalVoices": 22,
+            "opus/KDE4": 19,
+            "opus/OpenSubtitles": 13,
+            "opus/QED": 7,
+            "opus/TED2020": 2
+          }
+        },
+        "samanantar": {
+          "input_files": 1,
+          "files": [
+            "samanantar_bn_clean"
+          ],
+          "rows": 1405283,
+          "kept": 1235797,
+          "duplicates_dropped": 169486,
+          "dup_rate": 0.120606,
+          "parse_errors": 0,
+          "duplicates_by_origin": {
+            "opus/Anuvaad": 60286,
+            "opus/WikiMatrix": 42723,
+            "opus/OpenSubtitles": 37570,
+            "opus/GlobalVoices": 20882,
+            "opus/ALT": 2310,
+            "opus/TED2020": 1689,
+            "opus/KDE4": 1299,
+            "opus/GNOME": 1166,
+            "opus/Tatoeba": 593,
+            "opus/CCAligned": 520,
+            "opus/Ubuntu": 424,
+            "opus/QED": 24
+          }
+        },
+        "bpcc": {
+          "input_files": 1,
+          "files": [
+            "bpcc_bn_clean"
+          ],
+          "rows": 115162,
+          "kept": 114980,
+          "duplicates_dropped": 182,
+          "dup_rate": 0.00158,
+          "parse_errors": 0,
+          "duplicates_by_origin": {
+            "bpcc_bn_clean": 178,
+            "samanantar_bn_clean": 3,
+            "opus/WikiMatrix": 1
+          }
+        }
+      },
+      "by_file": [
+        {
+          "label": "opus/ALT",
+          "group": "opus",
+          "path": "data/interim/opus/ALT.jsonl",
+          "input_bytes": 12305393,
+          "rows": 16818,
+          "kept": 16818,
+          "duplicates_dropped": 0,
+          "dup_rate": 0.0,
+          "parse_errors": 0,
+          "duplicates_by_origin": {},
+          "seconds": 1.09
+        },
+        {
+          "label": "opus/Anuvaad",
+          "group": "opus",
+          "path": "data/interim/opus/Anuvaad.jsonl",
+          "input_bytes": 312243659,
+          "rows": 548697,
+          "kept": 548697,
+          "duplicates_dropped": 0,
+          "dup_rate": 0.0,
+          "parse_errors": 0,
+          "duplicates_by_origin": {},
+          "seconds": 24.01
+        },
+        {
+          "label": "opus/CCAligned",
+          "group": "opus",
+          "path": "data/interim/opus/CCAligned.jsonl",
+          "input_bytes": 1192184083,
+          "rows": 2323842,
+          "kept": 2323810,
+          "duplicates_dropped": 32,
+          "dup_rate": 1.4e-05,
+          "parse_errors": 0,
+          "duplicates_by_origin": {
+            "opus/Anuvaad": 32
+          },
+          "seconds": 101.87
+        },
+        {
+          "label": "opus/GNOME",
+          "group": "opus",
+          "path": "data/interim/opus/GNOME.jsonl",
+          "input_bytes": 5515320,
+          "rows": 14825,
+          "kept": 14554,
+          "duplicates_dropped": 271,
+          "dup_rate": 0.01828,
+          "parse_errors": 0,
+          "duplicates_by_origin": {
+            "opus/CCAligned": 264,
+            "opus/Anuvaad": 7
+          },
+          "seconds": 0.4
+        },
+        {
+          "label": "opus/GlobalVoices",
+          "group": "opus",
+          "path": "data/interim/opus/GlobalVoices.jsonl",
+          "input_bytes": 76790220,
+          "rows": 120685,
+          "kept": 120618,
+          "duplicates_dropped": 67,
+          "dup_rate": 0.000555,
+          "parse_errors": 0,
+          "duplicates_by_origin": {
+            "opus/CCAligned": 61,
+            "opus/Anuvaad": 5,
+            "opus/GNOME": 1
+          },
+          "seconds": 6.82
+        },
+        {
+          "label": "opus/KDE4",
+          "group": "opus",
+          "path": "data/interim/opus/KDE4.jsonl",
+          "input_bytes": 5878597,
+          "rows": 16856,
+          "kept": 16451,
+          "duplicates_dropped": 405,
+          "dup_rate": 0.024027,
+          "parse_errors": 0,
+          "duplicates_by_origin": {
+            "opus/CCAligned": 271,
+            "opus/GNOME": 126,
+            "opus/Anuvaad": 6,
+            "opus/GlobalVoices": 2
+          },
+          "seconds": 0.51
+        },
+        {
+          "label": "opus/OpenSubtitles",
+          "group": "opus",
+          "path": "data/interim/opus/OpenSubtitles.jsonl",
+          "input_bytes": 1121385104,
+          "rows": 3117761,
+          "kept": 3117664,
+          "duplicates_dropped": 97,
+          "dup_rate": 3.1e-05,
+          "parse_errors": 0,
+          "duplicates_by_origin": {
+            "opus/CCAligned": 76,
+            "opus/KDE4": 10,
+            "opus/GlobalVoices": 7,
+            "opus/GNOME": 3,
+            "opus/Anuvaad": 1
+          },
+          "seconds": 82.58
+        },
+        {
+          "label": "opus/QED",
+          "group": "opus",
+          "path": "data/interim/opus/QED.jsonl",
+          "input_bytes": 350856,
+          "rows": 416,
+          "kept": 414,
+          "duplicates_dropped": 2,
+          "dup_rate": 0.004808,
+          "parse_errors": 0,
+          "duplicates_by_origin": {
+            "opus/OpenSubtitles": 1,
+            "opus/CCAligned": 1
+          },
+          "seconds": 0.04
+        },
+        {
+          "label": "opus/TED2020",
+          "group": "opus",
+          "path": "data/interim/opus/TED2020.jsonl",
+          "input_bytes": 5541216,
+          "rows": 9645,
+          "kept": 9607,
+          "duplicates_dropped": 38,
+          "dup_rate": 0.00394,
+          "parse_errors": 0,
+          "duplicates_by_origin": {
+            "opus/CCAligned": 28,
+            "opus/QED": 7,
+            "opus/GlobalVoices": 3
+          },
+          "seconds": 0.6
+        },
+        {
+          "label": "opus/Tatoeba",
+          "group": "opus",
+          "path": "data/interim/opus/Tatoeba.jsonl",
+          "input_bytes": 1383075,
+          "rows": 4078,
+          "kept": 4047,
+          "duplicates_dropped": 31,
+          "dup_rate": 0.007602,
+          "parse_errors": 0,
+          "duplicates_by_origin": {
+            "opus/CCAligned": 12,
+            "opus/OpenSubtitles": 9,
+            "opus/GlobalVoices": 8,
+            "opus/TED2020": 2
+          },
+          "seconds": 0.18
+        },
+        {
+          "label": "opus/Ubuntu",
+          "group": "opus",
+          "path": "data/interim/opus/Ubuntu.jsonl",
+          "input_bytes": 1166178,
+          "rows": 3298,
+          "kept": 2843,
+          "duplicates_dropped": 455,
+          "dup_rate": 0.137962,
+          "parse_errors": 0,
+          "duplicates_by_origin": {
+            "opus/GNOME": 374,
+            "opus/CCAligned": 72,
+            "opus/KDE4": 9
+          },
+          "seconds": 0.22
+        },
+        {
+          "label": "opus/WikiMatrix",
+          "group": "opus",
+          "path": "data/interim/opus/WikiMatrix.jsonl",
+          "input_bytes": 134861100,
+          "rows": 225626,
+          "kept": 225607,
+          "duplicates_dropped": 19,
+          "dup_rate": 8.4e-05,
+          "parse_errors": 0,
+          "duplicates_by_origin": {
+            "opus/CCAligned": 14,
+            "opus/OpenSubtitles": 3,
+            "opus/GlobalVoices": 2
+          },
+          "seconds": 15.08
+        },
+        {
+          "label": "samanantar_bn_clean",
+          "group": "samanantar",
+          "path": "data/interim/samanantar_bn_clean.jsonl",
+          "input_bytes": 654250960,
+          "rows": 1405283,
+          "kept": 1235797,
+          "duplicates_dropped": 169486,
+          "dup_rate": 0.120606,
+          "parse_errors": 0,
+          "duplicates_by_origin": {
+            "opus/Anuvaad": 60286,
+            "opus/WikiMatrix": 42723,
+            "opus/OpenSubtitles": 37570,
+            "opus/GlobalVoices": 20882,
+            "opus/ALT": 2310,
+            "opus/TED2020": 1689,
+            "opus/KDE4": 1299,
+            "opus/GNOME": 1166,
+            "opus/Tatoeba": 593,
+            "opus/CCAligned": 520,
+            "opus/Ubuntu": 424,
+            "opus/QED": 24
+          },
+          "seconds": 72.29
+        },
+        {
+          "label": "bpcc_bn_clean",
+          "group": "bpcc",
+          "path": "data/interim/bpcc_bn_clean.jsonl",
+          "input_bytes": 71246121,
+          "rows": 115162,
+          "kept": 114980,
+          "duplicates_dropped": 182,
+          "dup_rate": 0.00158,
+          "parse_errors": 0,
+          "duplicates_by_origin": {
+            "bpcc_bn_clean": 178,
+            "samanantar_bn_clean": 3,
+            "opus/WikiMatrix": 1
+          },
+          "seconds": 7.01
+        }
+      ],
+      "duplicates_by_origin": {
+        "opus/Anuvaad": 60337,
+        "opus/WikiMatrix": 42724,
+        "opus/OpenSubtitles": 37583,
+        "opus/GlobalVoices": 20904,
+        "opus/ALT": 2310,
+        "opus/TED2020": 1691,
+        "opus/GNOME": 1670,
+        "opus/CCAligned": 1319,
+        "opus/KDE4": 1318,
+        "opus/Tatoeba": 593,
+        "opus/Ubuntu": 424,
+        "bpcc_bn_clean": 178,
+        "opus/QED": 31,
+        "samanantar_bn_clean": 3
+      },
+      "seconds": 312.73
+    },
+    "release": {
+      "stage": "release",
+      "output": "data/processed/release_v1_train_clean_dedup.jsonl",
+      "output_bytes": 33725535,
+      "backend": "sqlite",
+      "input_rows": 842406,
+      "unique_rows": 48990,
+      "duplicates_dropped": 793416,
+      "dup_rate": 0.941845,
+      "keep_rate": 0.058155,
+      "parse_errors": 0,
+      "by_source": {
+        "release": {
+          "input_files": 1,
+          "files": [
+            "release_v1_train_clean"
+          ],
+          "rows": 842406,
+          "kept": 48990,
+          "duplicates_dropped": 793416,
+          "dup_rate": 0.941845,
+          "parse_errors": 0,
+          "duplicates_by_origin": {
+            "opus/Anuvaad": 536162,
+            "opus/WikiMatrix": 217690,
+            "opus/ALT": 16488,
+            "opus/GNOME": 9423,
+            "opus/KDE4": 7616,
+            "opus/Tatoeba": 3487,
+            "opus/Ubuntu": 2152,
+            "opus/QED": 384,
+            "opus/CCAligned": 7,
+            "opus/OpenSubtitles": 3,
+            "opus/GlobalVoices": 2,
+            "samanantar_bn_clean": 1,
+            "opus/TED2020": 1
+          }
+        }
+      },
+      "by_file": [
+        {
+          "label": "release_v1_train_clean",
+          "group": "release",
+          "path": "data/processed/release_v1_train_clean.jsonl",
+          "input_bytes": 510005671,
+          "rows": 842406,
+          "kept": 48990,
+          "duplicates_dropped": 793416,
+          "dup_rate": 0.941845,
+          "parse_errors": 0,
+          "duplicates_by_origin": {
+            "opus/Anuvaad": 536162,
+            "opus/WikiMatrix": 217690,
+            "opus/ALT": 16488,
+            "opus/GNOME": 9423,
+            "opus/KDE4": 7616,
+            "opus/Tatoeba": 3487,
+            "opus/Ubuntu": 2152,
+            "opus/QED": 384,
+            "opus/CCAligned": 7,
+            "opus/OpenSubtitles": 3,
+            "opus/GlobalVoices": 2,
+            "samanantar_bn_clean": 1,
+            "opus/TED2020": 1
+          },
+          "seconds": 43.62
+        }
+      ],
+      "duplicates_by_origin": {
+        "opus/Anuvaad": 536162,
+        "opus/WikiMatrix": 217690,
+        "opus/ALT": 16488,
+        "opus/GNOME": 9423,
+        "opus/KDE4": 7616,
+        "opus/Tatoeba": 3487,
+        "opus/Ubuntu": 2152,
+        "opus/QED": 384,
+        "opus/CCAligned": 7,
+        "opus/OpenSubtitles": 3,
+        "opus/GlobalVoices": 2,
+        "samanantar_bn_clean": 1,
+        "opus/TED2020": 1
+      },
+      "seconds": 43.63
+    },
+    "balanced": {
+      "stage": "balanced",
+      "output": "data/processed/train_v1_balanced_clean_dedup.jsonl",
+      "output_bytes": 7232386,
+      "backend": "sqlite",
+      "input_rows": 538006,
+      "unique_rows": 10050,
+      "duplicates_dropped": 527956,
+      "dup_rate": 0.98132,
+      "keep_rate": 0.01868,
+      "parse_errors": 0,
+      "by_source": {
+        "balanced": {
+          "input_files": 1,
+          "files": [
+            "train_v1_balanced_clean"
+          ],
+          "rows": 538006,
+          "kept": 10050,
+          "duplicates_dropped": 527956,
+          "dup_rate": 0.98132,
+          "parse_errors": 0,
+          "duplicates_by_origin": {
+            "opus/CCAligned": 157462,
+            "samanantar_bn_clean": 115146,
+            "opus/OpenSubtitles": 107973,
+            "opus/Anuvaad": 51074,
+            "release_v1_train_clean": 48965,
+            "opus/WikiMatrix": 20775,
+            "opus/GlobalVoices": 11023,
+            "bpcc_bn_clean": 10848,
+            "opus/ALT": 1580,
+            "opus/GNOME": 902,
+            "opus/TED2020": 861,
+            "opus/KDE4": 739,
+            "opus/Tatoeba": 352,
+            "opus/Ubuntu": 214,
+            "opus/QED": 42
+          }
+        }
+      },
+      "by_file": [
+        {
+          "label": "train_v1_balanced_clean",
+          "group": "balanced",
+          "path": "data/processed/train_v1_balanced_clean.jsonl",
+          "input_bytes": 289248848,
+          "rows": 538006,
+          "kept": 10050,
+          "duplicates_dropped": 527956,
+          "dup_rate": 0.98132,
+          "parse_errors": 0,
+          "duplicates_by_origin": {
+            "opus/CCAligned": 157462,
+            "samanantar_bn_clean": 115146,
+            "opus/OpenSubtitles": 107973,
+            "opus/Anuvaad": 51074,
+            "release_v1_train_clean": 48965,
+            "opus/WikiMatrix": 20775,
+            "opus/GlobalVoices": 11023,
+            "bpcc_bn_clean": 10848,
+            "opus/ALT": 1580,
+            "opus/GNOME": 902,
+            "opus/TED2020": 861,
+            "opus/KDE4": 739,
+            "opus/Tatoeba": 352,
+            "opus/Ubuntu": 214,
+            "opus/QED": 42
+          },
+          "seconds": 24.76
+        }
+      ],
+      "duplicates_by_origin": {
+        "opus/CCAligned": 157462,
+        "samanantar_bn_clean": 115146,
+        "opus/OpenSubtitles": 107973,
+        "opus/Anuvaad": 51074,
+        "release_v1_train_clean": 48965,
+        "opus/WikiMatrix": 20775,
+        "opus/GlobalVoices": 11023,
+        "bpcc_bn_clean": 10848,
+        "opus/ALT": 1580,
+        "opus/GNOME": 902,
+        "opus/TED2020": 861,
+        "opus/KDE4": 739,
+        "opus/Tatoeba": 352,
+        "opus/Ubuntu": 214,
+        "opus/QED": 42
+      },
+      "seconds": 24.81
+    }
+  },
+  "en_bn_unique_rows": 7751907,
+  "release_additional_unique_rows": 48990,
+  "balanced_additional_unique_rows": 10050,
+  "combined_unique_rows": 7810947,
+  "combined_input_rows": 9303404,
+  "combined_duplicates_dropped": 1492457,
+  "combined_dup_rate": 0.160421,
+  "verification": {
+    "output_row_counts": {
+      "en_bn": 7751907,
+      "release": 48990,
+      "balanced": 10050
+    },
+    "expected_row_counts": {
+      "en_bn": 7751907,
+      "release": 48990,
+      "balanced": 10050
+    },
+    "row_counts_match": {
+      "en_bn": true,
+      "release": true,
+      "balanced": true
+    },
+    "samples_checked": 30,
+    "samples_matched": 30,
+    "samples_failed": 0,
+    "all_samples_ok": true,
+    "samples": [
+      {
+        "stage": "en_bn",
+        "dropped_from": "opus/CCAligned",
+        "first_seen_in": "opus/Anuvaad",
+        "hash": "3737bf22debd9c77a02474cad4ed7beec0c8551c",
+        "norm_src": "name:",
+        "src_lang": "en",
+        "norm_tgt": "নাম:",
+        "tgt_lang": "bn",
+        "matched": true,
+        "matched_in": "data/processed/en_bn_dedup.jsonl"
+      },
+      {
+        "stage": "en_bn",
+        "dropped_from": "opus/CCAligned",
+        "first_seen_in": "opus/Anuvaad",
+        "hash": "bbd73cd7592857551c563f38944d261e45a56ee7",
+        "norm_src": "page 5",
+        "src_lang": "en",
+        "norm_tgt": "পৃষ্ঠা 5",
+        "tgt_lang": "bn",
+        "matched": true,
+        "matched_in": "data/processed/en_bn_dedup.jsonl"
+      },
+      {
+        "stage": "en_bn",
+        "dropped_from": "opus/CCAligned",
+        "first_seen_in": "opus/Anuvaad",
+        "hash": "a0d8c23e91dccfb80b4bc0d0d6c3798c7b9645b2",
+        "norm_src": "page 10",
+        "src_lang": "en",
+        "norm_tgt": "পৃষ্ঠা 10",
+        "tgt_lang": "bn",
+        "matched": true,
+        "matched_in": "data/processed/en_bn_dedup.jsonl"
+      },
+      {
+        "stage": "en_bn",
+        "dropped_from": "opus/GNOME",
+        "first_seen_in": "opus/CCAligned",
+        "hash": "cb5210185d80be30921d5612e5a9c06964f3c8b0",
+        "norm_src": "method",
+        "src_lang": "en",
+        "norm_tgt": "পদ্ধতি",
+        "tgt_lang": "bn",
+        "matched": true,
+        "matched_in": "data/processed/en_bn_dedup.jsonl"
+      },
+      {
+        "stage": "en_bn",
+        "dropped_from": "opus/GNOME",
+        "first_seen_in": "opus/CCAligned",
+        "hash": "f9f3499a2edec9a070eb1c58c217a4a2ae99c800",
+        "norm_src": "relations",
+        "src_lang": "en",
+        "norm_tgt": "সম্পর্ক",
+        "tgt_lang": "bn",
+        "matched": true,
+        "matched_in": "data/processed/en_bn_dedup.jsonl"
+      },
+      {
+        "stage": "en_bn",
+        "dropped_from": "opus/GNOME",
+        "first_seen_in": "opus/CCAligned",
+        "hash": "f3c9943bb459dfc90b0f858aea868cca32e0d405",
+        "norm_src": "version",
+        "src_lang": "en",
+        "norm_tgt": "সংস্করণ",
+        "tgt_lang": "bn",
+        "matched": true,
+        "matched_in": "data/processed/en_bn_dedup.jsonl"
+      },
+      {
+        "stage": "en_bn",
+        "dropped_from": "opus/GlobalVoices",
+        "first_seen_in": "opus/Anuvaad",
+        "hash": "367c42416b5bf1bc297ef838dba9b0699ecf8810",
+        "norm_src": "sri lanka:",
+        "src_lang": "en",
+        "norm_tgt": "শ্রীলংকা:",
+        "tgt_lang": "bn",
+        "matched": true,
+        "matched_in": "data/processed/en_bn_dedup.jsonl"
+      },
+      {
+        "stage": "en_bn",
+        "dropped_from": "opus/GlobalVoices",
+        "first_seen_in": "opus/CCAligned",
+        "hash": "0262a00cca48ecbca0371420d649cc115d7e1448",
+        "norm_src": "why?",
+        "src_lang": "en",
+        "norm_tgt": "কেন?",
+        "tgt_lang": "bn",
+        "matched": true,
+        "matched_in": "data/processed/en_bn_dedup.jsonl"
+      },
+      {
+        "stage": "en_bn",
+        "dropped_from": "opus/GlobalVoices",
+        "first_seen_in": "opus/CCAligned",
+        "hash": "92a282dcbae64cf4f618349d9434324fd19bb251",
+        "norm_src": "the result?",
+        "src_lang": "en",
+        "norm_tgt": "ফলাফল?",
+        "tgt_lang": "bn",
+        "matched": true,
+        "matched_in": "data/processed/en_bn_dedup.jsonl"
+      },
+      {
+        "stage": "en_bn",
+        "dropped_from": "opus/KDE4",
+        "first_seen_in": "opus/CCAligned",
+        "hash": "fb23905650918da8bb6c1e64fb0a08e8dcfe4304",
+        "norm_src": "new...",
+        "src_lang": "en",
+        "norm_tgt": "নতুন...",
+        "tgt_lang": "bn",
+        "matched": true,
+        "matched_in": "data/processed/en_bn_dedup.jsonl"
+      },
+      {
+        "stage": "en_bn",
+        "dropped_from": "opus/KDE4",
+        "first_seen_in": "opus/GNOME",
+        "hash": "9a3f5bfab2a598f810bde38c878d76fa1d88c7f3",
+        "norm_src": "name",
+        "src_lang": "en",
+        "norm_tgt": "নাম",
+        "tgt_lang": "bn",
+        "matched": true,
+        "matched_in": "data/processed/en_bn_dedup.jsonl"
+      },
+      {
+        "stage": "en_bn",
+        "dropped_from": "opus/KDE4",
+        "first_seen_in": "opus/CCAligned",
+        "hash": "c76aee32d2d704a7cb0affbea6708c49a92f3803",
+        "norm_src": "address",
+        "src_lang": "en",
+        "norm_tgt": "ঠিকানা",
+        "tgt_lang": "bn",
+        "matched": true,
+        "matched_in": "data/processed/en_bn_dedup.jsonl"
+      },
+      {
+        "stage": "en_bn",
+        "dropped_from": "opus/OpenSubtitles",
+        "first_seen_in": "opus/GlobalVoices",
+        "hash": "a719104ef97e9fc915fb9196c65433dce1b80bbc",
+        "norm_src": "maybe.",
+        "src_lang": "en",
+        "norm_tgt": "হয়ত।",
+        "tgt_lang": "bn",
+        "matched": true,
+        "matched_in": "data/processed/en_bn_dedup.jsonl"
+      },
+      {
+        "stage": "en_bn",
+        "dropped_from": "opus/OpenSubtitles",
+        "first_seen_in": "opus/GlobalVoices",
+        "hash": "90e40c7f51bce84f933b9440e50da4c415fa0a13",
+        "norm_src": "happy new year!",
+        "src_lang": "en",
+        "norm_tgt": "শুভ নববর্ষ!",
+        "tgt_lang": "bn",
+        "matched": true,
+        "matched_in": "data/processed/en_bn_dedup.jsonl"
+      },
+      {
+        "stage": "en_bn",
+        "dropped_from": "opus/OpenSubtitles",
+        "first_seen_in": "opus/CCAligned",
+        "hash": "f6510ea3900dd4ceb7dc5c3b638a74aae0735004",
+        "norm_src": "first.",
+        "src_lang": "en",
+        "norm_tgt": "প্রথম.",
+        "tgt_lang": "bn",
+        "matched": true,
+        "matched_in": "data/processed/en_bn_dedup.jsonl"
+      },
+      {
+        "stage": "en_bn",
+        "dropped_from": "opus/QED",
+        "first_seen_in": "opus/OpenSubtitles",
+        "hash": "c8b61935915f6123c840f467792826854b9b1751",
+        "norm_src": "congratulations!",
+        "src_lang": "en",
+        "norm_tgt": "অভিনন্দন!",
+        "tgt_lang": "bn",
+        "matched": true,
+        "matched_in": "data/processed/en_bn_dedup.jsonl"
+      },
+      {
+        "stage": "en_bn",
+        "dropped_from": "opus/QED",
+        "first_seen_in": "opus/CCAligned",
+        "hash": "b0ab8b44cc46f399d4040a10ee5df7ea01208870",
+        "norm_src": "(laughter)",
+        "src_lang": "en",
+        "norm_tgt": "(হাসি)",
+        "tgt_lang": "bn",
+        "matched": true,
+        "matched_in": "data/processed/en_bn_dedup.jsonl"
+      },
+      {
+        "stage": "en_bn",
+        "dropped_from": "opus/TED2020",
+        "first_seen_in": "opus/QED",
+        "hash": "2fd1ca76719f11817b4e12c9f7efc824c37e4705",
+        "norm_src": "(applause)",
+        "src_lang": "en",
+        "norm_tgt": "(হাততালি)",
+        "tgt_lang": "bn",
+        "matched": true,
+        "matched_in": "data/processed/en_bn_dedup.jsonl"
+      },
+      {
+        "stage": "en_bn",
+        "dropped_from": "opus/TED2020",
+        "first_seen_in": "opus/GlobalVoices",
+        "hash": "9534d4bbd0e29614961e2bc4dc6339e9fb740612",
+        "norm_src": "thank you.",
+        "src_lang": "en",
+        "norm_tgt": "ধন্যবাদ।",
+        "tgt_lang": "bn",
+        "matched": true,
+        "matched_in": "data/processed/en_bn_dedup.jsonl"
+      },
+      {
+        "stage": "en_bn",
+        "dropped_from": "opus/TED2020",
+        "first_seen_in": "opus/CCAligned",
+        "hash": "ecd9d5c11858e91097b739f8c9457a671a743972",
+        "norm_src": "the idea is actually pretty simple.",
+        "src_lang": "en",
+        "norm_tgt": "পরিকল্পনাটি আসলে খুবই সাধারণ।",
+        "tgt_lang": "bn",
+        "matched": true,
+        "matched_in": "data/processed/en_bn_dedup.jsonl"
+      },
+      {
+        "stage": "en_bn",
+        "dropped_from": "opus/Tatoeba",
+        "first_seen_in": "opus/OpenSubtitles",
+        "hash": "c8b61935915f6123c840f467792826854b9b1751",
+        "norm_src": "congratulations!",
+        "src_lang": "en",
+        "norm_tgt": "অভিনন্দন!",
+        "tgt_lang": "bn",
+        "matched": true,
+        "matched_in": "data/processed/en_bn_dedup.jsonl"
+      },
+      {
+        "stage": "en_bn",
+        "dropped_from": "opus/Tatoeba",
+        "first_seen_in": "opus/OpenSubtitles",
+        "hash": "6c394b9a1e250add906c877752547db96f7bed5f",
+        "norm_src": "merry christmas!",
+        "src_lang": "en",
+        "norm_tgt": "শুভ বড়দিন!",
+        "tgt_lang": "bn",
+        "matched": true,
+        "matched_in": "data/processed/en_bn_dedup.jsonl"
+      },
+      {
+        "stage": "en_bn",
+        "dropped_from": "opus/Tatoeba",
+        "first_seen_in": "opus/GlobalVoices",
+        "hash": "2ad626bfb9aaa3b2b71f59064b9b9211dbc1a764",
+        "norm_src": "no way!",
+        "src_lang": "en",
+        "norm_tgt": "কোন মতেই না!",
+        "tgt_lang": "bn",
+        "matched": true,
+        "matched_in": "data/processed/en_bn_dedup.jsonl"
+      },
+      {
+        "stage": "en_bn",
+        "dropped_from": "opus/Ubuntu",
+        "first_seen_in": "opus/CCAligned",
+        "hash": "2fcf533e10ae303f09fb18a76d831bd5414dce68",
+        "norm_src": "usage:",
+        "src_lang": "en",
+        "norm_tgt": "ব্যবহার:",
+        "tgt_lang": "bn",
+        "matched": true,
+        "matched_in": "data/processed/en_bn_dedup.jsonl"
+      },
+      {
+        "stage": "en_bn",
+        "dropped_from": "opus/Ubuntu",
+        "first_seen_in": "opus/GNOME",
+        "hash": "9a3f5bfab2a598f810bde38c878d76fa1d88c7f3",
+        "norm_src": "name",
+        "src_lang": "en",
+        "norm_tgt": "নাম",
+        "tgt_lang": "bn",
+        "matched": true,
+        "matched_in": "data/processed/en_bn_dedup.jsonl"
+      },
+      {
+        "stage": "en_bn",
+        "dropped_from": "opus/Ubuntu",
+        "first_seen_in": "opus/GNOME",
+        "hash": "5c81a06aff2437dc58da582f8bea746abe020965",
+        "norm_src": "from:",
+        "src_lang": "en",
+        "norm_tgt": "প্রেরক:",
+        "tgt_lang": "bn",
+        "matched": true,
+        "matched_in": "data/processed/en_bn_dedup.jsonl"
+      },
+      {
+        "stage": "en_bn",
+        "dropped_from": "opus/WikiMatrix",
+        "first_seen_in": "opus/CCAligned",
+        "hash": "e86fc580c1c374ac0fe15de5499e86ca4fe6e945",
+        "norm_src": "how does it work?",
+        "src_lang": "en",
+        "norm_tgt": "এটা কিভাবে কাজ করে?",
+        "tgt_lang": "bn",
+        "matched": true,
+        "matched_in": "data/processed/en_bn_dedup.jsonl"
+      },
+      {
+        "stage": "en_bn",
+        "dropped_from": "opus/WikiMatrix",
+        "first_seen_in": "opus/CCAligned",
+        "hash": "5793dd41108c0d3003760b312f6e9cfb6b47f6f2",
+        "norm_src": "what is justice?",
+        "src_lang": "en",
+        "norm_tgt": "ন্যায়বিচার কি?",
+        "tgt_lang": "bn",
+        "matched": true,
+        "matched_in": "data/processed/en_bn_dedup.jsonl"
+      },
+      {
+        "stage": "en_bn",
+        "dropped_from": "opus/WikiMatrix",
+        "first_seen_in": "opus/GlobalVoices",
+        "hash": "90e40c7f51bce84f933b9440e50da4c415fa0a13",
+        "norm_src": "happy new year!",
+        "src_lang": "en",
+        "norm_tgt": "শুভ নববর্ষ!",
+        "tgt_lang": "bn",
+        "matched": true,
+        "matched_in": "data/processed/en_bn_dedup.jsonl"
+      },
+      {
+        "stage": "en_bn",
+        "dropped_from": "samanantar_bn_clean",
+        "first_seen_in": "opus/Anuvaad",
+        "hash": "fb0903ce696039235d20dc769430023dae033cd1",
+        "norm_src": "the international civil aviation organisation evaluates and ranks airport security systems.",
+        "src_lang": "en",
+        "norm_tgt": "আন্তর্জাতিক সিভিল এভিয়েশন সংস্থা বিমানবন্দরের নিরাপত্তা, র্যাঙ্কিং পর্যালোচনা করে থাকে।",
+        "tgt_lang": "bn",
+        "matched": true,
+        "matched_in": "data/processed/en_bn_dedup.jsonl"
+      }
+    ]
+  }
+}
