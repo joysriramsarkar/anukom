@@ -23,5 +23,105 @@
       }
     },
     "ids_from": "kaggle/output-mt5-v2/predictions.jsonl"
+  },
+  "Ablation_A": {
+    "path": "checkpoints/ablation/A_clean_lr15/predictions.jsonl",
+    "field": "pred",
+    "n": 800,
+    "system": 0.5392,
+    "by_lang": {
+      "en": {
+        "n": 200,
+        "comet": 0.5501
+      },
+      "ja": {
+        "n": 200,
+        "comet": 0.5298
+      },
+      "ko": {
+        "n": 200,
+        "comet": 0.5318
+      },
+      "zh": {
+        "n": 200,
+        "comet": 0.5452
+      }
+    },
+    "ids_from": null
+  },
+  "Ablation_B": {
+    "path": "checkpoints/ablation/B_clean_lr05/predictions.jsonl",
+    "field": "pred",
+    "n": 800,
+    "system": 0.4531,
+    "by_lang": {
+      "en": {
+        "n": 200,
+        "comet": 0.4607
+      },
+      "ja": {
+        "n": 200,
+        "comet": 0.4398
+      },
+      "ko": {
+        "n": 200,
+        "comet": 0.4642
+      },
+      "zh": {
+        "n": 200,
+        "comet": 0.448
+      }
+    },
+    "ids_from": null
+  },
+  "Ablation_C": {
+    "path": "checkpoints/ablation/C_bal_lr15/predictions.jsonl",
+    "field": "pred",
+    "n": 800,
+    "system": 0.5108,
+    "by_lang": {
+      "en": {
+        "n": 200,
+        "comet": 0.5277
+      },
+      "ja": {
+        "n": 200,
+        "comet": 0.4957
+      },
+      "ko": {
+        "n": 200,
+        "comet": 0.5101
+      },
+      "zh": {
+        "n": 200,
+        "comet": 0.5099
+      }
+    },
+    "ids_from": null
+  },
+  "Ablation_E": {
+    "path": "checkpoints/ablation/E_release_lr15_5200/predictions.jsonl",
+    "field": "pred",
+    "n": 800,
+    "system": 0.6157,
+    "by_lang": {
+      "en": {
+        "n": 200,
+        "comet": 0.6462
+      },
+      "ja": {
+        "n": 200,
+        "comet": 0.6056
+      },
+      "ko": {
+        "n": 200,
+        "comet": 0.5937
+      },
+      "zh": {
+        "n": 200,
+        "comet": 0.6172
+      }
+    },
+    "ids_from": null
   }
 }
