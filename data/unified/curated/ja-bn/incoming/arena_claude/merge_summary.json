@@ -1,0 +1,18 @@
+{
+  "verified_curated_rows": 3481,
+  "incoming_rows": 100061,
+  "incoming_with_verdict": 38200,
+  "incoming_counts": {
+    "very_good": 211,
+    "medium": 10978,
+    "rejected": 27011,
+    "unverified": 61861
+  },
+  "combined_rows": 103542,
+  "combined": "data/unified/curated/ja-bn/curated_ja_bn_all.jsonl",
+  "by_quality_dir": "data/unified/curated/ja-bn/incoming/arena_claude/by_quality",
+  "license": "CC0-1.0 (incoming); per-row for pre-existing curated rows",
+  "license_tier": "open",
+  "verification_model": "openrouter/perplexity/pplx-decider-v1.3:free",
+  "note": "Verified-only file curated_ja_bn.jsonl is unchanged; incoming rows are unverified until their verdict exists."
+}
