@@ -27,7 +27,8 @@ FOREIGN = {
     "greek": re.compile(r"[\u0370-\u03ff]"),
     "hebrew": re.compile(r"[\u0590-\u05ff]"),
 }
-BN_DIG = str.maketrans("০১২৩৪৫৬৭৮৯", "0123456789")
+
+from _bn_numbers import numbers as _numbers
 
 
 def ratio(s: str, pat: re.Pattern[str]) -> float:
@@ -88,9 +89,8 @@ def main() -> None:
                 flags.append("newline")
             if src != src.strip() or tgt != tgt.strip() or "  " in src or "  " in tgt:
                 flags.append("extra_whitespace")
-            bnums = sorted(int(t.translate(BN_DIG)) for t in re.findall(r"[0-9০-৯]+", tgt))
-            snums = sorted(int(t) for t in re.findall(r"[0-9]+", src))
-            if bnums != snums:
+            # digits + Bengali number words on both sides (see scripts/_bn_numbers.py)
+            if _numbers(tgt) != _numbers(src):
                 flags.append("digit_number_mismatch")
             for a, b in [("「", "」"), ("『", "』"), ("“", "”"), ("(", ")"), ("（", "）")]:
                 if src.count(a) != src.count(b) or tgt.count(a) != tgt.count(b):

@@ -30,7 +30,8 @@ FOREIGN = {
     "hebrew": re.compile(r"[\u0590-\u05ff]"),
 }
 
-BN_DIG = str.maketrans("০১২৩৪৫৬৭৮৯", "0123456789")
+
+from _bn_numbers import numbers as _numbers
 
 
 def script_ratio(s: str, pat: re.Pattern[str]) -> float:
@@ -72,11 +73,9 @@ def main() -> None:
         ratio = len(ja) / max(len(bn), 1)
         if ratio < 0.30 or ratio > 0.90:
             flags.append("extreme_length_ratio")
-        # digit-only number comparison
-        bnums = sorted(int(t.translate(BN_DIG)) for t in re.findall(r"[0-9০-৯]+", bn))
-        jnums = sorted(int(t) for t in re.findall(r"[0-9]+", ja))
-        # canonical Japanese kanji numerals won't appear here; only digit glyphs differ often
-        if bnums != jnums:
+        # number comparison: digits + Bengali number words (see scripts/_bn_numbers.py)
+        # canonical Japanese kanji numerals (三) are still not normalized
+        if _numbers(bn) != _numbers(ja):
             flags.append("digit_number_mismatch")
         for a, b in [("「", "」"), ("『", "』"), ("“", "”"), ("(", ")"), ("（", "）")]:
             if ja.count(a) != ja.count(b) or bn.count(a) != bn.count(b):

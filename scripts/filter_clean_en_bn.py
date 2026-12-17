@@ -16,13 +16,14 @@ import json
 import re
 from pathlib import Path
 
+from _bn_numbers import numbers as _numbers
+
 DEFAULT_INPUT = Path("data/unified/by_language/en-bn/en_bn.jsonl")
 DEFAULT_OUT_DIR = Path("data/unified/filtered/en-bn")
 DEFAULT_REPORT = Path("data/unified/reports/en_bn_prefilter_summary.json")
 
 BN = re.compile(r"[\u0980-\u09ff]")
 FOREIGN_SCRIPTS = re.compile(r"[\u4e00-\u9fff\u3040-\u30ff\uac00-\ud7af\u0600-\u06ff\u0400-\u04ff\u0900-\u0963\u0966-\u097f\u0e00-\u0e7f]")
-BN_DIG = str.maketrans("০১২৩৪৫৬৭৮৯", "0123456789")
 
 ALLOWED_LATIN = {
     "dna", "led", "gps", "ai", "pop", "sns", "os", "qr", "wi", "fi", "wifi", "wi-fi",
@@ -46,9 +47,9 @@ def ratio(s: str, pat: re.Pattern[str]) -> float:
 
 
 def extract_nums(s: str) -> list[str]:
-    s2 = s.translate(BN_DIG)
-    s2 = re.sub(r"(?<=\d),(?=\d{3}\b)", "", s2)
-    return sorted(str(int(x)) for x in re.findall(r"\d+", s2))
+    # digits (ASCII/Bengali/Unicode) plus Bengali number words (দুই, পঁচিশ, এক হাজার):
+    # "2" ↔ "২" ↔ "দুই" compare equal; see scripts/_bn_numbers.py
+    return [str(v) for v in _numbers(s)]
 
 
 def clean_text(src: str, tgt: str) -> tuple[str, str, list[str]]:
