@@ -1,0 +1,23 @@
+{
+  "input": "data/unified/by_language/en-bn/en_bn.jsonl",
+  "total": 7752001,
+  "kept_clean_candidates": 7313896,
+  "auto_rejected": 438105,
+  "auto_repaired_rows": 3465,
+  "fix_counts": {
+    "double_danda": 1417,
+    "stray_amp": 1204,
+    "whitespace": 485,
+    "trailing_metadata": 356,
+    "html_entity": 3
+  },
+  "reject_reason_counts": {
+    "latin_leak_target": 362785,
+    "low_bengali_script": 66987,
+    "foreign_script_in_target": 7855,
+    "foreign_script_in_source": 6958,
+    "number_mismatch": 2830,
+    "too_short_target": 190,
+    "exact_duplicate": 117
+  }
+}
