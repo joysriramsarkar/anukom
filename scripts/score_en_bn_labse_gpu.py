@@ -129,11 +129,13 @@ def main() -> None:
 
     t0 = time.time()
     processed = start_line
+    ckpt_every = args.batch_size * 40
+    next_ckpt = (start_line // ckpt_every + 1) * ckpt_every
     next_log = (start_line // 100_000 + 1) * 100_000
     batch: list[dict] = []
 
     def flush(b: list[dict]) -> None:
-        nonlocal processed, next_log
+        nonlocal processed, next_ckpt, next_log
         if not b:
             return
         t_batch = time.time()
@@ -157,8 +159,9 @@ def main() -> None:
         if 0 < args.gpu_frac < 1:
             busy = time.time() - t_batch
             time.sleep(busy * (1 - args.gpu_frac) / args.gpu_frac)
-        if processed % (args.batch_size * 40) == 0:
+        if processed >= next_ckpt:
             ckpt_path.write_text(json.dumps({"processed": processed, "counts": counts}), encoding="utf-8")
+            next_ckpt = (processed // ckpt_every + 1) * ckpt_every
         if processed >= next_log:
             dt = time.time() - t0
             rate = (processed - start_line) / max(dt, 0.1)
