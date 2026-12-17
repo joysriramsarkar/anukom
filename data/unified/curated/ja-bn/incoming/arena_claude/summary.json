@@ -1,0 +1,100 @@
+{
+  "source_files": 20,
+  "raw_rows": 103301,
+  "empty_rows": 0,
+  "duplicate_within_batch": 2000,
+  "duplicate_of_verified_curated": 1240,
+  "kept": 100061,
+  "per_file": {
+    "bn_ja_bd_india_diaspora_3001_4001.json": {
+      "raw": 1001,
+      "kept": 1001
+    },
+    "bn_ja_circuit_eng_20001_30000.json": {
+      "raw": 10000,
+      "kept": 10000
+    },
+    "bn_ja_cs_ai_cons_dev_8001_10000.json": {
+      "raw": 2000,
+      "kept": 2000
+    },
+    "bn_ja_famous_people_10001_20000.json": {
+      "raw": 10000,
+      "kept": 10000
+    },
+    "bn_ja_hollywood_4002_5000.json": {
+      "raw": 999,
+      "kept": 999
+    },
+    "bn_ja_korea_nk_5001_6000.json": {
+      "raw": 1000,
+      "kept": 1000
+    },
+    "bn_ja_marx_soc_ussr_welfare_6001_7500.json": {
+      "raw": 1500,
+      "kept": 1500
+    },
+    "bn_ja_math_geom_30001_40000.json": {
+      "raw": 10000,
+      "kept": 10000
+    },
+    "bn_ja_pairs_1301_1600.json": {
+      "raw": 300,
+      "kept": 0
+    },
+    "bn_ja_pairs_1601_1900.json": {
+      "raw": 300,
+      "kept": 0
+    },
+    "bn_ja_pairs_300_399.json": {
+      "raw": 100,
+      "kept": 9
+    },
+    "bn_ja_pairs_500_700.json": {
+      "raw": 201,
+      "kept": 22
+    },
+    "bn_ja_pairs_701_1000.json": {
+      "raw": 300,
+      "kept": 15
+    },
+    "bn_ja_parallel_corpus_2000.json": {
+      "raw": 2000,
+      "kept": 2000
+    },
+    "bn_ja_parallel_corpus_3000.json": {
+      "raw": 3000,
+      "kept": 1000
+    },
+    "bn_ja_pd_stories_novels_55001_70000.json": {
+      "raw": 15000,
+      "kept": 15000
+    },
+    "bn_ja_phys_bio_quant_multi_7501_8000.json": {
+      "raw": 500,
+      "kept": 500
+    },
+    "bn_ja_religion_god_sci_fest_40001_55000.json": {
+      "raw": 15000,
+      "kept": 15000
+    },
+    "jp-bn.json": {
+      "raw": 100,
+      "kept": 15
+    },
+    "world_poetry_70001_100000.json": {
+      "raw": 30000,
+      "kept": 30000
+    }
+  },
+  "flagged_rows": 59200,
+  "flag_counts": {
+    "extreme_length_ratio": 31495,
+    "digit_number_mismatch": 23742,
+    "newline": 22788,
+    "unbalanced_quotes": 98,
+    "foreign_greek": 3
+  },
+  "source_dir": "data/good quality/এরিনা (ক্লড) বা-জা ডেটা",
+  "output": "data/unified/curated/ja-bn/incoming/arena_claude/arena_claude_bn_ja.jsonl"
+}

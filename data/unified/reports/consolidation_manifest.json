@@ -1088,5 +1088,28 @@
     "outputs_root": "data/unified/synthetic/ja-bn/",
     "verification_base": "data/unified/verification_large/synthetic/ja-bn",
     "complete": true
+  },
+  "curated_ja_bn_incoming": {
+    "path": "data/unified/curated/ja-bn/incoming/arena_claude/arena_claude_bn_ja.jsonl",
+    "rows": 100061,
+    "source_files": 20,
+    "source_dir": "data/good quality/এরিনা (ক্লড) বা-জা ডেটা",
+    "provenance": "ai:arena-claude",
+    "license": "unknown (AI-generated)",
+    "license_tier": "research",
+    "verified": false,
+    "duplicate_within_batch": 2000,
+    "duplicate_of_verified_curated": 1240,
+    "flagged_rows": 59200,
+    "flag_counts": {
+      "extreme_length_ratio": 31495,
+      "digit_number_mismatch": 23742,
+      "newline": 22788,
+      "unbalanced_quotes": 98,
+      "foreign_greek": 3
+    },
+    "summary": "data/unified/curated/ja-bn/incoming/arena_claude/summary.json",
+    "auto_flags": "data/unified/curated/ja-bn/incoming/arena_claude/auto_flags.jsonl",
+    "note": "Incoming AI-generated bn-ja rows; kept separate from curated_ja_bn.jsonl (verified-only) until semantically verified. Original .json batches remain in data/good quality/ (not re-copied)."
   }
 }
