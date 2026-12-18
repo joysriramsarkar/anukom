@@ -1,0 +1,20 @@
+{
+  "total_rows": 101301,
+  "rows_with_issues": 93878,
+  "severity": {
+    "warn": 53991,
+    "bad": 39887
+  },
+  "issue_counts": {
+    "semantic_medium": 48239,
+    "semantic_rejected": 39873,
+    "extreme_length_ratio": 31494,
+    "digit_number_mismatch": 23858,
+    "newline": 22788,
+    "unbalanced_quotes": 98,
+    "foreign_greek": 3
+  },
+  "rows_without_semantic_verdict": 2,
+  "pending_file": "/tmp/bn_ja_merged_pending.jsonl",
+  "issues_file": "data/good quality/unverified/bn_ja_all_unique_merged_issues.jsonl"
+}
