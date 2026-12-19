@@ -19,7 +19,7 @@ print("script anomalies:", sum(1 for x in items if sc(x["bn"])[0] < len(x["bn"])
 print("sum of category counts == total:", sum(len(v) for v in cats.values()) == doc["total"])
 
 # trap checks
-for label in ["বাগান ও অপেক্ষা", "সংগ্রাম ও দৃঢ়তা", "চাঁদ ও জোয়ার", "গান ও স্মৃতি", "জাপানি বাগান ও ধৈর্য"]:
+for label in ["বাগান ও অপেক্ষা", "সংগ্রাম ও দৃঢ়তা", "চাঁদ ও জোয়ার", "গান ও স্মৃতি", "জাপানি বাগান ও ধৈর্য"]:
     hits = [(x["category"], x["source_file"]) for x in items if x["source_category"] == label]
     print(f"trap {label!r} -> {hits}")
 

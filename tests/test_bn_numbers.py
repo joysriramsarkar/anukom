@@ -36,9 +36,9 @@ def test_real_mismatch_still_detected() -> None:
 
 
 def test_ambiguous_words_ignored() -> None:
-    # এক as the article "a", নয় as contracted "is not"
+    # এক as the article "a", নয় as contracted "is not"
     assert numbers("একজন মানুষ") == []
-    assert numbers("নয়") == []
+    assert numbers("নয়") == []
     assert numbers("A man") == numbers("একজন মানুষ")
 
 

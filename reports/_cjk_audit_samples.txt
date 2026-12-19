@@ -39,7 +39,7 @@ sim=-0.1276 prov=public_bitext
 
 sim=-0.1234 prov=public_bitext
  SRC: 参议 卢比奥
- TGT: টিটু রায় কবিরাজ
+ TGT: টিটু রায় কবিরাজ
 
 sim=-0.1217 prov=public_bitext
  SRC: Selex
@@ -47,13 +47,13 @@ sim=-0.1217 prov=public_bitext
 
 sim=-0.1165 prov=public_bitext
  SRC: 马特 默多克
- TGT: এতে ফিরিয়ে আনা
+ TGT: এতে ফিরিয়ে আনা
 
 ===== zh BORDERLINE 0.20-0.45 (first 10) =====
 
 sim=0.201 prov=public_bitext
  SRC: 执政的社民党-绿党联盟在上议院联邦参议院面临着压倒性的多数反对意见，能够阻止多数法案的通过。
- TGT: কার্যপরিচালক এসপিডি গ্রিন জোট একটি বৃহৎ বিরোধ সংকটের মুখোমুখি হয় বুন্দেসর্টে যেটা অধিকাংশ বিল আটকাতে সক্ষম।
+ TGT: কার্যপরিচালক এসপিডি গ্রিন জোট একটি বৃহৎ বিরোধ সংকটের মুখোমুখি হয় বুন্দেসর্টে যেটা অধিকাংশ বিল আটকাতে সক্ষম।
 
 sim=0.2013 prov=public_bitext
  SRC: 嚴重的失業率是經濟問題的核心。
@@ -65,11 +65,11 @@ sim=0.2014 prov=public_bitext
 
 sim=0.2016 prov=public_bitext
  SRC: 他们还说，他们在地窖里待的时间无法超过一个小时。
- TGT: তারা এও বলেছে যে তারা এক ঘন্টার বেশি সময় সেলারে থাকতে পারছে না।
+ TGT: তারা এও বলেছে যে তারা এক ঘন্টার বেশি সময় সেলারে থাকতে পারছে না।
 
 sim=0.2017 prov=public_bitext
  SRC: 研讨 GEM 日 合成 生物 电池 系统 与 伦理
- TGT: সমন্বয়ী জীববিজ্ঞান সিম্পোজিয়াম দিন সেল সিস্টেম ও নৈতিকতা
+ TGT: সমন্বয়ী জীববিজ্ঞান সিম্পোজিয়াম দিন সেল সিস্টেম ও নৈতিকতা
 
 sim=0.2017 prov=public_bitext
  SRC: 「地獄」在故事中所指的意義也十分廣泛。
@@ -77,7 +77,7 @@ sim=0.2017 prov=public_bitext
 
 sim=0.2021 prov=public_bitext
  SRC: 的 James Tiptree Jr Award
- TGT: জেমস ট্রিপট্রি জুনিয়র পুরস্কারের ক্ষুদ্রতালিকায় অ ন্তর্ভুক্তি
+ TGT: জেমস ট্রিপট্রি জুনিয়র পুরস্কারের ক্ষুদ্রতালিকায় অ ন্তর্ভুক্তি
 
 sim=0.2022 prov=public_bitext
  SRC: Owners Group
@@ -85,11 +85,11 @@ sim=0.2022 prov=public_bitext
 
 sim=0.2026 prov=public_bitext
  SRC: 叶利钦娜从未介入自己丈夫的政治工作中。
- TGT: রাণী নিমতাজ নিজ উদ্যোগে কখনো রাজনীতিতে নিজেকে জড়িত করেন নি।
+ TGT: রাণী নিমতাজ নিজ উদ্যোগে কখনো রাজনীতিতে নিজেকে জড়িত করেন নি।
 
 sim=0.2031 prov=public_bitext
  SRC: Paul Samuelson 的
- TGT: কথাগুলো পল স্যামুয়েলসনের
+ TGT: কথাগুলো পল স্যামুয়েলসনের
 
 ===== zh HIGHEST 5 =====
 
@@ -103,7 +103,7 @@ sim=0.5714 prov=public_bitext
 
 sim=0.6159 prov=public_bitext
  SRC: 两个巨大的星系间云证实了由计算机模拟预测的热气组成的宇宙网络的存在。包括重子，这种物质构成了宇宙中的可见物体。
- TGT: দুই অপরিমেয় আন্তঃ-মহাকর্ষীয় মেঘ, একটি গরম মহাবিশ্বের অস্তিত্বের প্রমাণ দেয়, যা কম্পিউটার সিমুলেশনের দ্বারা পূর্বাভাষ পাওয়া গিয়েছিল, যা ব্যারন ধারণ করে, ইউনিভার্সের দ
+ TGT: দুই অপরিমেয় আন্তঃ-মহাকর্ষীয় মেঘ, একটি গরম মহাবিশ্বের অস্তিত্বের প্রমাণ দেয়, যা কম্পিউটার সিমুলেশনের দ্বারা পূর্বাভাষ পাওয়া গিয়েছিল, যা ব্যারন ধারণ করে, ইউনিভার্সের দ
 
 sim=0.6475 prov=public_bitext
  SRC: 這些Prettanike諸島的人們被稱為Πρεττανοι（Priteni（英语：Cruthin）或是Pretani）。
@@ -111,7 +111,7 @@ sim=0.6475 prov=public_bitext
 
 sim=0.6805 prov=public_bitext
  SRC: 罚款消息公布后，微软在纳斯达克的股票下滑12美分，跌至$28.26。
- TGT: আজকের খবরের পর নাসদাক-এ মাইক্রোসফটের শেয়ার ২৮.২৬ ইউএস ডলার থেক ১২ সেন্ট পড়ে গিয়েছে।
+ TGT: আজকের খবরের পর নাসদাক-এ মাইক্রোসফটের শেয়ার ২৮.২৬ ইউএস ডলার থেক ১২ সেন্ট পড়ে গিয়েছে।
 
 ===== ja LOWEST 12 =====
 
@@ -125,15 +125,15 @@ sim=-0.1375 prov=public_bitext
 
 sim=-0.12 prov=public_bitext
  SRC: ニットガーリーモチーフ
- TGT: রাসুল সবসময়ই আমার পালিত
+ TGT: রাসুল সবসময়ই আমার পালিত
 
 sim=-0.1199 prov=public_bitext
  SRC: シェナンドー 渓谷
- TGT: বায়ার্ন মিউনিখে যোগদান যেখানে
+ TGT: বায়ার্ন মিউনিখে যোগদান যেখানে
 
 sim=-0.1169 prov=public_bitext
  SRC: 競争 と 市場局 は
- TGT: টিভি বা রেডিও দেয়া
+ TGT: টিভি বা রেডিও দেয়া
 
 sim=-0.1132 prov=public_bitext
  SRC: エウブリデス
@@ -149,11 +149,11 @@ sim=-0.1062 prov=public_bitext
 
 sim=-0.1054 prov=public_bitext
  SRC: ションク
- TGT: শাহের কথায় আশা
+ TGT: শাহের কথায় আশা
 
 sim=-0.1039 prov=public_bitext
  SRC: ウアオラニー
- TGT: হিন্দুদেরও তাড়িয়ে হবে
+ TGT: হিন্দুদেরও তাড়িয়ে হবে
 
 sim=-0.1023 prov=public_bitext
  SRC: FIUs VASPs に対して
@@ -161,7 +161,7 @@ sim=-0.1023 prov=public_bitext
 
 sim=-0.0999 prov=public_bitext
  SRC: ヒスパニック 遺産 月間
- TGT: জাতীয় সুন্দরবন করারও
+ TGT: জাতীয় সুন্দরবন করারও
 
 ===== ja BORDERLINE 0.20-0.45 (first 10) =====
 
@@ -171,11 +171,11 @@ sim=0.2005 prov=public_bitext
 
 sim=0.2005 prov=public_bitext
  SRC: 水辺は一般的に穏やかである。
- TGT: উপসাগরের জল সাধারণত শান্ত হয়।
+ TGT: উপসাগরের জল সাধারণত শান্ত হয়।
 
 sim=0.2007 prov=public_bitext
  SRC: 1950年、メキシコのソノラ州アラモスで生まれる。
- TGT: আলামোসের সোনোরা এলাকায় ১৯৫০ সালে মার্কুয়েজ জন্মগ্রহণ করেন।
+ TGT: আলামোসের সোনোরা এলাকায় ১৯৫০ সালে মার্কুয়েজ জন্মগ্রহণ করেন।
 
 sim=0.2008 prov=public_bitext
  SRC: より 多く ホテル 家具 、
@@ -187,7 +187,7 @@ sim=0.2009 prov=public_bitext
 
 sim=0.2012 prov=public_bitext
  SRC: 『クスリ通』 幻冬舎、2003年。
- TGT: "জাতীয় মধু বোর্ড, ২০০৩"।
+ TGT: "জাতীয় মধু বোর্ড, ২০০৩"।
 
 sim=0.2014 prov=public_bitext
  SRC: 家 織物 製品
@@ -195,15 +195,15 @@ sim=0.2014 prov=public_bitext
 
 sim=0.2015 prov=public_bitext
  SRC: しかし、イギリス軍は彼らの武器を没収して逮捕することを発表した。
- TGT: কিন্তু ব্রিটিশ সেনাবাহিনী তাঁর পরিচয় নিশ্চিত করে ও গ্রেফতার করে।
+ TGT: কিন্তু ব্রিটিশ সেনাবাহিনী তাঁর পরিচয় নিশ্চিত করে ও গ্রেফতার করে।
 
 sim=0.2016 prov=public_bitext
  SRC: 48 学院 ビジネス 管理 の
- TGT: 48 প্রতিষ্ঠান ব্যবসায় প্রশাসন
+ TGT: 48 প্রতিষ্ঠান ব্যবসায় প্রশাসন
 
 sim=0.2016 prov=public_bitext
  SRC: なお、構成員の3人は幼馴染同士でもある。
- TGT: এছাড়াও ৩ জন সদস্য পূর্ণকালীন।
+ TGT: এছাড়াও ৩ জন সদস্য পূর্ণকালীন।
 
 ===== ja HIGHEST 5 =====
 
@@ -221,7 +221,7 @@ sim=0.6692 prov=public_bitext
 
 sim=0.6767 prov=public_bitext
  SRC: ファミリー ニュース 天気 旅行 ナビゲーション ヘルス ＆ フィットネス 写真 ソーシャル スポーツ 個人金融 ビジネス 書籍
- TGT: পরিবার সংবাদ আবহাওয়া পর্যটন ও ন্যাভিগেশন স্বাস্থ্য ফিটনেস ছবি সামাজিক স্পোর্টস ব্যক্তিগত ফাইনান্স ব্যবসায় বই
+ TGT: পরিবার সংবাদ আবহাওয়া পর্যটন ও ন্যাভিগেশন স্বাস্থ্য ফিটনেস ছবি সামাজিক স্পোর্টস ব্যক্তিগত ফাইনান্স ব্যবসায় বই
 
 sim=0.7754 prov=public_bitext
  SRC: 切り取り領域: [%1,%2 %3x%4]
@@ -259,7 +259,7 @@ sim=-0.1154 prov=public_bitext
 
 sim=-0.1101 prov=public_bitext
  SRC: 전 과천 의왕에서
- TGT: ভিয়েতনামের কমিউনিস্ট পার্টিতে
+ TGT: ভিয়েতনামের কমিউনিস্ট পার্টিতে
 
 sim=-0.1099 prov=public_bitext
  SRC: 일반적인 정련소 서비스를 공냉열
@@ -267,11 +267,11 @@ sim=-0.1099 prov=public_bitext
 
 sim=-0.1092 prov=public_bitext
  SRC: 사탄교회의 앤톤
- TGT: গোড়ার দিকে আন্তন লাভি
+ TGT: গোড়ার দিকে আন্তন লাভি
 
 sim=-0.0976 prov=public_bitext
  SRC: 위습이 수풀
- TGT: সিঁড়ি শ্যাওলার পিচ্ছিল
+ TGT: সিঁড়ি শ্যাওলার পিচ্ছিল
 
 sim=-0.0945 prov=public_bitext
  SRC: 층류 캐비닛
@@ -281,11 +281,11 @@ sim=-0.0945 prov=public_bitext
 
 sim=0.2001 prov=public_bitext
  SRC: 그가 뉴욕 포스트 자료에서 665명의 선생님을 찾아내 봤더니 점수가 두 가지였어요.
- TGT: তিনি লক্ষ্য করলেন নিউ ইয়র্ক পোস্টের তথ্যে ৬৬৫ শিক্ষকের দুটি নম্বর ছিল|
+ TGT: তিনি লক্ষ্য করলেন নিউ ইয়র্ক পোস্টের তথ্যে ৬৬৫ শিক্ষকের দুটি নম্বর ছিল|
 
 sim=0.2007 prov=public_bitext
  SRC: 족내 식인의 경우 죽은 자에 대한 애착에서 영혼을 이어받는다는 의식적 의미가 있음이 지적된다.
- TGT: প্রেতাত্মা বলতে মৃত ব্যক্তির প্রেরিত আত্মাকে বোঝায়।
+ TGT: প্রেতাত্মা বলতে মৃত ব্যক্তির প্রেরিত আত্মাকে বোঝায়।
 
 sim=0.2007 prov=public_bitext
  SRC: CD 회선의 상태를 찾을 수 없습니다.
@@ -293,11 +293,11 @@ sim=0.2007 prov=public_bitext
 
 sim=0.2007 prov=public_bitext
  SRC: 그걸 보시면 교육제도의 전체적인 구조가 변화되고 있다는 것을 알 수 있죠.
- TGT: এটা ইঙ্গিত করে যে শিক্ষার পুরো গঠনটা আমাদের পায়ের তলাতেই বদলে যাচ্ছে। আমাদের বুদ্ধির প্রতি দৃষ্টিভঙ্গি
+ TGT: এটা ইঙ্গিত করে যে শিক্ষার পুরো গঠনটা আমাদের পায়ের তলাতেই বদলে যাচ্ছে। আমাদের বুদ্ধির প্রতি দৃষ্টিভঙ্গি
 
 sim=0.2011 prov=public_bitext
  SRC: 혼자 또는 둘이서 생활한다.
- TGT: একাকী বা জোড়ায় থাকে।
+ TGT: একাকী বা জোড়ায় থাকে।
 
 sim=0.2015 prov=public_bitext
  SRC: 리 G 외 가스 크로마토그래피
@@ -305,11 +305,11 @@ sim=0.2015 prov=public_bitext
 
 sim=0.2019 prov=public_bitext
  SRC: 음성을 텍스트로 변환하는 장치가 달린 컴퓨터를 줬습니다. 요즘은 그냥 윈도우즈에 딸려 나오죠. 그리고 컴퓨터 앞에서 말해보라고 했습니다.
- TGT: আমি ওদেরকে একটা কম্পিউটার দিলাম সাথে কথা-থেকে-লেখা যায় এমন সফটওয়্যার, যেটা এখন উইন্ডোজের সাথে বিনামূল্যে পাওয়া যায়, তারপর ওদের বললাম ওর মধে্য কথা বলতে
+ TGT: আমি ওদেরকে একটা কম্পিউটার দিলাম সাথে কথা-থেকে-লেখা যায় এমন সফটওয়্যার, যেটা এখন উইন্ডোজের সাথে বিনামূল্যে পাওয়া যায়, তারপর ওদের বললাম ওর মধে্য কথা বলতে
 
 sim=0.202 prov=public_bitext
  SRC: 아마존에서 꽤 좋은 평점을 받았었죠.
- TGT: যাই হোক বইটা অ্যামাজনে দারুন ভালো মুল্যায়ন পায়।
+ TGT: যাই হোক বইটা অ্যামাজনে দারুন ভালো মুল্যায়ন পায়।
 
 sim=0.2022 prov=public_bitext
  SRC: 미국 연방수사국과 당국은
@@ -327,11 +327,11 @@ sim=0.6058 prov=public_bitext
 
 sim=0.6097 prov=public_bitext
  SRC: 지즈야(아랍어: جزْية jizya, jizyah)는 이슬람 왕국에서 무슬림이 아닌 시민에게 일정 기준에 맞춰 부과하는 세금을 뜻한다.
- TGT: জিজিয়া (আরবি: جزية‎‎ ǧizyah আইপিএ:) হলো ইসলামি রাষ্ট্রে ইসলামি আইনের অনুকূলে স্থায়ীভাবে বসবাসরত অমুসলিমদের জনপ্রতি বাৎসরিক ধার্যকৃত কর।
+ TGT: জিজিয়া (আরবি: جزية‎‎ ǧizyah আইপিএ:) হলো ইসলামি রাষ্ট্রে ইসলামি আইনের অনুকূলে স্থায়ীভাবে বসবাসরত অমুসলিমদের জনপ্রতি বাৎসরিক ধার্যকৃত কর।
 
 sim=0.6538 prov=public_bitext
  SRC: CH: 2nd Sun in Apr. (00: 00) / 2nd Sun in Sep. (00: 00)
- TGT: CH: এপ্রিল মাসের ২য় রবিবার (০০: ০০) / সেপ্টেম্বর মাসের ২য় রবিবার (০০: ০০)
+ TGT: CH: এপ্রিল মাসের ২য় রবিবার (০০: ০০) / সেপ্টেম্বর মাসের ২য় রবিবার (০০: ০০)
 
 sim=0.682 prov=public_bitext
  SRC: (웃음) (음악) (박수)
@@ -339,13 +339,13 @@ sim=0.682 prov=public_bitext
 
 sim=0.7097 prov=public_bitext
  SRC: 이 옵션을 사용하면 구조적 개체 클래스를 사용자 항목과 연결할 수 있습니다. 이 항목들을 인증뿐만 아니라 주소록에도 사용한다면 inetOrgPerson을 선택하십시오.
- TGT: এই অপশনটি ব্যবহারকারীর এন্ট্রির সঙ্গে ব্যবহৃত গঠনমূলক অবজেক্ট ক্লাস উল্লেখ করতে অনুমতি দেয়। যদি আপনি এই এন্ট্রিগুলি পরিচয় প্রমাণ প্রক্রিয়া ছাড়াও একটি ঠিকানা- তালিকার 
+ TGT: এই অপশনটি ব্যবহারকারীর এন্ট্রির সঙ্গে ব্যবহৃত গঠনমূলক অবজেক্ট ক্লাস উল্লেখ করতে অনুমতি দেয়। যদি আপনি এই এন্ট্রিগুলি পরিচয় প্রমাণ প্রক্রিয়া ছাড়াও একটি ঠিকানা- তালিকার 
 
 ===== en LOWEST 12 =====
 
 sim=0.0007 prov=public_bitext
  SRC: But I won’t be surprised.
- TGT: কিন্তু তাতে আমার যায় আসে না।
+ TGT: কিন্তু তাতে আমার যায় আসে না।
 
 sim=0.0013 prov=public_bitext
  SRC: All we need to do is inspire them.
@@ -353,15 +353,15 @@ sim=0.0013 prov=public_bitext
 
 sim=0.0198 prov=public_bitext
  SRC: But in the long run it will increase.
- TGT: তবে দীর্ঘ মেয়াদে তার পরিণতি হবে ভয়াবহ।
+ TGT: তবে দীর্ঘ মেয়াদে তার পরিণতি হবে ভয়াবহ।
 
 sim=0.0204 prov=public_bitext
  SRC: It was a Modi wave.
- TGT: সেই মনে শুধু মোদী ঝড় চলছিল।
+ TGT: সেই মনে শুধু মোদী ঝড় চলছিল।
 
 sim=0.0244 prov=public_bitext
  SRC: It doesn't happen overnight.
- TGT: রাতারাতি তা হয় না।
+ TGT: রাতারাতি তা হয় না।
 
 sim=0.0249 prov=public_bitext
  SRC: We are not at war.
@@ -369,7 +369,7 @@ sim=0.0249 prov=public_bitext
 
 sim=0.0252 prov=public_bitext
  SRC: Police were not informed about the incident.
- TGT: পুলিশকেও সঙ্গে সঙ্গে খবর দেওয়া হয়নি।
+ TGT: পুলিশকেও সঙ্গে সঙ্গে খবর দেওয়া হয়নি।
 
 sim=0.0307 prov=public_bitext
  SRC: However, there has been no breakthrough in the investigation.
@@ -377,15 +377,15 @@ sim=0.0307 prov=public_bitext
 
 sim=0.0364 prov=public_bitext
  SRC: He was not even suspended.
- TGT: তাঁকে ফেরতও দেওয়া হয়নি।
+ TGT: তাঁকে ফেরতও দেওয়া হয়নি।
 
 sim=0.0383 prov=public_bitext
  SRC: The path is not easy.
- TGT: যাত্রাটা খুব যে একটা সহজ ছিল তা কিন্তু নয়।
+ TGT: যাত্রাটা খুব যে একটা সহজ ছিল তা কিন্তু নয়।
 
 sim=0.039 prov=public_bitext
  SRC: Delhi reported a case of mob justice
- TGT: দিল্লি দাঙ্গা নিয়ে অভিযোগপত্র দাখিল করল পুলিশ
+ TGT: দিল্লি দাঙ্গা নিয়ে অভিযোগপত্র দাখিল করল পুলিশ
 
 sim=0.0417 prov=public_bitext
  SRC: One cannot exist without the other.
@@ -395,35 +395,35 @@ sim=0.0417 prov=public_bitext
 
 sim=0.2 prov=public_bitext
  SRC: Weapons were also recovered from them.
- TGT: এছাড়াও তাদের কাছ থেকে একটি রাইফেল বাজেয়াপ্ত করেছে পুলিশ।
+ TGT: এছাড়াও তাদের কাছ থেকে একটি রাইফেল বাজেয়াপ্ত করেছে পুলিশ।
 
 sim=0.2001 prov=public_bitext
  SRC: Karat further said the Army chief’s remarks exemplified “all that is wrong” with the way the Modi government was dealing with the situation there.
- TGT: কারাট বলেছেন, জেনারেল বিপিন রাওয়াত আদতে যা করছেন তা নরেন্দ্র মোদী সরকারের চিন্তা ভাবনারই প্রতিফলন।
+ TGT: কারাট বলেছেন, জেনারেল বিপিন রাওয়াত আদতে যা করছেন তা নরেন্দ্র মোদী সরকারের চিন্তা ভাবনারই প্রতিফলন।
 
 sim=0.2002 prov=public_bitext
  SRC: Police were interrogating the duo.
- TGT: এ সময় পুলিশ উভয় পক্ষকে ছত্রভঙ্গ করে দেয়।
+ TGT: এ সময় পুলিশ উভয় পক্ষকে ছত্রভঙ্গ করে দেয়।
 
 sim=0.2005 prov=public_bitext
  SRC: “My family members later took me to the Medicity Hospital for treatment,” he added.
- TGT: পরে তাঁর পরিবার তাঁকে মেডিসিটি হাসপাতালে নিয়ে আসে।
+ TGT: পরে তাঁর পরিবার তাঁকে মেডিসিটি হাসপাতালে নিয়ে আসে।
 
 sim=0.2013 prov=public_bitext
  SRC: The police will probe if there was any other motive for the murder.
- TGT: গোয়েন্দারা শিশুহত্যার পিছনে আরও কোনও কারণ আছে কি না, তা খতিয়ে দেখছেন।
+ TGT: গোয়েন্দারা শিশুহত্যার পিছনে আরও কোনও কারণ আছে কি না, তা খতিয়ে দেখছেন।
 
 sim=0.2013 prov=public_bitext
  SRC: However, he seemed to forget to ask the administration and law enforcement agencies to carry out their duties before urging the candidates and their supporters to follow 
- TGT: কিন্তু, প্রতিদ্বন্দ্বী এবং তাঁদের সমর্থকদের আচরণবিধি মানানোর আগে যে প্রশাসন ও আইনশৃঙ্খলা বাহিনীর ন্যায়নিষ্ঠ এবং আইনসম্মত আচরণ নিশ্চিত করা প্রয়োজন ছিল, সে কথা সম্ভবত তিন
+ TGT: কিন্তু, প্রতিদ্বন্দ্বী এবং তাঁদের সমর্থকদের আচরণবিধি মানানোর আগে যে প্রশাসন ও আইনশৃঙ্খলা বাহিনীর ন্যায়নিষ্ঠ এবং আইনসম্মত আচরণ নিশ্চিত করা প্রয়োজন ছিল, সে কথা সম্ভবত তিন
 
 sim=0.2014 prov=public_bitext
  SRC: The mode can be activated via an app.
- TGT: ডিভাইসটি একটি অ্যাপের সাহায্যে নিয়ন্ত্রণ করা যাবে।
+ TGT: ডিভাইসটি একটি অ্যাপের সাহায্যে নিয়ন্ত্রণ করা যাবে।
 
 sim=0.2017 prov=public_bitext
  SRC: This includes 'unidentified' persons.
- TGT: এর মধ্যে ‘অজ্ঞাতনামা’ আসামির সংখ্যাও যোগ করা হয়েছে।
+ TGT: এর মধ্যে ‘অজ্ঞাতনামা’ আসামির সংখ্যাও যোগ করা হয়েছে।
 
 sim=0.203 prov=public_bitext
  SRC: A DW reporter has been arrested.
@@ -431,26 +431,26 @@ sim=0.203 prov=public_bitext
 
 sim=0.2034 prov=public_bitext
  SRC: This is not only a deeply spiritual moment for me personally.
- TGT: ঐ মুহূর্তটি তাঁর কাছে এক গভীর আধ্যাত্মিক অনুভূতির মুহূর্ত মাত্র নয়।
+ TGT: ঐ মুহূর্তটি তাঁর কাছে এক গভীর আধ্যাত্মিক অনুভূতির মুহূর্ত মাত্র নয়।
 
 ===== en HIGHEST 5 =====
 
 sim=0.6148 prov=public_bitext
  SRC: respect of the schedule property in favour of the PURCHASER within 3 (three) months from the date of the aforesaid notification after obtaining necessary clearance certif
- TGT: প্রয়োজনীয় ছাড়পত্রের প্রশংসাপত্র এবং অনুমতি প্রাপ্তির পরে পূর্বোক্ত প্রজ্ঞাপনের তারিখ থেকে ৩ (তিন) মাসের মধ্যে ক্রেতা এর পক্ষে তফসিল সম্পত্তি সম্মান
+ TGT: প্রয়োজনীয় ছাড়পত্রের প্রশংসাপত্র এবং অনুমতি প্রাপ্তির পরে পূর্বোক্ত প্রজ্ঞাপনের তারিখ থেকে ৩ (তিন) মাসের মধ্যে ক্রেতা এর পক্ষে তফসিল সম্পত্তি সম্মান
 
 sim=0.6214 prov=public_bitext
  SRC: The decision of the Bombay High Court was challenged by the Union of India in this Court in Civil Appeal No.2501 of 2002, which was disposed of on 21.10.2005, inter alia,
- TGT: বোম্বাই হাইকোর্টের সিদ্ধান্তকে ভারত ইউনিয়ন 2002 সালের সিভিল আপিল নং 2501 এ এই আদালতে চ্যালেঞ্জ জানায়, যা 21.10.2005 এ নিষ্পত্তি করা হয়েছিল, নিম্নলিখিত নির্দেশাবলীর সাথ
+ TGT: বোম্বাই হাইকোর্টের সিদ্ধান্তকে ভারত ইউনিয়ন 2002 সালের সিভিল আপিল নং 2501 এ এই আদালতে চ্যালেঞ্জ জানায়, যা 21.10.2005 এ নিষ্পত্তি করা হয়েছিল, নিম্নলিখিত নির্দেশাবলীর সাথ
 
 sim=0.6251 prov=public_bitext
  SRC: A total of 385 students were awarded for their outstanding achievement in International GCSE, 82 awardees in GCE A Levels, 47 awardees in PLSC (Primary and Lower Secondar
- TGT: তাঁদের মধ্যে ৩৮৫ জন শিক্ষার্থী আন্তর্জাতিক জিসিএসইতে, ৮২ জন জিসিইতে, ৪৭ জন জুনিয়র শিক্ষার্থী প্রাইমারি অ্যান্ড লোয়ার সেকেন্ডারি কারিকুলামে (পিএলএসসি) এবং ৫১ জন পৃথক বিভ
+ TGT: তাঁদের মধ্যে ৩৮৫ জন শিক্ষার্থী আন্তর্জাতিক জিসিএসইতে, ৮২ জন জিসিইতে, ৪৭ জন জুনিয়র শিক্ষার্থী প্রাইমারি অ্যান্ড লোয়ার সেকেন্ডারি কারিকুলামে (পিএলএসসি) এবং ৫১ জন পৃথক বিভ
 
 sim=0.6855 prov=bpcc:bpcc-seed-latest
  SRC: Examples of diseases associated with expectoration of casts, and which sometimes are labeled as PB, include tuberculosis, atypical mycobacterial disease, allergic broncho
- TGT: কাস্টের কফের সঙ্গে যুক্ত রোগ, এবং যেগুলিকে কখনও কখনও পিবি হিসাবে চিহ্নিত করা হয়, তার উদাহরণের মধ্যে রয়েছে যক্ষ্মা, এটিপিকাল মাইকোব্যাকটেরিয়াল রোগ, অ্যালার্জিক ব্রঙ্কোপ
+ TGT: কাস্টের কফের সঙ্গে যুক্ত রোগ, এবং যেগুলিকে কখনও কখনও পিবি হিসাবে চিহ্নিত করা হয়, তার উদাহরণের মধ্যে রয়েছে যক্ষ্মা, এটিপিকাল মাইকোব্যাকটেরিয়াল রোগ, অ্যালার্জিক ব্রঙ্কোপ
 
 sim=0.6925 prov=public_bitext
  SRC: Under the hood, it is powered by a Snapdragon 435 processor coupled with 3GB RAM and 32GB of internal storage.
- TGT: স্ন্যাপড্রাগন ৪৩৫ প্রসেসরযুক্ত এই স্মার্টফোনে রয়েছে ৩জিবি র্যাম ও ৩২জিবি অভ্যন্তরীন স্টোরেজ।
+ TGT: স্ন্যাপড্রাগন ৪৩৫ প্রসেসরযুক্ত এই স্মার্টফোনে রয়েছে ৩জিবি র্যাম ও ৩২জিবি অভ্যন্তরীন স্টোরেজ।

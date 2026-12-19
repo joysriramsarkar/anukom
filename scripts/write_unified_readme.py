@@ -147,13 +147,13 @@ Consolidated by `scripts/consolidate_clean_data.py`.
 | `by_language/zh-bn/zh_bn.jsonl` | canonical unique cleaned zh→bn | {counts.get('zh-bn', 0):,} |
 | `curated/ja-bn/curated_ja_bn.jsonl` | merged curated bn-ja good-quality pairs (v2 + all new batches), canonical ids 1..{m['total_curated_ja_bn_pairs']}, with verification fields | {m['total_curated_ja_bn_pairs']:,} |
 | `curated/ja-bn/original_batches/` | hardlinks to original `data/good quality/*.json` source batches (including the new uncleaned ones) | — |
-| `curated/ja-bn/by_quality/very_good/curated_ja_bn.jsonl` | অত্যন্ত ভালো মানের curated জোড়া | {vc.get('very_good', 0):,} |
-| `curated/ja-bn/by_quality/medium/curated_ja_bn.jsonl` | মাঝারি মানের curated জোড়া | {vc.get('medium', 0):,} |
-| `curated/ja-bn/by_quality/rejected/curated_ja_bn.jsonl` | বাতিল curated জোড়া | {vc.get('rejected', 0):,} |
+| `curated/ja-bn/by_quality/very_good/curated_ja_bn.jsonl` | অত্যন্ত ভালো মানের curated জোড়া | {vc.get('very_good', 0):,} |
+| `curated/ja-bn/by_quality/medium/curated_ja_bn.jsonl` | মাঝারি মানের curated জোড়া | {vc.get('medium', 0):,} |
+| `curated/ja-bn/by_quality/rejected/curated_ja_bn.jsonl` | বাতিল curated জোড়া | {vc.get('rejected', 0):,} |
 | `synthetic/ja-bn/synthetic_ja_bn_verified.jsonl` | MADLAD-3B synthetic ja→bn (verified, license tier `open`) | {synth['total'] if synth_done else 0:,} |
-| `synthetic/ja-bn/by_quality/very_good/synthetic_ja_bn.jsonl` | অত্যন্ত ভালো মানের synthetic জোড়া | {synth['counts'].get('very_good', 0) if synth_done else 0:,} |
-| `synthetic/ja-bn/by_quality/medium/synthetic_ja_bn.jsonl` | মাঝারি মানের synthetic জোড়া | {synth['counts'].get('medium', 0) if synth_done else 0:,} |
-| `synthetic/ja-bn/by_quality/rejected/synthetic_ja_bn.jsonl` | বাতিল synthetic জোড়া | {synth['counts'].get('rejected', 0) if synth_done else 0:,} |
+| `synthetic/ja-bn/by_quality/very_good/synthetic_ja_bn.jsonl` | অত্যন্ত ভালো মানের synthetic জোড়া | {synth['counts'].get('very_good', 0) if synth_done else 0:,} |
+| `synthetic/ja-bn/by_quality/medium/synthetic_ja_bn.jsonl` | মাঝারি মানের synthetic জোড়া | {synth['counts'].get('medium', 0) if synth_done else 0:,} |
+| `synthetic/ja-bn/by_quality/rejected/synthetic_ja_bn.jsonl` | বাতিল synthetic জোড়া | {synth['counts'].get('rejected', 0) if synth_done else 0:,} |
 | `snapshots/` | hardlinks to all cleaned mixes / subset snapshots / cleaned shards on disk | — |
 | `reports/` | manifests, verification reports and auto-checks summaries | — |
 | `verification/`, `verification_large/` | chunks, per-chunk semantic verdicts, progress and auto-QA flags | — |

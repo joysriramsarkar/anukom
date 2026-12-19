@@ -13,7 +13,7 @@ from anukom.data.entities import entity_ok
 from anukom.data.langid import LangId
 from anukom.data.normalize import bengali_ratio, normalize_text
 
-SENT_SPLIT = re.compile(r"(?<=[.!?।])\s+")
+SENT_SPLIT = re.compile(r"(?<=[.!?।])\s+|(?<=[。！？])(?!$)\s*")
 SUPPORTED = {"en", "zh", "ja", "ko"}
 
 

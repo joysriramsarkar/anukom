@@ -108,7 +108,7 @@ def main():
     ap.add_argument('--pat', default='batch_*_p*.json')
     ap.add_argument('--check', action='store_true')
     ap.add_argument('--merge', action='store_true')
-    ap.add_argument('--brief', action='store_true', help='ক্যাটাগরি-তালিকা ছাড়া সংক্ষিপ্ত রিপোর্ট')
+    ap.add_argument('--brief', action='store_true', help='ক্যাটাগরি-তালিকা ছাড়া সংক্ষিপ্ত রিপোর্ট')
     ap.add_argument('--out-json', default=os.path.join(DATA, 'merged_anukrom.json'))
     ap.add_argument('--out-jsonl', default=os.path.join(DATA, 'merged_anukrom.jsonl'))
     args = ap.parse_args()

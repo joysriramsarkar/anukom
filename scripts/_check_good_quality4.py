@@ -27,7 +27,7 @@ for label, items in [('bn_ja_pairs', a), ('jp-bn', b)]:
         pref[x['bn'][:25]].append((i, x['id']))
     print('near-dup bn prefixes:', {k: v for k, v in pref.items() if len(v) > 1})
     # theme words frequency in bn
-    for w in ['চা', 'ভোর', 'আলো', 'মন', 'সময়', 'প্রকৃতি', 'ভ্রমণ', 'বই']:
+    for w in ['চা', 'ভোর', 'আলো', 'মন', 'সময়', 'প্রকৃতি', 'ভ্রমণ', 'বই']:
         print(f'  bn contains {w!r}:', sum(1 for x in items if w in x['bn']))
 
 # the exact duplicate BN in jp-bn, both JA versions

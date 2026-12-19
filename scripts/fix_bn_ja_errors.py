@@ -12,7 +12,7 @@ PATH = Path("data/good quality/bn_ja_all_by_category.json")
 
 FIXES = [
     # id, field, old, new, note
-    (576, "bn", "ওমুরা সাতোশি", "ওসুমি ইয়োশিনোরি", "autophagy Nobel 2016 = Ohsumi (JA already correct)"),
+    (576, "bn", "ওমুরা সাতোশি", "ওসুমি ইয়োশিনোরি", "autophagy Nobel 2016 = Ohsumi (JA already correct)"),
     (342, "bn", "অ unchanged", "অপরিবর্তিত", "English 'unchanged' in Bengali"),
     (548, "bn", "missing", "অনুপস্থিত", "English 'missing' in Bengali"),
     (699, "bn", "margins-এ", "প্রান্তে", "English 'margins' in Bengali"),
@@ -58,7 +58,7 @@ def main() -> None:
     assert set(ja_latin) <= {"DNA", "LED", "GPS", "AI", "POP"}
     joined_ja = " ".join(x["ja"] for x in items2)
     assert "轨道" not in joined_ja and "曲った" not in joined_ja
-    assert "ওমুরা সাতোশি" not in by_id[576]["bn"] and "ওসুমি ইয়োশিনোরি" in by_id[576]["bn"]
+    assert "ওমুরা সাতোশি" not in by_id[576]["bn"] and "ওসুমি ইয়োশিনোরি" in by_id[576]["bn"]
     print("\nOK: fixes applied, no other pair changed, leakage clean")
 
 

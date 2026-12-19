@@ -23,11 +23,11 @@ OUT = Path("reports")
 
 CAVEATS = {
     "meta/muse-ember-1.1": "পেজে tags-এ `free` নেই ও `availableToFreeTier=false`, তবু input/output দাম $0 (API ও পেজ দুটোতেই)। ⚠️ `web_search` আলাদা দামে ($2.5 API pricing-এ) — web search tool চালালে খরচ হতে পারে। ZDR: all, No-training: all (API)।",
-    "reflection/beam-contributor": "Free under **contributor terms** — প্রম্পট/আউটপুট মডেল উন্নয়নে ব্যবহার হতে পারে।",
+    "reflection/beam-contributor": "Free under **contributor terms** — প্রম্পট/আউটপুট মডেল উন্নয়নে ব্যবহার হতে পারে।",
     "nvidia/nemotron-3.5-lightning-free": "Open-weight, 30B total / 3B active। Provider প্রম্পট/রেসপন্স ধরে রাখতে পারে (description)।",
     "recursive/flint-v1.1": "Open-weight MoE, 40B total / 2.5B active, agentic coding-এর জন্য।",
     "stealth/glyph-cluster": "Anonymous মডেল, early access — প্রম্পট/আউটপুট provider ধরে রাখবে।",
-    "subquadratic/subq-savant-1.4": "সবচেয়ে বড় context (4M)। Vision/PDF input আছে।",
+    "subquadratic/subq-savant-1.4": "সবচেয়ে বড় context (4M)। Vision/PDF input আছে।",
 }
 
 
@@ -115,10 +115,10 @@ def main():
         json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     # ---- Markdown ----
-    L = ["# Vercel AI Gateway — FREE বড় এজেন্ট মডেলসমূহ\n",
+    L = ["# Vercel AI Gateway — FREE বড় এজেন্ট মডেলসমূহ\n",
          "> যাচাই: ১৫ ডিসেম্বর ২০২৬ · উৎস: `https://ai-gateway.vercel.sh/v1/models` (API key লাগে না) + পেজের ভেতরের মডেল ডেটা\n",
-         "> ⚠️ লিংকের `?freeTier=true` আসলে **Free Credit** ফিল্টার (`availableToFreeTier`) — দাম $0 বোঝায় না। নিচের ১ম অংশটাই আসল $0 ফ্রি।\n",
-         "## ✅ FREE — $0 input / $0 output · বড় + agent (reasoning + tool-use, context ≥256K)\n",
+         "> ⚠️ লিংকের `?freeTier=true` আসলে **Free Credit** ফিল্টার (`availableToFreeTier`) — দাম $0 বোঝায় না। নিচের ১ম অংশটাই আসল $0 ফ্রি।\n",
+         "## ✅ FREE — $0 input / $0 output · বড় + agent (reasoning + tool-use, context ≥256K)\n",
          "| ফ্রি ট্যাগ | মডেল ID | Context | Max output | Input | ZDR / No-training |\n|---|---|---:|---:|---|---|"]
     for t in tier_a:
         m = api.get(t["id"], {})
@@ -127,15 +127,15 @@ def main():
     L.append("\n### নোট\n")
     for t in tier_a:
         L.append(f"- `{t['id']}` — {CAVEATS.get(t['id'], '')}")
-    L.append("\n### FREE কিন্তু সাধারণ agent নয় (বাদ দেওয়া)\n")
+    L.append("\n### FREE কিন্তু সাধারণ agent নয় (বাদ দেওয়া)\n")
     for e in excluded:
         L.append(f"- `FREE` `{e['id']}` ({e['type']}, ctx {e['ctx']:,}) — {(api.get(e['id'], {}).get('description') or '')[:180]}")
     L.append(f"\n## 🟡 FREE-CREDIT — পেইড লিস্ট প্রাইস, free tier credit-এ চলবে ({len(tier_b)}টি)\n")
     L.append("| ফ্রি-ক্রেডিট ট্যাগ | মডেল ID | Context | Input $/1M | Output $/1M |\n|---|---|---:|---:|---:|")
     for o in tier_b:
         L.append(f"| `FREE-CREDIT` | `{o['id']}` | {o['ctx']:,} | ${o['inputCost']} | ${o['outputCost']} |")
-    L.append("\n## ❌ ফ্রি নয়\nFlagship পেইড মডেল (`anthropic/claude-opus-5.5` $4/$20, `openai/gpt-6.2-sol` $2/$10, `google/gemini-4-carbon` $4/$20 ইত্যাদি) — `availableToFreeTier=false`।\n")
-    L.append("## পদ্ধতি\n- FREE: API ও পেজ দুটোতেই input+output দাম `0`।\n- বড়+agent: `type=chat`, `reasoning`+`tool-use` tags, context ≥200K।\n- পুনরায় চালাতে: `python3 reports/gen_vercel_free_models.py`\n")
+    L.append("\n## ❌ ফ্রি নয়\nFlagship পেইড মডেল (`anthropic/claude-opus-5.5` $4/$20, `openai/gpt-6.2-sol` $2/$10, `google/gemini-4-carbon` $4/$20 ইত্যাদি) — `availableToFreeTier=false`।\n")
+    L.append("## পদ্ধতি\n- FREE: API ও পেজ দুটোতেই input+output দাম `0`।\n- বড়+agent: `type=chat`, `reasoning`+`tool-use` tags, context ≥200K।\n- পুনরায় চালাতে: `python3 reports/gen_vercel_free_models.py`\n")
     (OUT / "vercel_free_agent_models.md").write_text("\n".join(L) + "\n", encoding="utf-8")
 
     # ---- HTML ----
@@ -156,11 +156,11 @@ def main():
     excl = "".join(f"<li><span class='tag free'>FREE</span> <code>{esc(e['id'])}</code> — বাদ: {esc((api.get(e['id'], {}).get('description') or '')[:160])}</li>" for e in excluded)
     doc = f"""<!doctype html><html lang="bn"><head><meta charset="utf-8"><title>Vercel FREE Agent Models</title>
 <style>body{{font-family:system-ui,sans-serif;margin:24px;line-height:1.5}}table{{border-collapse:collapse;width:100%}}th,td{{border:1px solid #ddd;padding:8px;vertical-align:top}}th{{background:#111;color:#fff;text-align:left}}code{{font-size:13px}}.tag{{display:inline-block;padding:2px 8px;border-radius:999px;font-size:11px;font-weight:700;color:#fff}}.free{{background:#16a34a}}.credit{{background:#d97706}}.note{{background:#f0fdf4;color:#14532d}}.warn{{background:#fffbeb;border:1px solid #f59e0b;padding:12px;border-radius:8px}}button{{cursor:pointer}}</style></head>
-<body><h1>Vercel AI Gateway — FREE বড় এজেন্ট মডেল</h1>
-<p class="warn">⚠️ <code>?freeTier=true</code> মানে <b>Free Credit</b> ফিল্টার — দাম $0 নয়। আসল $0 ফ্রি প্রথম টেবিলে, পাশে <span class="tag free">FREE</span> ট্যাগ।</p>
-<h2>✅ FREE — $0 input / $0 output · বড় + agent ({len(tier_a)}টি)</h2>
+<body><h1>Vercel AI Gateway — FREE বড় এজেন্ট মডেল</h1>
+<p class="warn">⚠️ <code>?freeTier=true</code> মানে <b>Free Credit</b> ফিল্টার — দাম $0 নয়। আসল $0 ফ্রি প্রথম টেবিলে, পাশে <span class="tag free">FREE</span> ট্যাগ।</p>
+<h2>✅ FREE — $0 input / $0 output · বড় + agent ({len(tier_a)}টি)</h2>
 <table><tr><th>মডেল</th><th>Context</th><th>Max output</th><th>Input</th><th>ZDR / No-training</th><th></th></tr>{rows_a}</table>
-<h3>FREE কিন্তু বাদ দেওয়া</h3><ul>{excl}</ul>
+<h3>FREE কিন্তু বাদ দেওয়া</h3><ul>{excl}</ul>
 <h2>🟡 FREE-CREDIT — পেইড দাম, credit-এ চলবে ({len(tier_b)}টি)</h2>
 <details><summary>দেখুন ({len(tier_b)}টি)</summary><table><tr><th>মডেল</th><th>Context</th><th>Input $/1M</th><th>Output $/1M</th></tr>{rows_b}</table></details>
 <p><small>উৎস: ai-gateway.vercel.sh/v1/models + vercel.com পেজ ডেটা · ১৫ ডিসেম্বর ২০২৬</small></p></body></html>"""

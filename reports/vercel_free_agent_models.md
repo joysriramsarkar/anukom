@@ -1,10 +1,10 @@
-# Vercel AI Gateway — FREE বড় এজেন্ট মডেলসমূহ
+# Vercel AI Gateway — FREE বড় এজেন্ট মডেলসমূহ
 
 > যাচাই: ১৫ ডিসেম্বর ২০২৬ · উৎস: `https://ai-gateway.vercel.sh/v1/models` (API key লাগে না) + পেজের ভেতরের মডেল ডেটা
 
-> ⚠️ লিংকের `?freeTier=true` আসলে **Free Credit** ফিল্টার (`availableToFreeTier`) — দাম $0 বোঝায় না। নিচের ১ম অংশটাই আসল $0 ফ্রি।
+> ⚠️ লিংকের `?freeTier=true` আসলে **Free Credit** ফিল্টার (`availableToFreeTier`) — দাম $0 বোঝায় না। নিচের ১ম অংশটাই আসল $0 ফ্রি।
 
-## ✅ FREE — $0 input / $0 output · বড় + agent (reasoning + tool-use, context ≥256K)
+## ✅ FREE — $0 input / $0 output · বড় + agent (reasoning + tool-use, context ≥256K)
 
 | ফ্রি ট্যাগ | মডেল ID | Context | Max output | Input | ZDR / No-training |
 |---|---|---:|---:|---|---|
@@ -17,14 +17,14 @@
 
 ### নোট
 
-- `subquadratic/subq-savant-1.4` — সবচেয়ে বড় context (4M)। Vision/PDF input আছে।
-- `reflection/beam-contributor` — Free under **contributor terms** — প্রম্পট/আউটপুট মডেল উন্নয়নে ব্যবহার হতে পারে।
+- `subquadratic/subq-savant-1.4` — সবচেয়ে বড় context (4M)। Vision/PDF input আছে।
+- `reflection/beam-contributor` — Free under **contributor terms** — প্রম্পট/আউটপুট মডেল উন্নয়নে ব্যবহার হতে পারে।
 - `meta/muse-ember-1.1` — পেজে tags-এ `free` নেই ও `availableToFreeTier=false`, তবু input/output দাম $0 (API ও পেজ দুটোতেই)। ⚠️ `web_search` আলাদা দামে ($2.5 API pricing-এ) — web search tool চালালে খরচ হতে পারে। ZDR: all, No-training: all (API)।
 - `nvidia/nemotron-3.5-lightning-free` — Open-weight, 30B total / 3B active। Provider প্রম্পট/রেসপন্স ধরে রাখতে পারে (description)।
 - `recursive/flint-v1.1` — Open-weight MoE, 40B total / 2.5B active, agentic coding-এর জন্য।
 - `stealth/glyph-cluster` — Anonymous মডেল, early access — প্রম্পট/আউটপুট provider ধরে রাখবে।
 
-### FREE কিন্তু সাধারণ agent নয় (বাদ দেওয়া)
+### FREE কিন্তু সাধারণ agent নয় (বাদ দেওয়া)
 
 - `FREE` `subquadratic/subq-snap-1.3` (decision, ctx 393,216) — SubQ Snap 1.3 is Subquadratic's decision model for classification, routing, and scoring across text and images. It answers typed yes/no, multiple-choice, and scale questions about 
 - `FREE` `scaledown/toolcall` (chat, ctx 1,000,000) — ScaleDown Toolcall is a task-specific model for tool selection. Given a conversation and up to 64 function tool definitions, it returns exactly one tool call in the OpenAI tool_cal
@@ -97,11 +97,11 @@
 | `FREE-CREDIT` | `zai/glm-5v-turbo` | 200,000 | $1.2 | $4 |
 | `FREE-CREDIT` | `openai/o1` | 200,000 | $15.0 | $60.0 |
 
-## ❌ ফ্রি নয়
+## ❌ ফ্রি নয়
 Flagship পেইড মডেল (`anthropic/claude-opus-5.5` $4/$20, `openai/gpt-6.2-sol` $2/$10, `google/gemini-4-carbon` $4/$20 ইত্যাদি) — `availableToFreeTier=false`।
 
 ## পদ্ধতি
 - FREE: API ও পেজ দুটোতেই input+output দাম `0`।
-- বড়+agent: `type=chat`, `reasoning`+`tool-use` tags, context ≥200K।
-- পুনরায় চালাতে: `python3 reports/gen_vercel_free_models.py`
+- বড়+agent: `type=chat`, `reasoning`+`tool-use` tags, context ≥200K।
+- পুনরায় চালাতে: `python3 reports/gen_vercel_free_models.py`
 

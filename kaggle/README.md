@@ -31,7 +31,7 @@ bash scripts/kaggle_run.sh
 এটি:
 1. private dataset `joysriramsarkar/anukom-data-v1` তৈরি/ভার্সন করে
 2. script kernel `joysriramsarkar/anukom-train-v1` push করে
-3. status দেখায়
+3. status দেখায়
 
 ## ৪. মনিটর ও আউটপুট
 

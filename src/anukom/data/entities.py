@@ -54,22 +54,22 @@ _MAG_WORDS = {
     "লক্ষ": 100_000,
     "লাখ": 100_000,
     "কোটি": 10_000_000,
-    "মিলিয়ন": 1_000_000,
     "মিলিয়ন": 1_000_000,
-    "বিলিয়ন": 1_000_000_000,
+    "মিলিয়ন": 1_000_000,
+    "বিলিয়ন": 1_000_000_000,
     "বিলিয়ন": 1_000_000_000,
 }
 
 
 def _magnitude_word_values(text: str) -> Counter:
-    # Capture forms like "one million", "এক মিলিয়ন", "10 million", "১০ লক্ষ".
+    # Capture forms like "one million", "এক মিলিয়ন", "10 million", "১০ লক্ষ".
     found: Counter = Counter()
     lower = ascii_digits(text).lower()
     for word, val in _MAG_WORDS.items():
         # number + magnitude word (e.g. 10 million / ১০ লাখ)
         for m in re.finditer(rf"(\d+(?:[.,]\d+)*)\s+{re.escape(word)}", lower):
             found[_canon_number(str(int(float(m.group(1).replace(',', '')) * val)))] += 1
-        # verbal form: "এক মিলিয়ন" / "one million"
+        # verbal form: "এক মিলিয়ন" / "one million"
         for _ in re.finditer(rf"\b(?:one|a|an|এক|একটি)\s+{re.escape(word)}\b", lower):
             found[_canon_number(str(val))] += 1
     return found
@@ -93,7 +93,7 @@ def percent_count(text: str) -> int:
 
 
 def _explained_by_magnitude_words(missing: Counter, extra: Counter, src: str, tgt: str) -> bool:
-    # Allow cases like 100万 (expanded to 1000000) rendered as "এক মিলিয়ন" / "one million".
+    # Allow cases like 100万 (expanded to 1000000) rendered as "এক মিলিয়ন" / "one million".
     if not missing and not extra:
         return True
     src_mag = _magnitude_word_values(src)
@@ -122,6 +122,22 @@ def entity_ok(src: str, tgt: str) -> tuple[bool, str]:
         extra = tgt_nums - src_nums
         if _explained_by_magnitude_words(missing, extra, src, tgt):
             return True, "ok"
+        # Fallback: check Bengali number words (e.g. "2" -> "দুই", "1000" -> "এক হাজার").
+        try:
+            import sys
+            from pathlib import Path
+            scripts_dir = str(Path(__file__).resolve().parents[3] / "scripts")
+            if scripts_dir not in sys.path:
+                sys.path.insert(0, scripts_dir)
+            from _bn_numbers import word_numbers
+            tgt_words = Counter(str(v) for v in word_numbers(tgt))
+            src_words = Counter(str(v) for v in word_numbers(src))
+            rem_missing = Counter({k: v - tgt_words.get(k, 0) for k, v in missing.items() if v > tgt_words.get(k, 0)})
+            rem_extra = Counter({k: v - src_words.get(k, 0) for k, v in extra.items() if v > src_words.get(k, 0)})
+            if not rem_missing and not rem_extra:
+                return True, "ok"
+        except Exception:
+            pass
         return False, f"number_mismatch missing={dict(missing)} extra={dict(extra)}"
 
     if not url_signature(src) <= url_signature(tgt):

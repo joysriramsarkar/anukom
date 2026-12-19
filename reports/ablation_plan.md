@@ -2,11 +2,11 @@
 
 **তারিখ:** ১৬ ডিসেম্বর ২০২৬ · **অবস্থা:** সম্পূর্ণ — লোকাল GPU (RTX 2050, bf16) A/B/C/E রান ও GPU COMET শেষ
 
-> **সংশোধনী (১৬ ডিসেম্বর, পরে):** প্রথম fp16 কিউ (A/B/C) **অবৈধ** ছিল — লোকাল torch 2.6 + RTX 2050-এ T5 fp16 autocast-এ GradScaler প্রতিটি step skip করেছে (লগে loss 0.0, grad_norm NaN, LR 0.0; তিন রানের prediction md5 হুবহু এক, degenerate আউটপুট)। E শুরু হওয়ার পরপরই ধরা পড়ায় বন্ধ করে দেওয়া হয়। bf16 diagnostic-এ (শুধু precision বদলে) loss 19.07→16.75 (50 step), grad finite — তাই কিউ bf16-এ পুনঃচালু; ভাঙা লগ `*_broken_fp16.log` হিসেবে রাখা, অ্যাডাপ্টার মুছে ফেলা। Kaggle T4-এর fp16 clean রান প্রভাবিত নয় (লস 152→24, আসল অ্যাডাপ্টার যাচাইকৃত)।
+> **সংশোধনী (১৬ ডিসেম্বর, পরে):** প্রথম fp16 কিউ (A/B/C) **অবৈধ** ছিল — লোকাল torch 2.6 + RTX 2050-এ T5 fp16 autocast-এ GradScaler প্রতিটি step skip করেছে (লগে loss 0.0, grad_norm NaN, LR 0.0; তিন রানের prediction md5 হুবহু এক, degenerate আউটপুট)। E শুরু হওয়ার পরপরই ধরা পড়ায় বন্ধ করে দেওয়া হয়। bf16 diagnostic-এ (শুধু precision বদলে) loss 19.07→16.75 (50 step), grad finite — তাই কিউ bf16-এ পুনঃচালু; ভাঙা লগ `*_broken_fp16.log` হিসেবে রাখা, অ্যাডাপ্টার মুছে ফেলা। Kaggle T4-এর fp16 clean রান প্রভাবিত নয় (লস 152→24, আসল অ্যাডাপ্টার যাচাইকৃত)।
 
 ## প্রশ্ন
 
-clean-mix রানে chrF++ প্রায় দ্বিগুণ (en 22.58 বনাম v2-এর 12.64) — কারণ কোনটি?
+clean-mix রানে chrF++ প্রায় দ্বিগুণ (en 22.58 বনাম v2-এর 12.64) — কারণ কোনটি?
 
 1. **ডেটা:** clean mix (১৭১,০৮১; decontam + মান-ফিল্টার) বনাম balanced mix (৮,৯১,৮৯৩)
 2. **LR:** arg 1.5e-4 (effective 3e-4, α/r=2) বনাম arg 5e-5 (effective 1e-4; v1–v3-এর সেটিং)
@@ -16,7 +16,7 @@ clean-mix রানে chrF++ প্রায় দ্বিগুণ (en 22.58
 
 ## ডিজাইন (kernel-clean রেসিপি হুবহু, একবারে একটি ফ্যাক্টর)
 
-লোকাল স্ক্রিপ্ট `ablation_train.py` = `kaggle/kernel-clean/train.py`-এর প্যাচড কপি (পাথ/LR/steps env-নিয়ন্ত্রিত; LoRA r32 α64, cosine, wd 0.01, batch 8×accum2, max_len 256, seed 42)। Smoke: batch 8 RTX 2050 (4 GB)-এ ফিট করেছে, **3.64 s/step**; ১০০০-step রান ≈১ ঘণ্টা + eval।
+লোকাল স্ক্রিপ্ট `ablation_train.py` = `kaggle/kernel-clean/train.py`-এর প্যাচড কপি (পাথ/LR/steps env-নিয়ন্ত্রিত; LoRA r32 α64, cosine, wd 0.01, batch 8×accum2, max_len 256, seed 42)। Smoke: batch 8 RTX 2050 (4 GB)-এ ফিট করেছে, **3.64 s/step**; ১০০০-step রান ≈১ ঘণ্টা + eval।
 
 | রান | ডেটা | LR (arg) | Steps | উদ্দেশ্য |
 |---|---|---:|---:|---|
@@ -58,16 +58,16 @@ Steps-এর অবদান: A (1000) বনাম Kaggle clean (5200, এক�
 | **Steps** | clean-5200 − A (১০০০ → ৫২০০) | **+৫.৫৬** | **+০.০৮৭৫** |
 | Release বনাম research | E−clean-5200 (একই LR/step) | −১.৬৮ | −০.০১১০ |
 
-- **LR (A−B): +৫.৩৪ chrF++ / +০.০৮৬ COMET** — 1.5e-4 বনাম 5e-5; loss শেষে A 3.74 বনাম B 4.29। সবচেয়ে বড় একক ফ্যাক্টর।
+- **LR (A−B): +৫.৩৪ chrF++ / +০.০৮৬ COMET** — 1.5e-4 বনাম 5e-5; loss শেষে A 3.74 বনাম B 4.29। সবচেয়ে বড় একক ফ্যাক্টর।
 - **ক্লিন ডেটা (A−C): +২.৫৪ / +০.০২৮** — clean বনাম balanced মিক্স, একই LR/স্টেপ/রেসিপি; loss A 3.74 বনাম C 3.90।
 - **Steps (clean-5200 − A): +৫.৫৬ / +০.০৮৮** — একই ডেটা/LR, ১০০০ → ৫২০০ step।
 - **Release-tier (E):** release-clean @5200 research clean-5200-এর চেয়ে সামান্য পিছিয়ে (chrF++ −১.৬৮, COMET −০.০১১) — ছোট পার্থক্য, তবে clean মিক্সের ja/ko ডেটা বেশি ছিল (ja ৩০,৬৮৩ বনাম ২০,৯৪৫; ko ১২,২৪০ বনাম ৪,৭৬১)। E-তে eval ফাইল `flores_{lang}_200.jsonl` release-clean ডেটাসেটে না থাকায় `ANUKOM_EVAL_DIR` দিয়ে একই clean eval ফোল্ডার (FLORES ২০০/ভাষা) ব্যবহার করা হয়েছে।
 
-অর্থাৎ ক্লিন রানের উন্নতি মূলত LR + বেশি steps-এর যুগ্ম ফল; ডেটা-পরিচ্ছন্নতা ~২.৫ পয়েন্টের ছোট কিন্তু বাস্তব অবদান।
+অর্থাৎ ক্লিন রানের উন্নতি মূলত LR + বেশি steps-এর যুগ্ম ফল; ডেটা-পরিচ্ছন্নতা ~২.৫ পয়েন্টের ছোট কিন্তু বাস্তব অবদান।
 
 **পরিচালনা-নোট:** ৭ GB RAM/৪ GB VRAM-এ COMET আর ট্রেনিং একসাথে চালালে OOM/crash — E রান WSL CUDA error-এ দুবার থেমেছিল এবং প্রতিবার শেষ checkpoint থেকে resume করে ৫২০০ step সম্পূর্ণ করা হয়েছে। COMET এখন `--device gpu --batch 8`-এ আলাদা ব্যাচে চলেছে (শুধু `--out reports/comet_results.json`); ফলাফল উপরের টেবিলে।
 
 ## আর্টিফ্যাক্ট ও AWS নোট
 
 - লগ/মেট্রিকস: `checkpoints/ablation/<run>.log`, অ্যাডাপ্টার `checkpoints/ablation/<run>/adapter`, `metrics.json` ও `predictions.jsonl` একই ডিরে।
-- AWS: ১৬ ডিসেম্বর যাচাই — সেশন এক্সপায়ার্ড (`aws login` দরকার), তাই কোটা আজ যাচাই করা যায়নি। শেষ যাচাইকৃত (১৫ ডিসেম্বর): G-instance on-demand কোটা 0, বৃদ্ধির অনুরোধ (8 vCPU, `68c5fd0b…`) CASE_OPENED। লঞ্চ স্ক্রিপ্ট `scripts/aws_train/` প্রস্তুত আছে।
+- AWS: ১৬ ডিসেম্বর যাচাই — সেশন এক্সপায়ার্ড (`aws login` দরকার), তাই কোটা আজ যাচাই করা যায়নি। শেষ যাচাইকৃত (১৫ ডিসেম্বর): G-instance on-demand কোটা 0, বৃদ্ধির অনুরোধ (8 vCPU, `68c5fd0b…`) CASE_OPENED। লঞ্চ স্ক্রিপ্ট `scripts/aws_train/` প্রস্তুত আছে।

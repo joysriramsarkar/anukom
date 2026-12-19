@@ -27,7 +27,7 @@ show_raw("ronpaul", bn_kw="রন পল")
 show_raw("tres", bn_kw="0.2 গ্রাম", ja_kw="立法")
 show_raw("pge", bn_kw="বাণিজ্যিক বিমান")
 show_raw("graff", bn_kw="অগাস্ট সশস্ত্র ডাকাত")
-show_raw("chamunda", bn_kw="নয়না দেবী")
+show_raw("chamunda", bn_kw="নয়না দেবী")
 show_raw("popov", bn_kw="পপভ", ja_kw="ポポフ")
 show_raw("medgames", bn_kw="সোনার", ja_kw="57個は金メダル")
 show_raw("qantas", bn_kw="সাইরাই")
@@ -76,5 +76,5 @@ for label, field, sub in [
 
 print("\n--- formatting in RAW bn (for comparison) ---")
 raw_bn_text = "\n".join(RAW_BN)
-for name, pat in [("digit comma space digit", r"[০-৯],\s[০-৯]"), ("latin digit", r"[0-9]"), ("danda no space", r"।[^\s।.!?]"), ("no space before (", r"[অ-হড়ঢ়য়]\(")]:
+for name, pat in [("digit comma space digit", r"[০-৯],\s[০-৯]"), ("latin digit", r"[0-9]"), ("danda no space", r"।[^\s।.!?]"), ("no space before (", r"[অ-হড়ঢ়য়]\(")]:
     print(f"  {name}: raw_bn matches={len(re.findall(pat, raw_bn_text))} interim_records={sum(1 for r in INT if re.search(pat, r['target']))}")

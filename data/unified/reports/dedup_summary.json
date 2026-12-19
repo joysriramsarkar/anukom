@@ -708,7 +708,7 @@
         "hash": "a719104ef97e9fc915fb9196c65433dce1b80bbc",
         "norm_src": "maybe.",
         "src_lang": "en",
-        "norm_tgt": "হয়ত।",
+        "norm_tgt": "হয়ত।",
         "tgt_lang": "bn",
         "matched": true,
         "matched_in": "data/processed/en_bn_dedup.jsonl"
@@ -816,7 +816,7 @@
         "hash": "6c394b9a1e250add906c877752547db96f7bed5f",
         "norm_src": "merry christmas!",
         "src_lang": "en",
-        "norm_tgt": "শুভ বড়দিন!",
+        "norm_tgt": "শুভ বড়দিন!",
         "tgt_lang": "bn",
         "matched": true,
         "matched_in": "data/processed/en_bn_dedup.jsonl"
@@ -888,7 +888,7 @@
         "hash": "5793dd41108c0d3003760b312f6e9cfb6b47f6f2",
         "norm_src": "what is justice?",
         "src_lang": "en",
-        "norm_tgt": "ন্যায়বিচার কি?",
+        "norm_tgt": "ন্যায়বিচার কি?",
         "tgt_lang": "bn",
         "matched": true,
         "matched_in": "data/processed/en_bn_dedup.jsonl"
@@ -912,7 +912,7 @@
         "hash": "fb0903ce696039235d20dc769430023dae033cd1",
         "norm_src": "the international civil aviation organisation evaluates and ranks airport security systems.",
         "src_lang": "en",
-        "norm_tgt": "আন্তর্জাতিক সিভিল এভিয়েশন সংস্থা বিমানবন্দরের নিরাপত্তা, র্যাঙ্কিং পর্যালোচনা করে থাকে।",
+        "norm_tgt": "আন্তর্জাতিক সিভিল এভিয়েশন সংস্থা বিমানবন্দরের নিরাপত্তা, র্যাঙ্কিং পর্যালোচনা করে থাকে।",
         "tgt_lang": "bn",
         "matched": true,
         "matched_in": "data/processed/en_bn_dedup.jsonl"

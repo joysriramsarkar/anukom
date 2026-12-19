@@ -22,7 +22,7 @@ def test_danda_normalization():
 
 
 def test_word_count_bengali():
-    assert word_count("আমি বাংলায় গান গাই") == 4
+    assert word_count("আমি বাংলায় গান গাই") == 4
 
 
 def test_bengali_ratio():

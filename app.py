@@ -146,7 +146,7 @@ def build_demo() -> gr.Blocks:
                 )
                 replacements = gr.Textbox(
                     label="Post-replace rules (optional, one per line: wrong => right)",
-                    placeholder="ফৌজবাড়ি => জ্বালামুখ\nআউটরায়েল পাহাড়ের => ক্যালডেরার বাইরের পর্বতবলয়ের (সোমা)",
+                    placeholder="ফৌজবাড়ি => জ্বালামুখ\nআউটরায়েল পাহাড়ের => ক্যালডেরার বাইরের পর্বতবলয়ের (সোমা)",
                     lines=3,
                 )
                 with gr.Row():

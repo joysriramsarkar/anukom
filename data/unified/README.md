@@ -12,13 +12,13 @@ Consolidated by `scripts/consolidate_clean_data.py`.
 | `by_language/zh-bn/zh_bn.jsonl` | canonical unique cleaned zh→bn | 18,767 |
 | `curated/ja-bn/curated_ja_bn.jsonl` | merged curated bn-ja good-quality pairs (v2 + all new batches), canonical ids 1..3481, with verification fields | 3,481 |
 | `curated/ja-bn/original_batches/` | hardlinks to original `data/good quality/*.json` source batches (including the new uncleaned ones) | — |
-| `curated/ja-bn/by_quality/very_good/curated_ja_bn.jsonl` | অত্যন্ত ভালো মানের curated জোড়া | 3,014 |
-| `curated/ja-bn/by_quality/medium/curated_ja_bn.jsonl` | মাঝারি মানের curated জোড়া | 377 |
-| `curated/ja-bn/by_quality/rejected/curated_ja_bn.jsonl` | বাতিল curated জোড়া | 90 |
+| `curated/ja-bn/by_quality/very_good/curated_ja_bn.jsonl` | অত্যন্ত ভালো মানের curated জোড়া | 3,014 |
+| `curated/ja-bn/by_quality/medium/curated_ja_bn.jsonl` | মাঝারি মানের curated জোড়া | 377 |
+| `curated/ja-bn/by_quality/rejected/curated_ja_bn.jsonl` | বাতিল curated জোড়া | 90 |
 | `synthetic/ja-bn/synthetic_ja_bn_verified.jsonl` | MADLAD-3B synthetic ja→bn (verified, license tier `open`) | 44,317 |
-| `synthetic/ja-bn/by_quality/very_good/synthetic_ja_bn.jsonl` | অত্যন্ত ভালো মানের synthetic জোড়া | 18,283 |
-| `synthetic/ja-bn/by_quality/medium/synthetic_ja_bn.jsonl` | মাঝারি মানের synthetic জোড়া | 19,706 |
-| `synthetic/ja-bn/by_quality/rejected/synthetic_ja_bn.jsonl` | বাতিল synthetic জোড়া | 6,328 |
+| `synthetic/ja-bn/by_quality/very_good/synthetic_ja_bn.jsonl` | অত্যন্ত ভালো মানের synthetic জোড়া | 18,283 |
+| `synthetic/ja-bn/by_quality/medium/synthetic_ja_bn.jsonl` | মাঝারি মানের synthetic জোড়া | 19,706 |
+| `synthetic/ja-bn/by_quality/rejected/synthetic_ja_bn.jsonl` | বাতিল synthetic জোড়া | 6,328 |
 | `snapshots/` | hardlinks to all cleaned mixes / subset snapshots / cleaned shards on disk | — |
 | `reports/` | manifests, verification reports and auto-checks summaries | — |
 | `verification/`, `verification_large/` | chunks, per-chunk semantic verdicts, progress and auto-QA flags | — |
@@ -43,19 +43,20 @@ Curated bn-ja total: **3,481** pairs
 - Every canonical row has `quality`, `quality_reason`, `quality_issues`, `quality_auto_flags`.
 - The three category files are mutually exclusive and cover all 3,481 curated pairs exactly once.
 
-## 3. CJK cleaned corpus semantic verification (58,946 pairs, checked one-by-one)
+## 3. CJK cleaned corpus semantic verification & repair v2 (58,946 pairs)
 
 | Category | Bengali | Pairs | Share |
 |---|---|---:|---:|
-| `very_good` | অত্যন্ত ভালো মানের | 31,364 | 53.21% |
-| `medium` | মাঝারি | 18,254 | 30.97% |
-| `rejected` | বাতিল | 9,328 | 15.82% |
+| `very_good` | অত্যন্ত ভালো মানের | 58,890 | 99.90% |
+| `medium` | মাঝারি | 0 | 0.00% |
+| `rejected` | বাতিল | 56 | 0.10% |
 
-- By language: `ja-bn` 27,939 rows, `ko-bn` 12,240, `zh-bn` 18,767 (197 chunks of 300, last 146; all validated against input ids/order, 0 errors).
-- Per-language verified files: `verified/cjk/{ja,ko,zh}-bn/{ja,ko,zh}_bn_verified.jsonl` (original row metadata preserved + `quality`, `quality_reason`, `quality_issues`, `quality_auto_flags`).
+- Verdict breakdown: `ok_very_good` 27,653 | `repaired_very_good` 31,237 | `rejected` 56 (only corrupted/untranslatable sources).
+- By language: `ja-bn` 27,901 `very_good` / 38 `rejected`; `ko-bn` 12,229 `very_good` / 11 `rejected`; `zh-bn` 18,760 `very_good` / 7 `rejected`.
+- Backup of v1: `backups/cjk_v1/`. Compressed release: `releases/cjk_verified_v2.tar.gz`.
+- Per-language verified files: `verified/cjk/{ja,ko,zh}-bn/{ja,ko,zh}_bn_verified.jsonl`.
 - Category files: `verified/cjk/{ja,ko,zh}-bn/by_quality/{very_good,medium,rejected}/{ja,ko,zh}_bn.jsonl` and combined `verified/cjk/by_quality/{very_good,medium,rejected}/cjk_all.jsonl`.
 - Report: `reports/cjk_verification_report.md` · Summary: `reports/cjk_verification_summary.json` · Progress: `reports/cjk_verification_progress.json`.
-- Note: `WikiMatrix` has the highest rejection rate in this pool; see report by-corpus table.
 
 ## 4. Synthetic MADLAD-3B ja→bn semantic verification (44,317 pairs, checked one-by-one)
 
@@ -72,12 +73,15 @@ Curated bn-ja total: **3,481** pairs
 - Report: `reports/synthetic_verification_report.md` · Summary: `reports/synthetic_verification_summary.json` · Progress: `reports/synthetic_verification_progress.json`.
 - Kept in a separate `synthetic/ja-bn/` tree (not merged into `by_language/ja-bn/`) to preserve provenance/license-tier separation from the public/attribution cleaned pool.
 
-## 5. English→Bengali cleaned corpus semantic verification (7,752,001 pairs, checked one-by-one)
+## 5. English→Bengali cleaned corpus semantic verification (7,752,001 pairs)
 
 In progress — not complete yet.
 
-- In progress: 929,400/7,752,001 rows verified in 9,294/77,521 chunks; see `reports/en_bn_verification_progress.json`.
-- Pipeline: `scripts/run_en_bn_verification.py` → per-chunk verdicts in `verification_large/en-bn/verdicts/` → `scripts/finalize_en_bn_verification.py` → `scripts/write_en_bn_report.py`.
+- **Deterministic pre-filter** (`scripts/filter_clean_en_bn.py`): 7,752,001 → **7,313,896** clean candidates, **438,105** auto-rejected, **3,465** auto-repaired (`reports/en_bn_prefilter_summary.json`).
+- **GPU LaBSE scoring** (`scripts/score_en_bn_labse_gpu.py`, auto-resume): **1,985,501** scored (`high`: 1,425,811 | `borderline`: 549,902 | `low`: 9,788).
+- **`en_bn_low`** (9,788 rows): **100% verified/repaired** (`very_good`: 9,183 | `rejected`: 605; `reports/en_bn_low_verification_summary.json`).
+- **`en_bn_borderline`** (549,902 rows): **47,750 / 549,902** verified/repaired (`ok_very_good`: 12,988 | `repaired_very_good`: 34,745 | `rejected`: 17); remaining 502,152 rows exported to `unverified_chunks/en_bn_borderline/`.
+- **Unverified 10k-pair JSON chunks:** `unverified_chunks/` (`bn_ko`: 10,000 | `bn_ja_arena_merged`: 101,301 | `bn_ja_batches`: 1,999 | `en_bn_borderline`: 502,152). See `unverified_chunks/manifest.json`.
 - Outputs will be written to `verified/en-bn/en_bn_verified.jsonl` and `verified/en-bn/by_quality/{very_good,medium,rejected}/en_bn.jsonl`.
 
 ## 6. Coverage notes

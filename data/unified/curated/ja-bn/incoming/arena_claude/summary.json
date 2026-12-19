@@ -96,5 +96,7 @@
     "foreign_greek": 3
   },
   "source_dir": "data/good quality/এরিনা (ক্লড) বা-জা ডেটা",
-  "output": "data/unified/curated/ja-bn/incoming/arena_claude/arena_claude_bn_ja.jsonl"
+  "output": "data/unified/curated/ja-bn/incoming/arena_claude/arena_claude_bn_ja.jsonl",
+  "license": "CC0-1.0",
+  "license_tier": "open"
 }

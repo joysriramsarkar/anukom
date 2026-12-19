@@ -6,7 +6,7 @@
 
 ## Scope and method
 
-- Target: ids **1183–1482** (300 pairs, category `সামাজিক মাধ্যম ও প্রযুক্তি`; sources: হোয়াটসঅ্যাপ=50, ফেসবুক=50, টেলিগ্রাম=50, ইউটিউব=50, সামাজিক মাধ্যম=50, প্রযুক্তি=50).
+- Target: ids **1183–1482** (300 pairs, category `সামাজিক মাধ্যম ও প্রযুক্তি`; sources: হোয়াটসঅ্যাপ=50, ফেসবুক=50, টেলিগ্রাম=50, ইউটিউব=50, সামাজিক মাধ্যম=50, প্রযুক্তি=50).
 - The previously verified pairs **1–1182** (1182) are preserved with `verified: true` and `verify_issues: []`.
 - Automated checks reuse the verification logic from `scripts/_verify_all_bn_ja.py`: structure, empty/whitespace/newline, duplicate detection, script checks, length-ratio sanity, number/entity preservation, quote/bracket balance, final punctuation, and foreign-script detection.
 

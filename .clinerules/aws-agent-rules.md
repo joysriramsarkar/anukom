@@ -76,3 +76,10 @@ Constraints for each level:
 - MUST still execute the user's choice if they disagree with a suggestion
 
 <!-- END AWS Agent Toolkit rules -->
+
+## Bengali text: mandatory precomposed characters
+
+- ALWAYS write Bengali with the **precomposed** letters: য় (U+09DF), ড় (U+09DC), ঢ় (U+09DD).
+- NEVER emit the **decomposed** forms (base letter + U+09BC NUKTA): U+09AF+U+09BC, U+09A1+U+09BC, U+09A2+U+09BC.
+- Applies to all outputs: replies, code, prompts, generated/cleaned data, dataset and database writes, docs.
+- Normalize with NFC; leftover U+09BC after ড/ঢ/য is an error to review.

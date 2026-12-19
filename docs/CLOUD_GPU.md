@@ -4,7 +4,7 @@
 
 ## ১. কোন কাজে কী GPU
 
-| কাজ | ন্যূনতম | আরামদায়ক | আনুমানিক সময় |
+| কাজ | ন্যূনতম | আরামদায়ক | আনুমানিক সময় |
 |---|---|---|---|
 | MADLAD-3B teacher QLoRA | 1× RTX 4090 24GB (4-bit) | 1× A100 40/80GB | 2–6 ঘণ্টা/রাউন্ড |
 | Teacher synthetic inference (1–2M) | 1× A100 80GB | 2× A100 80GB | 8–20 ঘণ্টা |
@@ -18,7 +18,7 @@
 - **RunPod** — সহজ, A100/4090, persistent volume।
 - **Vast.ai** — সস্তা, কিন্তু ইনস্ট্যান্সস্থিতিশীলতা কম।
 - **Lambda Labs** — ভালো A100, কম availability।
-- **Kaggle/Colab** — শুধু ছোট smoke-test; বড় রাউন্ড নয়।
+- **Kaggle/Colab** — শুধু ছোট smoke-test; বড় রাউন্ড নয়।
 
 **বাজেট:** $১০০–৩০০ (মাস্টারপ্ল্যান §৯)। প্রথম রাউন্ডে ২০–৪০ GPU-ঘণ্টা যথেষ্ট।
 
@@ -45,20 +45,20 @@ uv pip install -r requirements-gpu.txt
 ## ৪. ডেটা স্থানান্তর
 
 - ছোট: `rsync -avz data/processed/ user@host:~/anukom/data/processed/`
-- বড়: `rclone` (S3/R2) বা Hugging Face Datasets-এ private repo।
-- চেকপয়েন্ট: training শেষে `rclone copy` করে লোকাল/SSD-তে নামান।
+- বড়: `rclone` (S3/R2) বা Hugging Face Datasets-এ private repo।
+- চেকপয়েন্ট: training শেষে `rclone copy` করে লোকাল/SSD-তে নামান।
 
 ## ৫. প্রথম রাউন্ডের অর্ডার
 
-1. `research_v0` দিয়ে mT5-580M LoRA SFT (baseline-এর সাথে তুলনা)।
+1. `research_v0` দিয়ে mT5-580M LoRA SFT (baseline-এর সাথে তুলনা)।
 2. MADLAD teacher QLoRA (gold + clean parallel)।
-3. Teacher দিয়ে ১–২M synthetic (CJK বিশেষভাবে)।
+3. Teacher দিয়ে ১–২M synthetic (CJK বিশেষভাবে)।
 4. Student distillation/SFT (teacher + human gold)।
-5. FLORES+/IN22-এ মূল্যায়ন; গেট পাস হলে style SFT/DPO।
+5. FLORES+/IN22-এ মূল্যায়ন; গেট পাস হলে style SFT/DPO।
 
 ## ৬. সতর্কতা
 
 - প্রতি রানে config + git SHA + ডেটা hash লগ করুন।
-- `save_total_limit` ছোট রাখুন; চেকপয়েন্ট বড়।
+- `save_total_limit` ছোট রাখুন; চেকপয়েন্ট বড়।
 - ইনস্ট্যান্স বন্ধ করার আগে `reports/` ও `checkpoints/` ব্যাকআপ।
-- লাইসেন্স-টিয়ার মেনে চলুন: `release_v0`-তে NC/unknown নেই।
+- লাইসেন্স-টিয়ার মেনে চলুন: `release_v0`-তে NC/unknown নেই।

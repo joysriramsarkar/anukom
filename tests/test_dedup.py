@@ -12,7 +12,7 @@ def test_dedupe_exact_pairs():
     rows = [
         {"source": "Hello", "target": "হ্যালো"},
         {"source": "Hello", "target": "হ্যালো"},
-        {"source": "Bye", "target": "বিদায়"},
+        {"source": "Bye", "target": "বিদায়"},
     ]
     out = list(dedupe(rows))
     assert len(out) == 2

@@ -34,7 +34,7 @@ hf auth login
 python scripts/check_hf.py
 ```
 
-টোকেন চ্যাটে না দিয়ে শুধু লোকাল মেশিনে রাখাই নিরাপদ।
+টোকেন চ্যাটে না দিয়ে শুধু লোকাল মেশিনে রাখাই নিরাপদ।
 
 ## ডেটা
 
@@ -57,4 +57,17 @@ PYTHONPATH=src .venv/bin/python -m pytest -q
 
 - `.venv`, `data/`, `checkpoints/`, `logs/` git-এ নেই।
 - সব ডেটাসেটের উৎস/লাইসেন্স: `data/manifests/sources.yaml`।
-- লাইসেন্স-টিয়ার: `open / attribution / sharealike / nc / unknown`।
+- লাইসেন্স-টিয়ার: `open / attribution / sharealike / nc / unknown`।
+
+
+## Clean-Install Model Weights (Required for `app.py`)
+
+Model weights are not tracked in Git. Before running `python app.py` on a fresh checkout, ensure the following directories exist:
+
+1. **Default engine (`mT5-clean + LoRA`):**
+   - Base model: `models/mt5-base` (`google/mt5-base`)
+   - Adapter: `kaggle/output-mt5-clean/anukom-clean-v1` (download from Kaggle `anukom-train-clean` output)
+2. **Research baseline (`NLLB-600M`):**
+   - CTranslate2 INT8 model: `models/nllb-600m-ct2` (converted from `facebook/nllb-200-distilled-600M`)
+3. **Language ID (optional auto-detect):**
+   - `models/lid/lid.176.ftz` (fastText `lid.176.ftz`)

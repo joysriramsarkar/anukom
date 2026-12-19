@@ -45,42 +45,42 @@
     "id": 7,
     "category": "শিষ্টাচার ও সম্বোধন",
     "register": "তুই",
-    "bn": "কাল কোথায় গিয়েছিলি?",
+    "bn": "কাল কোথায় গিয়েছিলি?",
     "en": "Where did you go yesterday?"
   },
   {
     "id": 8,
     "category": "শিষ্টাচার ও সম্বোধন",
     "register": "তুমি",
-    "bn": "কাল কোথায় গিয়েছিলে?",
+    "bn": "কাল কোথায় গিয়েছিলে?",
     "en": "Where did you go yesterday?"
   },
   {
     "id": 9,
     "category": "শিষ্টাচার ও সম্বোধন",
     "register": "আপনি",
-    "bn": "কাল কোথায় গিয়েছিলেন?",
+    "bn": "কাল কোথায় গিয়েছিলেন?",
     "en": "Where did you go yesterday?"
   },
   {
     "id": 10,
     "category": "শিষ্টাচার ও সম্বোধন",
     "register": "তুই",
-    "bn": "এতদিন কোথায় ছিলি রে?",
+    "bn": "এতদিন কোথায় ছিলি রে?",
     "en": "Where have you been all this time?"
   },
   {
     "id": 11,
     "category": "শিষ্টাচার ও সম্বোধন",
     "register": "তুমি",
-    "bn": "এতদিন কোথায় ছিলে?",
+    "bn": "এতদিন কোথায় ছিলে?",
     "en": "Where have you been all this time?"
   },
   {
     "id": 12,
     "category": "শিষ্টাচার ও সম্বোধন",
     "register": "আপনি",
-    "bn": "এতদিন কোথায় ছিলেন?",
+    "bn": "এতদিন কোথায় ছিলেন?",
     "en": "Where have you been all this time?"
   },
   {
@@ -157,14 +157,14 @@
     "id": 23,
     "category": "শিষ্টাচার ও সম্বোধন",
     "register": "তুই",
-    "bn": "তুই একটু দাঁড়া রে!",
+    "bn": "তুই একটু দাঁড়া রে!",
     "en": "Hold on a second!"
   },
   {
     "id": 24,
     "category": "শিষ্টাচার ও সম্বোধন",
     "register": "তুমি",
-    "bn": "তুমি একটু দাঁড়াও তো।",
+    "bn": "তুমি একটু দাঁড়াও তো।",
     "en": "Wait a moment, please."
   },
   {
@@ -213,7 +213,7 @@
     "id": 31,
     "category": "শিষ্টাচার ও সম্বোধন",
     "register": "আপনি",
-    "bn": "আপনাকে একটা বিষয় জানাতে চাই।",
+    "bn": "আপনাকে একটা বিষয় জানাতে চাই।",
     "en": "I would like to inform you of something."
   },
   {
@@ -262,14 +262,14 @@
     "id": 38,
     "category": "শিষ্টাচার ও সম্বোধন",
     "register": "আপনি",
-    "bn": "আপনার প্রিয় রং কোনটা?",
+    "bn": "আপনার প্রিয় রং কোনটা?",
     "en": "Which colour do you like the most?"
   },
   {
     "id": 39,
     "category": "শিষ্টাচার ও সম্বোধন",
     "register": "তুমি",
-    "bn": "তোমার প্রিয় রং কোনটা?",
+    "bn": "তোমার প্রিয় রং কোনটা?",
     "en": "Which is your favourite colour?"
   },
   {
@@ -365,371 +365,371 @@
   },
   {
     "id": 53,
-    "category": "পরিচয় ও পরিচিতি",
+    "category": "পরিচয় ও পরিচিতি",
     "register": "তুই",
     "bn": "তোর নাম কী?",
     "en": "What is your name?"
   },
   {
     "id": 54,
-    "category": "পরিচয় ও পরিচিতি",
+    "category": "পরিচয় ও পরিচিতি",
     "register": "তুমি",
     "bn": "তোমার নাম কী?",
     "en": "What is your name?"
   },
   {
     "id": 55,
-    "category": "পরিচয় ও পরিচিতি",
+    "category": "পরিচয় ও পরিচিতি",
     "register": "আপনি",
     "bn": "আপনার নাম কী?",
     "en": "What is your name, please?"
   },
   {
     "id": 56,
-    "category": "পরিচয় ও পরিচিতি",
+    "category": "পরিচয় ও পরিচিতি",
     "register": "তুই",
     "bn": "তুই কি ওকে চিনিস?",
     "en": "Do you know him?"
   },
   {
     "id": 57,
-    "category": "পরিচয় ও পরিচিতি",
+    "category": "পরিচয় ও পরিচিতি",
     "register": "তুমি",
     "bn": "তুমি কি ওকে চেনো?",
     "en": "Do you know him?"
   },
   {
     "id": 58,
-    "category": "পরিচয় ও পরিচিতি",
+    "category": "পরিচয় ও পরিচিতি",
     "register": "আপনি",
     "bn": "আপনি কি ওকে চেনেন?",
     "en": "Do you know him?"
   },
   {
     "id": 59,
-    "category": "পরিচয় ও পরিচিতি",
+    "category": "পরিচয় ও পরিচিতি",
     "register": "তুই",
-    "bn": "তুই কোথায় থাকিস?",
+    "bn": "তুই কোথায় থাকিস?",
     "en": "Where do you live?"
   },
   {
     "id": 60,
-    "category": "পরিচয় ও পরিচিতি",
+    "category": "পরিচয় ও পরিচিতি",
     "register": "তুমি",
-    "bn": "তুমি কোথায় থাকো?",
+    "bn": "তুমি কোথায় থাকো?",
     "en": "Where do you live?"
   },
   {
     "id": 61,
-    "category": "পরিচয় ও পরিচিতি",
+    "category": "পরিচয় ও পরিচিতি",
     "register": "আপনি",
-    "bn": "আপনি কোথায় থাকেন?",
+    "bn": "আপনি কোথায় থাকেন?",
     "en": "Where do you live?"
   },
   {
     "id": 62,
-    "category": "পরিচয় ও পরিচিতি",
+    "category": "পরিচয় ও পরিচিতি",
     "register": "তুই",
     "bn": "তুই কী করিস?",
     "en": "What do you do?"
   },
   {
     "id": 63,
-    "category": "পরিচয় ও পরিচিতি",
+    "category": "পরিচয় ও পরিচিতি",
     "register": "তুমি",
     "bn": "তুমি কী করো?",
     "en": "What do you do?"
   },
   {
     "id": 64,
-    "category": "পরিচয় ও পরিচিতি",
+    "category": "পরিচয় ও পরিচিতি",
     "register": "আপনি",
     "bn": "আপনি কী করেন?",
     "en": "What do you do for a living?"
   },
   {
     "id": 65,
-    "category": "পরিচয় ও পরিচিতি",
+    "category": "পরিচয় ও পরিচিতি",
     "register": "তুই",
     "bn": "তুই কি ছাত্র?",
     "en": "Are you a student?"
   },
   {
     "id": 66,
-    "category": "পরিচয় ও পরিচিতি",
+    "category": "পরিচয় ও পরিচিতি",
     "register": "তুমি",
     "bn": "তুমি কি ছাত্র না চাকরিজীবী?",
     "en": "Are you a student or a job holder?"
   },
   {
     "id": 67,
-    "category": "পরিচয় ও পরিচিতি",
+    "category": "পরিচয় ও পরিচিতি",
     "register": "আপনি",
     "bn": "আপনি কি শিক্ষক?",
     "en": "Are you a teacher?"
   },
   {
     "id": 68,
-    "category": "পরিচয় ও পরিচিতি",
+    "category": "পরিচয় ও পরিচিতি",
     "register": "তুই",
-    "bn": "তোর বয়স কত হল?",
+    "bn": "তোর বয়স কত হল?",
     "en": "How old are you now?"
   },
   {
     "id": 69,
-    "category": "পরিচয় ও পরিচিতি",
+    "category": "পরিচয় ও পরিচিতি",
     "register": "তুমি",
-    "bn": "তোমার বয়স কত?",
+    "bn": "তোমার বয়স কত?",
     "en": "How old are you?"
   },
   {
     "id": 70,
-    "category": "পরিচয় ও পরিচিতি",
+    "category": "পরিচয় ও পরিচিতি",
     "register": "আপনি",
-    "bn": "আপনার বয়স কত?",
+    "bn": "আপনার বয়স কত?",
     "en": "May I ask your age?"
   },
   {
     "id": 71,
-    "category": "পরিচয় ও পরিচিতি",
+    "category": "পরিচয় ও পরিচিতি",
     "register": "তুই",
     "bn": "তুই কি ইংরেজি বলতে পারিস?",
     "en": "Can you speak English?"
   },
   {
     "id": 72,
-    "category": "পরিচয় ও পরিচিতি",
+    "category": "পরিচয় ও পরিচিতি",
     "register": "তুমি",
     "bn": "তুমি কি ইংরেজি বলতে পারো?",
     "en": "Can you speak English?"
   },
   {
     "id": 73,
-    "category": "পরিচয় ও পরিচিতি",
+    "category": "পরিচয় ও পরিচিতি",
     "register": "আপনি",
     "bn": "আপনি কি ইংরেজি বলতে পারেন?",
     "en": "Do you speak English?"
   },
   {
     "id": 74,
-    "category": "পরিচয় ও পরিচিতি",
+    "category": "পরিচয় ও পরিচিতি",
     "register": "তুই",
-    "bn": "তোর বাড়ি কোন জেলায়?",
+    "bn": "তোর বাড়ি কোন জেলায়?",
     "en": "Which district is your home in?"
   },
   {
     "id": 75,
-    "category": "পরিচয় ও পরিচিতি",
+    "category": "পরিচয় ও পরিচিতি",
     "register": "তুমি",
-    "bn": "তোমার বাড়ি কোথায়?",
+    "bn": "তোমার বাড়ি কোথায়?",
     "en": "Where is your home?"
   },
   {
     "id": 76,
-    "category": "পরিচয় ও পরিচিতি",
+    "category": "পরিচয় ও পরিচিতি",
     "register": "আপনি",
-    "bn": "আপনার স্থায়ী ঠিকানা কোথায়?",
+    "bn": "আপনার স্থায়ী ঠিকানা কোথায়?",
     "en": "What is your permanent address?"
   },
   {
     "id": 77,
-    "category": "পরিচয় ও পরিচিতি",
+    "category": "পরিচয় ও পরিচিতি",
     "register": "তুমি",
-    "bn": "তুমি কি জানো ও কোথায় থাকে?",
+    "bn": "তুমি কি জানো ও কোথায় থাকে?",
     "en": "Do you know where he lives?"
   },
   {
     "id": 78,
-    "category": "পরিবার ও আত্মীয়",
+    "category": "পরিবার ও আত্মীয়",
     "register": "neutral",
     "bn": "মা, আমি স্কুলে যাচ্ছি।",
     "en": "Mom, I am off to school."
   },
   {
     "id": 79,
-    "category": "পরিবার ও আত্মীয়",
+    "category": "পরিবার ও আত্মীয়",
     "register": "আপনি",
-    "bn": "মা, আপনি ভাত খেয়েছেন?",
+    "bn": "মা, আপনি ভাত খেয়েছেন?",
     "en": "Mom, have you had your meal?"
   },
   {
     "id": 80,
-    "category": "পরিবার ও আত্মীয়",
+    "category": "পরিবার ও আত্মীয়",
     "register": "আপনি",
     "bn": "বাবা, আপনি কি আমাকে একটা গল্প শোনাবেন?",
     "en": "Dad, will you tell me a story?"
   },
   {
     "id": 81,
-    "category": "পরিবার ও আত্মীয়",
+    "category": "পরিবার ও আত্মীয়",
     "register": "আপনি",
     "bn": "বাবা, আপনি কি আমাকে সাইকেলটা কিনে দেবেন?",
     "en": "Dad, will you buy me that bicycle?"
   },
   {
     "id": 82,
-    "category": "পরিবার ও আত্মীয়",
+    "category": "পরিবার ও আত্মীয়",
     "register": "তুই",
     "bn": "তুই কি মাকে ফোন করেছিস?",
     "en": "Did you call your mother?"
   },
   {
     "id": 83,
-    "category": "পরিবার ও আত্মীয়",
+    "category": "পরিবার ও আত্মীয়",
     "register": "তুমি",
     "bn": "তুমি কি মাকে ফোন করেছ?",
     "en": "Did you call your mother?"
   },
   {
     "id": 84,
-    "category": "পরিবার ও আত্মীয়",
+    "category": "পরিবার ও আত্মীয়",
     "register": "আপনি",
-    "bn": "আপনি কি বাবাকে খবর দিয়েছেন?",
+    "bn": "আপনি কি বাবাকে খবর দিয়েছেন?",
     "en": "Have you informed your father?"
   },
   {
     "id": 85,
-    "category": "পরিবার ও আত্মীয়",
+    "category": "পরিবার ও আত্মীয়",
     "register": "তুই",
     "bn": "তুই কি এখনো দিদির সঙ্গে রাগ করে আছিস?",
     "en": "Are you still sulking with your sister?"
   },
   {
     "id": 86,
-    "category": "পরিবার ও আত্মীয়",
+    "category": "পরিবার ও আত্মীয়",
     "register": "তুমি",
     "bn": "তুমি এখনো কি দিদির সঙ্গে রাগ করে আছ?",
     "en": "Are you still angry with your sister?"
   },
   {
     "id": 87,
-    "category": "পরিবার ও আত্মীয়",
+    "category": "পরিবার ও আত্মীয়",
     "register": "তুই",
     "bn": "তোর ছোট বোনটা কেমন আছে?",
     "en": "How is your little sister?"
   },
   {
     "id": 88,
-    "category": "পরিবার ও আত্মীয়",
+    "category": "পরিবার ও আত্মীয়",
     "register": "তুমি",
     "bn": "তোমার ছোট বোন কেমন আছে?",
     "en": "How is your younger sister doing?"
   },
   {
     "id": 89,
-    "category": "পরিবার ও আত্মীয়",
+    "category": "পরিবার ও আত্মীয়",
     "register": "আপনি",
-    "bn": "আপনার পরিবারে কয়জন সদস্য?",
+    "bn": "আপনার পরিবারে কয়জন সদস্য?",
     "en": "How many members are there in your family?"
   },
   {
     "id": 90,
-    "category": "পরিবার ও আত্মীয়",
+    "category": "পরিবার ও আত্মীয়",
     "register": "তুই",
-    "bn": "তুই কি বাবার সঙ্গে বাজারে গিয়েছিলি?",
+    "bn": "তুই কি বাবার সঙ্গে বাজারে গিয়েছিলি?",
     "en": "Did you go to the market with your father?"
   },
   {
     "id": 91,
-    "category": "পরিবার ও আত্মীয়",
+    "category": "পরিবার ও আত্মীয়",
     "register": "তুমি",
-    "bn": "তুমি কি ছুটিতে চাচার বাড়ি গিয়েছিলে?",
+    "bn": "তুমি কি ছুটিতে চাচার বাড়ি গিয়েছিলে?",
     "en": "Did you visit your uncle at his place during the holidays?"
   },
   {
     "id": 92,
-    "category": "পরিবার ও আত্মীয়",
+    "category": "পরিবার ও আত্মীয়",
     "register": "তুমি",
-    "bn": "তোমার স্ত্রী কোথায় কাজ করেন?",
+    "bn": "তোমার স্ত্রী কোথায় কাজ করেন?",
     "en": "Where does your wife work?"
   },
   {
     "id": 93,
-    "category": "পরিবার ও আত্মীয়",
+    "category": "পরিবার ও আত্মীয়",
     "register": "আপনি",
-    "bn": "আপনার ছেলেটা কোন ক্লাসে পড়ে?",
+    "bn": "আপনার ছেলেটা কোন ক্লাসে পড়ে?",
     "en": "Which class does your son study in?"
   },
   {
     "id": 94,
-    "category": "পরিবার ও আত্মীয়",
+    "category": "পরিবার ও আত্মীয়",
     "register": "তুই",
     "bn": "তুই কি দাদুর কথা মানিস?",
     "en": "Do you listen to your grandpa?"
   },
   {
     "id": 95,
-    "category": "পরিবার ও আত্মীয়",
+    "category": "পরিবার ও আত্মীয়",
     "register": "তুমি",
-    "bn": "তুমি কি দাদুকে ওষুধ দিয়েছ?",
+    "bn": "তুমি কি দাদুকে ওষুধ দিয়েছ?",
     "en": "Did you give your grandpa his medicine?"
   },
   {
     "id": 96,
-    "category": "পরিবার ও আত্মীয়",
+    "category": "পরিবার ও আত্মীয়",
     "register": "আপনি",
-    "bn": "আপনি কি নিয়মিত বাবা-মায়ের কাছে যান?",
+    "bn": "আপনি কি নিয়মিত বাবা-মায়ের কাছে যান?",
     "en": "Do you visit your parents regularly?"
   },
   {
     "id": 97,
-    "category": "পরিবার ও আত্মীয়",
+    "category": "পরিবার ও আত্মীয়",
     "register": "তুই",
     "bn": "তুই কি বোনের সঙ্গে খেলিস?",
     "en": "Do you play with your sister?"
   },
   {
     "id": 98,
-    "category": "পরিবার ও আত্মীয়",
+    "category": "পরিবার ও আত্মীয়",
     "register": "তুমি",
-    "bn": "তুমি কি নিয়মিত খালার বাড়ি যাও?",
+    "bn": "তুমি কি নিয়মিত খালার বাড়ি যাও?",
     "en": "Do you visit your aunt regularly?"
   },
   {
     "id": 99,
-    "category": "পরিবার ও আত্মীয়",
+    "category": "পরিবার ও আত্মীয়",
     "register": "আপনি",
     "bn": "আপনার ভাই কী করেন?",
     "en": "What does your brother do?"
   },
   {
     "id": 100,
-    "category": "পরিবার ও আত্মীয়",
+    "category": "পরিবার ও আত্মীয়",
     "register": "তুই",
     "bn": "তুই কি মাকে ঘরের কাজে সাহায্য করিস?",
     "en": "Do you help your mother with the housework?"
   },
   {
     "id": 101,
-    "category": "পরিবার ও আত্মীয়",
+    "category": "পরিবার ও আত্মীয়",
     "register": "তুমি",
-    "bn": "তুমি কি ঘর গুছিয়ে রাখো?",
+    "bn": "তুমি কি ঘর গুছিয়ে রাখো?",
     "en": "Do you keep your room tidy?"
   },
   {
     "id": 102,
-    "category": "পরিবার ও আত্মীয়",
+    "category": "পরিবার ও আত্মীয়",
     "register": "আপনি",
     "bn": "আপনি কি পরিবারের সবার সঙ্গে থাকেন?",
     "en": "Do you live with your whole family?"
   },
   {
     "id": 103,
-    "category": "পরিবার ও আত্মীয়",
+    "category": "পরিবার ও আত্মীয়",
     "register": "তুই",
-    "bn": "তোর মামার বাড়ি কোথায়?",
+    "bn": "তোর মামার বাড়ি কোথায়?",
     "en": "Where is your uncle's house?"
   },
   {
     "id": 104,
-    "category": "পরিবার ও আত্মীয়",
+    "category": "পরিবার ও আত্মীয়",
     "register": "তুমি",
-    "bn": "তোমার মামার বাড়ি কোথায়?",
+    "bn": "তোমার মামার বাড়ি কোথায়?",
     "en": "Where is your maternal uncle's house?"
   },
   {
     "id": 105,
-    "category": "পরিবার ও আত্মীয়",
+    "category": "পরিবার ও আত্মীয়",
     "register": "neutral",
     "bn": "মা, আমি কি খেলতে যেতে পারি?",
     "en": "May I go out to play, Mom?"
@@ -738,7 +738,7 @@
     "id": 106,
     "category": "বন্ধুত্ব ও আবেগ",
     "register": "তুই",
-    "bn": "তুই আমার সবচেয়ে ভালো বন্ধু।",
+    "bn": "তুই আমার সবচেয়ে ভালো বন্ধু।",
     "en": "You are my best friend."
   },
   {
@@ -752,7 +752,7 @@
     "id": 108,
     "category": "বন্ধুত্ব ও আবেগ",
     "register": "তুই",
-    "bn": "তুই কেন এত চুপচাপ হয়ে আছিস?",
+    "bn": "তুই কেন এত চুপচাপ হয়ে আছিস?",
     "en": "Why are you so quiet?"
   },
   {
@@ -780,14 +780,14 @@
     "id": 112,
     "category": "বন্ধুত্ব ও আবেগ",
     "register": "তুমি",
-    "bn": "তুমি কি কষ্ট পেয়েছ?",
+    "bn": "তুমি কি কষ্ট পেয়েছ?",
     "en": "Are you hurt?"
   },
   {
     "id": 113,
     "category": "বন্ধুত্ব ও আবেগ",
     "register": "আপনি",
-    "bn": "আপনি কি ব্যথা পেয়েছেন?",
+    "bn": "আপনি কি ব্যথা পেয়েছেন?",
     "en": "Have you been hurt?"
   },
   {
@@ -906,21 +906,21 @@
     "id": 130,
     "category": "বন্ধুত্ব ও আবেগ",
     "register": "তুই",
-    "bn": "তুই কি ভয় পাচ্ছিস?",
+    "bn": "তুই কি ভয় পাচ্ছিস?",
     "en": "Are you scared?"
   },
   {
     "id": 131,
     "category": "বন্ধুত্ব ও আবেগ",
     "register": "তুমি",
-    "bn": "তুমি কি ভয় পেয়েছ?",
+    "bn": "তুমি কি ভয় পেয়েছ?",
     "en": "Are you frightened?"
   },
   {
     "id": 132,
     "category": "বন্ধুত্ব ও আবেগ",
     "register": "আপনি",
-    "bn": "আপনি ভয় পাবেন না।",
+    "bn": "আপনি ভয় পাবেন না।",
     "en": "Please do not be afraid."
   },
   {
@@ -934,7 +934,7 @@
     "id": 134,
     "category": "বন্ধুত্ব ও আবেগ",
     "register": "তুমি",
-    "bn": "তুমি নিশ্চয়ই পারবে।",
+    "bn": "তুমি নিশ্চয়ই পারবে।",
     "en": "You can surely do it."
   },
   {
@@ -969,7 +969,7 @@
     "id": 139,
     "category": "বন্ধুত্ব ও আবেগ",
     "register": "তুই",
-    "bn": "তুই কি ওর সঙ্গে ঝগড়া করেছিস?",
+    "bn": "তুই কি ওর সঙ্গে ঝগড়া করেছিস?",
     "en": "Did you quarrel with him?"
   },
   {
@@ -1018,301 +1018,301 @@
     "id": 146,
     "category": "বন্ধুত্ব ও আবেগ",
     "register": "আপনি",
-    "bn": "আপনার কি পাশের বাড়ির সঙ্গে বনিবনা হয়?",
+    "bn": "আপনার কি পাশের বাড়ির সঙ্গে বনিবনা হয়?",
     "en": "Are you on good terms with your next-door neighbours?"
   },
   {
     "id": 147,
-    "category": "খাওয়া-দাওয়া ও রান্না",
+    "category": "খাওয়া-দাওয়া ও রান্না",
     "register": "তুই",
-    "bn": "তুই ভাত খেয়েছিস?",
+    "bn": "তুই ভাত খেয়েছিস?",
     "en": "Have you had your meal?"
   },
   {
     "id": 148,
-    "category": "খাওয়া-দাওয়া ও রান্না",
+    "category": "খাওয়া-দাওয়া ও রান্না",
     "register": "তুমি",
-    "bn": "তুমি ভাত খেয়েছ?",
+    "bn": "তুমি ভাত খেয়েছ?",
     "en": "Have you eaten?"
   },
   {
     "id": 149,
-    "category": "খাওয়া-দাওয়া ও রান্না",
+    "category": "খাওয়া-দাওয়া ও রান্না",
     "register": "আপনি",
-    "bn": "আপনি কি খেয়েছেন?",
+    "bn": "আপনি কি খেয়েছেন?",
     "en": "Have you had your lunch?"
   },
   {
     "id": 150,
-    "category": "খাওয়া-দাওয়া ও রান্না",
+    "category": "খাওয়া-দাওয়া ও রান্না",
     "register": "তুই",
     "bn": "তুই কি মাছ খাস?",
     "en": "Do you eat fish?"
   },
   {
     "id": 151,
-    "category": "খাওয়া-দাওয়া ও রান্না",
+    "category": "খাওয়া-দাওয়া ও রান্না",
     "register": "তুমি",
     "bn": "তুমি কি মাছ খাও?",
     "en": "Do you eat fish?"
   },
   {
     "id": 152,
-    "category": "খাওয়া-দাওয়া ও রান্না",
+    "category": "খাওয়া-দাওয়া ও রান্না",
     "register": "আপনি",
     "bn": "আপনি কি মাছ খান?",
     "en": "Do you eat fish?"
   },
   {
     "id": 153,
-    "category": "খাওয়া-দাওয়া ও রান্না",
+    "category": "খাওয়া-দাওয়া ও রান্না",
     "register": "তুই",
     "bn": "তুই কি আম পছন্দ করিস?",
     "en": "Do you like mangoes?"
   },
   {
     "id": 154,
-    "category": "খাওয়া-দাওয়া ও রান্না",
+    "category": "খাওয়া-দাওয়া ও রান্না",
     "register": "তুমি",
     "bn": "তুমি কি আম পছন্দ করো?",
     "en": "Do you like mangoes?"
   },
   {
     "id": 155,
-    "category": "খাওয়া-দাওয়া ও রান্না",
+    "category": "খাওয়া-দাওয়া ও রান্না",
     "register": "আপনি",
     "bn": "আপনি কি আম পছন্দ করেন?",
     "en": "Do you like mangoes?"
   },
   {
     "id": 156,
-    "category": "খাওয়া-দাওয়া ও রান্না",
+    "category": "খাওয়া-দাওয়া ও রান্না",
     "register": "তুই",
     "bn": "তুই কি মিষ্টি খাবি?",
     "en": "Would you like some sweets?"
   },
   {
     "id": 157,
-    "category": "খাওয়া-দাওয়া ও রান্না",
+    "category": "খাওয়া-দাওয়া ও রান্না",
     "register": "তুমি",
     "bn": "তুমি কি মিষ্টি খাবে?",
     "en": "Will you have some sweets?"
   },
   {
     "id": 158,
-    "category": "খাওয়া-দাওয়া ও রান্না",
+    "category": "খাওয়া-দাওয়া ও রান্না",
     "register": "আপনি",
     "bn": "আপনি কি মিষ্টি খাবেন?",
     "en": "Would you care for some sweets?"
   },
   {
     "id": 159,
-    "category": "খাওয়া-দাওয়া ও রান্না",
+    "category": "খাওয়া-দাওয়া ও রান্না",
     "register": "তুই",
     "bn": "তুই ভাত খা, তারপর ওষুধটা খাবি।",
     "en": "Eat your rice first, then take the medicine."
   },
   {
     "id": 160,
-    "category": "খাওয়া-দাওয়া ও রান্না",
+    "category": "খাওয়া-দাওয়া ও রান্না",
     "register": "তুমি",
     "bn": "তুমি ভাত খাও, তারপর বিশ্রাম নাও।",
     "en": "Have your meal first, then take some rest."
   },
   {
     "id": 161,
-    "category": "খাওয়া-দাওয়া ও রান্না",
+    "category": "খাওয়া-দাওয়া ও রান্না",
     "register": "আপনি",
     "bn": "আপনি ভাত খান, তারপর বিশ্রাম নেবেন।",
     "en": "Please have your meal, then take some rest."
   },
   {
     "id": 162,
-    "category": "খাওয়া-দাওয়া ও রান্না",
+    "category": "খাওয়া-দাওয়া ও রান্না",
     "register": "তুই",
     "bn": "তুই চা খাবি না কফি?",
     "en": "Will you have tea or coffee?"
   },
   {
     "id": 163,
-    "category": "খাওয়া-দাওয়া ও রান্না",
+    "category": "খাওয়া-দাওয়া ও রান্না",
     "register": "তুমি",
     "bn": "তুমি চা নেবে না কফি?",
     "en": "Will you take tea or coffee?"
   },
   {
     "id": 164,
-    "category": "খাওয়া-দাওয়া ও রান্না",
+    "category": "খাওয়া-দাওয়া ও রান্না",
     "register": "আপনি",
     "bn": "আপনি চা খাবেন না কফি?",
     "en": "Would you prefer tea or coffee?"
   },
   {
     "id": 165,
-    "category": "খাওয়া-দাওয়া ও রান্না",
+    "category": "খাওয়া-দাওয়া ও রান্না",
     "register": "তুই",
     "bn": "তুই কি রান্না করতে জানিস?",
     "en": "Do you know how to cook?"
   },
   {
     "id": 166,
-    "category": "খাওয়া-দাওয়া ও রান্না",
+    "category": "খাওয়া-দাওয়া ও রান্না",
     "register": "তুমি",
     "bn": "তুমি কি রান্না করতে পারো?",
     "en": "Can you cook?"
   },
   {
     "id": 167,
-    "category": "খাওয়া-দাওয়া ও রান্না",
+    "category": "খাওয়া-দাওয়া ও রান্না",
     "register": "আপনি",
     "bn": "আপনি কি রান্না করেন?",
     "en": "Do you cook?"
   },
   {
     "id": 168,
-    "category": "খাওয়া-দাওয়া ও রান্না",
+    "category": "খাওয়া-দাওয়া ও রান্না",
     "register": "তুই",
-    "bn": "তুই যা রান্না করেছিস, তা খুব ভালো হয়েছে।",
+    "bn": "তুই যা রান্না করেছিস, তা খুব ভালো হয়েছে।",
     "en": "Whatever you cooked has turned out very good."
   },
   {
     "id": 169,
-    "category": "খাওয়া-দাওয়া ও রান্না",
+    "category": "খাওয়া-দাওয়া ও রান্না",
     "register": "তুমি",
     "bn": "তুমি যা রান্না করেছ, তা অসাধারণ লাগছে।",
     "en": "What you have cooked looks wonderful."
   },
   {
     "id": 170,
-    "category": "খাওয়া-দাওয়া ও রান্না",
+    "category": "খাওয়া-দাওয়া ও রান্না",
     "register": "আপনি",
     "bn": "আপনার রান্নার স্বাদ অন্যরকম।",
     "en": "Your cooking has a special taste."
   },
   {
     "id": 171,
-    "category": "খাওয়া-দাওয়া ও রান্না",
+    "category": "খাওয়া-দাওয়া ও রান্না",
     "register": "তুই",
     "bn": "তুই কি সবজি আনতে পারবি?",
     "en": "Can you bring some vegetables?"
   },
   {
     "id": 172,
-    "category": "খাওয়া-দাওয়া ও রান্না",
+    "category": "খাওয়া-দাওয়া ও রান্না",
     "register": "তুমি",
     "bn": "তুমি কি ফিরতে ফিরতে সবজি কিনে আনবে?",
     "en": "Will you buy vegetables on your way back?"
   },
   {
     "id": 173,
-    "category": "খাওয়া-দাওয়া ও রান্না",
+    "category": "খাওয়া-দাওয়া ও রান্না",
     "register": "আপনি",
     "bn": "আপনি কি ফেরার পথে বাজার করে আসবেন?",
     "en": "Would you do some shopping on your way back?"
   },
   {
     "id": 174,
-    "category": "খাওয়া-দাওয়া ও রান্না",
+    "category": "খাওয়া-দাওয়া ও রান্না",
     "register": "তুই",
-    "bn": "তুই কি খেয়ে আসবি না বাইরে খাবি?",
+    "bn": "তুই কি খেয়ে আসবি না বাইরে খাবি?",
     "en": "Will you eat at home first or eat outside?"
   },
   {
     "id": 175,
-    "category": "খাওয়া-দাওয়া ও রান্না",
+    "category": "খাওয়া-দাওয়া ও রান্না",
     "register": "তুমি",
-    "bn": "তুমি কি খেয়ে যাবে না বাইরে খাবে?",
+    "bn": "তুমি কি খেয়ে যাবে না বাইরে খাবে?",
     "en": "Will you have your meal before leaving or eat outside?"
   },
   {
     "id": 176,
-    "category": "খাওয়া-দাওয়া ও রান্না",
+    "category": "খাওয়া-দাওয়া ও রান্না",
     "register": "আপনি",
-    "bn": "আপনি কি বাড়িতে খেয়ে আসবেন?",
+    "bn": "আপনি কি বাড়িতে খেয়ে আসবেন?",
     "en": "Will you have your meal at home before leaving?"
   },
   {
     "id": 177,
-    "category": "খাওয়া-দাওয়া ও রান্না",
+    "category": "খাওয়া-দাওয়া ও রান্না",
     "register": "তুই",
     "bn": "তুই কি একটু পানি খাবি?",
     "en": "Will you have some water?"
   },
   {
     "id": 178,
-    "category": "খাওয়া-দাওয়া ও রান্না",
+    "category": "খাওয়া-দাওয়া ও রান্না",
     "register": "তুমি",
     "bn": "তুমি কি একগ্লাস পানি খাবে?",
     "en": "Will you have a glass of water?"
   },
   {
     "id": 179,
-    "category": "খাওয়া-দাওয়া ও রান্না",
+    "category": "খাওয়া-দাওয়া ও রান্না",
     "register": "আপনি",
     "bn": "আপনি কি ঠান্ডা পানি নেবেন, না সাধারণ পানি?",
     "en": "Would you like cold water or room-temperature water?"
   },
   {
     "id": 180,
-    "category": "খাওয়া-দাওয়া ও রান্না",
+    "category": "খাওয়া-দাওয়া ও রান্না",
     "register": "তুই",
     "bn": "তুই কি আচার খাস?",
     "en": "Do you eat pickle?"
   },
   {
     "id": 181,
-    "category": "খাওয়া-দাওয়া ও রান্না",
+    "category": "খাওয়া-দাওয়া ও রান্না",
     "register": "তুমি",
-    "bn": "তুমি কি কড়া মসলা খাও?",
+    "bn": "তুমি কি কড়া মসলা খাও?",
     "en": "Do you eat spicy food?"
   },
   {
     "id": 182,
-    "category": "খাওয়া-দাওয়া ও রান্না",
+    "category": "খাওয়া-দাওয়া ও রান্না",
     "register": "আপনি",
     "bn": "আপনি কি হালকা খাবার খান?",
     "en": "Do you take light food?"
   },
   {
     "id": 183,
-    "category": "খাওয়া-দাওয়া ও রান্না",
+    "category": "খাওয়া-দাওয়া ও রান্না",
     "register": "তুই",
     "bn": "তুই কি প্রতিদিন দুধ খাস?",
     "en": "Do you drink milk every day?"
   },
   {
     "id": 184,
-    "category": "খাওয়া-দাওয়া ও রান্না",
+    "category": "খাওয়া-দাওয়া ও রান্না",
     "register": "তুমি",
     "bn": "তুমি কি সকালে দুধ খাও?",
     "en": "Do you have milk in the morning?"
   },
   {
     "id": 185,
-    "category": "খাওয়া-দাওয়া ও রান্না",
+    "category": "খাওয়া-দাওয়া ও রান্না",
     "register": "আপনি",
-    "bn": "আপনি কি চা ছাড়া চলেন না?",
+    "bn": "আপনি কি চা ছাড়া চলেন না?",
     "en": "Can you not do without tea?"
   },
   {
     "id": 186,
-    "category": "খাওয়া-দাওয়া ও রান্না",
+    "category": "খাওয়া-দাওয়া ও রান্না",
     "register": "তুই",
-    "bn": "তুই কি থালাবাসন ধুয়ে দিবি?",
+    "bn": "তুই কি থালাবাসন ধুয়ে দিবি?",
     "en": "Will you wash the dishes?"
   },
   {
     "id": 187,
-    "category": "খাওয়া-দাওয়া ও রান্না",
+    "category": "খাওয়া-দাওয়া ও রান্না",
     "register": "তুমি",
-    "bn": "তুমি কি থালাবাসন ধুয়ে দেবে?",
+    "bn": "তুমি কি থালাবাসন ধুয়ে দেবে?",
     "en": "Will you wash the dishes?"
   },
   {
     "id": 188,
-    "category": "খাওয়া-দাওয়া ও রান্না",
+    "category": "খাওয়া-দাওয়া ও রান্না",
     "register": "আপনি",
-    "bn": "আপনি কি রান্নাঘরটা গুছিয়ে দেবেন?",
+    "bn": "আপনি কি রান্নাঘরটা গুছিয়ে দেবেন?",
     "en": "Will you tidy up the kitchen?"
   },
   {
@@ -1326,7 +1326,7 @@
     "id": 190,
     "category": "কেনাকাটা",
     "register": "আপনি",
-    "bn": "আপনি একটু দাম কমিয়ে দিন তো।",
+    "bn": "আপনি একটু দাম কমিয়ে দিন তো।",
     "en": "Please bring the price down a little."
   },
   {
@@ -1354,14 +1354,14 @@
     "id": 194,
     "category": "কেনাকাটা",
     "register": "তুই",
-    "bn": "তুই কি ওকে টাকাটা ফেরত দিয়েছিস?",
+    "bn": "তুই কি ওকে টাকাটা ফেরত দিয়েছিস?",
     "en": "Did you return his money?"
   },
   {
     "id": 195,
     "category": "কেনাকাটা",
     "register": "তুমি",
-    "bn": "তুমি ওর টাকাটা ফেরত দিয়েছ?",
+    "bn": "তুমি ওর টাকাটা ফেরত দিয়েছ?",
     "en": "Have you returned his money?"
   },
   {
@@ -1382,7 +1382,7 @@
     "id": 198,
     "category": "কেনাকাটা",
     "register": "আপনি",
-    "bn": "কাল গিয়ে মাছ কিনে আসবেন প্লিজ।",
+    "bn": "কাল গিয়ে মাছ কিনে আসবেন প্লিজ।",
     "en": "Please buy fish from the market tomorrow."
   },
   {
@@ -1410,7 +1410,7 @@
     "id": 202,
     "category": "কেনাকাটা",
     "register": "তুই",
-    "bn": "তুই কি ঈদের জন্য কাপড় কিনেছিস?",
+    "bn": "তুই কি ঈদের জন্য কাপড় কিনেছিস?",
     "en": "Did you buy clothes for Eid?"
   },
   {
@@ -1424,14 +1424,14 @@
     "id": 204,
     "category": "কেনাকাটা",
     "register": "আপনি",
-    "bn": "আপনি কি জুতোটা পায়ে দিয়ে দেখবেন?",
+    "bn": "আপনি কি জুতোটা পায়ে দিয়ে দেখবেন?",
     "en": "Would you try the shoes on?"
   },
   {
     "id": 205,
     "category": "কেনাকাটা",
     "register": "তুই",
-    "bn": "তুই ফেরার সময় চাল নিয়ে আসবি?",
+    "bn": "তুই ফেরার সময় চাল নিয়ে আসবি?",
     "en": "Will you bring rice on your way back?"
   },
   {
@@ -1445,7 +1445,7 @@
     "id": 207,
     "category": "কেনাকাটা",
     "register": "আপনি",
-    "bn": "আপনি কি এই বাড়িটা কিনতে চান?",
+    "bn": "আপনি কি এই বাড়িটা কিনতে চান?",
     "en": "Are you interested in buying this house?"
   },
   {
@@ -1459,280 +1459,280 @@
     "id": 209,
     "category": "কেনাকাটা",
     "register": "তুমি",
-    "bn": "তুমি কি দাম জেনে নিয়েছ?",
+    "bn": "তুমি কি দাম জেনে নিয়েছ?",
     "en": "Have you found out the price?"
   },
   {
     "id": 210,
     "category": "কেনাকাটা",
     "register": "আপনি",
-    "bn": "আপনি কি আগেই দাম জেনে নিয়েছেন?",
+    "bn": "আপনি কি আগেই দাম জেনে নিয়েছেন?",
     "en": "Have you enquired about the price already?"
   },
   {
     "id": 211,
-    "category": "পড়াশোনা ও পরীক্ষা",
+    "category": "পড়াশোনা ও পরীক্ষা",
     "register": "তুই",
-    "bn": "তুই কি সারারাত জেগে পড়েছিস?",
+    "bn": "তুই কি সারারাত জেগে পড়েছিস?",
     "en": "Did you stay up all night studying?"
   },
   {
     "id": 212,
-    "category": "পড়াশোনা ও পরীক্ষা",
+    "category": "পড়াশোনা ও পরীক্ষা",
     "register": "তুমি",
     "bn": "তুমি কি পরীক্ষার জন্য প্রস্তুত?",
     "en": "Are you prepared for the exam?"
   },
   {
     "id": 213,
-    "category": "পড়াশোনা ও পরীক্ষা",
+    "category": "পড়াশোনা ও পরীক্ষা",
     "register": "আপনি",
     "bn": "আপনি কি গতবার ভালো ফল করেছিলেন?",
     "en": "Did you get good results last time?"
   },
   {
     "id": 214,
-    "category": "পড়াশোনা ও পরীক্ষা",
+    "category": "পড়াশোনা ও পরীক্ষা",
     "register": "তুই",
     "bn": "তুই এবার কোন ক্লাসে উঠলি?",
     "en": "Which class have you been promoted to this time?"
   },
   {
     "id": 215,
-    "category": "পড়াশোনা ও পরীক্ষা",
+    "category": "পড়াশোনা ও পরীক্ষা",
     "register": "তুমি",
     "bn": "তুমি কি রেজাল্ট দেখেছ?",
     "en": "Have you seen the results?"
   },
   {
     "id": 216,
-    "category": "পড়াশোনা ও পরীক্ষা",
+    "category": "পড়াশোনা ও পরীক্ষা",
     "register": "আপনি",
-    "bn": "আপনি কি ছেলেকে পড়ানোর ব্যবস্থা করেছেন?",
+    "bn": "আপনি কি ছেলেকে পড়ানোর ব্যবস্থা করেছেন?",
     "en": "Have you arranged a tutor for your son?"
   },
   {
     "id": 217,
-    "category": "পড়াশোনা ও পরীক্ষা",
+    "category": "পড়াশোনা ও পরীক্ষা",
     "register": "তুমি",
-    "bn": "তুমি প্রতিদিন কটা ঘণ্টা পড়ো?",
+    "bn": "তুমি প্রতিদিন কটা ঘণ্টা পড়ো?",
     "en": "How many hours do you study every day?"
   },
   {
     "id": 218,
-    "category": "পড়াশোনা ও পরীক্ষা",
+    "category": "পড়াশোনা ও পরীক্ষা",
     "register": "তুমি",
-    "bn": "তুমি কি বইটা ফিরিয়ে দিয়েছ?",
+    "bn": "তুমি কি বইটা ফিরিয়ে দিয়েছ?",
     "en": "Have you returned the book?"
   },
   {
     "id": 219,
-    "category": "পড়াশোনা ও পরীক্ষা",
+    "category": "পড়াশোনা ও পরীক্ষা",
     "register": "আপনি",
-    "bn": "আপনি কি লাইব্রেরির বইটা আজই ফিরিয়ে দেবেন?",
+    "bn": "আপনি কি লাইব্রেরির বইটা আজই ফিরিয়ে দেবেন?",
     "en": "Will you return the library book today?"
   },
   {
     "id": 220,
-    "category": "পড়াশোনা ও পরীক্ষা",
+    "category": "পড়াশোনা ও পরীক্ষা",
     "register": "তুমি",
     "bn": "তুমি গণিতে কেমন পারো?",
     "en": "How good are you at maths?"
   },
   {
     "id": 221,
-    "category": "পড়াশোনা ও পরীক্ষা",
+    "category": "পড়াশোনা ও পরীক্ষা",
     "register": "তুমি",
     "bn": "তুমি ইংরেজিতে কেমন করেছ, জানাও।",
     "en": "Let me know how you did in English."
   },
   {
     "id": 222,
-    "category": "পড়াশোনা ও পরীক্ষা",
+    "category": "পড়াশোনা ও পরীক্ষা",
     "register": "আপনি",
-    "bn": "আপনি কি নিয়মিত ক্লাসে যান?",
+    "bn": "আপনি কি নিয়মিত ক্লাসে যান?",
     "en": "Do you attend classes regularly?"
   },
   {
     "id": 223,
-    "category": "পড়াশোনা ও পরীক্ষা",
+    "category": "পড়াশোনা ও পরীক্ষা",
     "register": "তুই",
-    "bn": "তুই কি টিউশন পড়িস?",
+    "bn": "তুই কি টিউশন পড়িস?",
     "en": "Do you take private tuition?"
   },
   {
     "id": 224,
-    "category": "পড়াশোনা ও পরীক্ষা",
+    "category": "পড়াশোনা ও পরীক্ষা",
     "register": "তুমি",
     "bn": "তুমি কি স্কুল থেকে সরাসরি টিউশনে যাও?",
     "en": "Do you go straight from school to tuition?"
   },
   {
     "id": 225,
-    "category": "পড়াশোনা ও পরীক্ষা",
+    "category": "পড়াশোনা ও পরীক্ষা",
     "register": "আপনি",
-    "bn": "আপনি কি ঘরে বসিয়ে ছাত্র পড়ান?",
+    "bn": "আপনি কি ঘরে বসিয়ে ছাত্র পড়ান?",
     "en": "Do you teach students at your home?"
   },
   {
     "id": 226,
-    "category": "পড়াশোনা ও পরীক্ষা",
+    "category": "পড়াশোনা ও পরীক্ষা",
     "register": "তুই",
-    "bn": "তুই কি খাতাটা গুছিয়ে রেখেছিস?",
+    "bn": "তুই কি খাতাটা গুছিয়ে রেখেছিস?",
     "en": "Did you keep the notebook in order?"
   },
   {
     "id": 227,
-    "category": "পড়াশোনা ও পরীক্ষা",
+    "category": "পড়াশোনা ও পরীক্ষা",
     "register": "তুমি",
     "bn": "তুমি কি গতকালের ক্লাস মিস করেছ?",
     "en": "Did you miss yesterday's class?"
   },
   {
     "id": 228,
-    "category": "পড়াশোনা ও পরীক্ষা",
+    "category": "পড়াশোনা ও পরীক্ষা",
     "register": "আপনি",
     "bn": "আপনি কি গতকালের বক্তৃতা শুনেছেন?",
     "en": "Did you attend yesterday's lecture?"
   },
   {
     "id": 229,
-    "category": "পড়াশোনা ও পরীক্ষা",
+    "category": "পড়াশোনা ও পরীক্ষা",
     "register": "তুই",
     "bn": "তুই কি বোর্ড পরীক্ষার ফরম পূরণ করেছিস?",
     "en": "Have you filled in the board exam form?"
   },
   {
     "id": 230,
-    "category": "পড়াশোনা ও পরীক্ষা",
+    "category": "পড়াশোনা ও পরীক্ষা",
     "register": "তুমি",
-    "bn": "তুমি কি ভর্তি ফি দিয়ে দিয়েছ?",
+    "bn": "তুমি কি ভর্তি ফি দিয়ে দিয়েছ?",
     "en": "Have you paid the admission fee?"
   },
   {
     "id": 231,
-    "category": "পড়াশোনা ও পরীক্ষা",
+    "category": "পড়াশোনা ও পরীক্ষা",
     "register": "আপনি",
     "bn": "আপনি কি ছেলেকে কলেজে ভর্তি করাবেন?",
     "en": "Will you admit your son to college?"
   },
   {
     "id": 232,
-    "category": "পড়াশোনা ও পরীক্ষা",
+    "category": "পড়াশোনা ও পরীক্ষা",
     "register": "তুই",
-    "bn": "তুই কি আজ রাতে পড়তে বসবি?",
+    "bn": "তুই কি আজ রাতে পড়তে বসবি?",
     "en": "Are you going to study tonight?"
   },
   {
     "id": 233,
-    "category": "পড়াশোনা ও পরীক্ষা",
+    "category": "পড়াশোনা ও পরীক্ষা",
     "register": "তুমি",
-    "bn": "তুমি কি সারাদিন খেলে বেড়াবে?",
+    "bn": "তুমি কি সারাদিন খেলে বেড়াবে?",
     "en": "Will you spend the whole day playing?"
   },
   {
     "id": 234,
-    "category": "পড়াশোনা ও পরীক্ষা",
+    "category": "পড়াশোনা ও পরীক্ষা",
     "register": "আপনি",
-    "bn": "আপনি কি ছেলেকে পড়ার সময় দেন?",
+    "bn": "আপনি কি ছেলেকে পড়ার সময় দেন?",
     "en": "Do you give your son time for studies?"
   },
   {
     "id": 235,
-    "category": "পড়াশোনা ও পরীক্ষা",
+    "category": "পড়াশোনা ও পরীক্ষা",
     "register": "তুই",
     "bn": "তুই কি শিক্ষকের কথা মানিস?",
     "en": "Do you obey your teachers?"
   },
   {
     "id": 236,
-    "category": "পড়াশোনা ও পরীক্ষা",
+    "category": "পড়াশোনা ও পরীক্ষা",
     "register": "তুমি",
-    "bn": "তুমি কি ক্লাসে মন দিয়ে শোনো?",
+    "bn": "তুমি কি ক্লাসে মন দিয়ে শোনো?",
     "en": "Do you listen carefully in class?"
   },
   {
     "id": 237,
-    "category": "পড়াশোনা ও পরীক্ষা",
+    "category": "পড়াশোনা ও পরীক্ষা",
     "register": "আপনি",
-    "bn": "আপনার ছেলেটা ক্লাসে মন দিয়ে পড়ে না।",
+    "bn": "আপনার ছেলেটা ক্লাসে মন দিয়ে পড়ে না।",
     "en": "Your son does not concentrate in class."
   },
   {
     "id": 238,
-    "category": "পড়াশোনা ও পরীক্ষা",
+    "category": "পড়াশোনা ও পরীক্ষা",
     "register": "আপনি",
-    "bn": "আপনি ছেলের পড়ার দিকে একটু নজর দিন।",
+    "bn": "আপনি ছেলের পড়ার দিকে একটু নজর দিন।",
     "en": "Please keep an eye on your son's studies."
   },
   {
     "id": 239,
-    "category": "পড়াশোনা ও পরীক্ষা",
+    "category": "পড়াশোনা ও পরীক্ষা",
     "register": "আপনি",
-    "bn": "স্যার, আপনি কি আমাকে একটু সময় দেবেন?",
+    "bn": "স্যার, আপনি কি আমাকে একটু সময় দেবেন?",
     "en": "Sir, could you spare me a moment?"
   },
   {
     "id": 240,
-    "category": "পড়াশোনা ও পরীক্ষা",
+    "category": "পড়াশোনা ও পরীক্ষা",
     "register": "neutral",
     "bn": "স্যার, এই অঙ্কটা বুঝতে পারছি না।",
     "en": "Sir, I cannot understand this sum."
   },
   {
     "id": 241,
-    "category": "পড়াশোনা ও পরীক্ষা",
+    "category": "পড়াশোনা ও পরীক্ষা",
     "register": "আপনি",
     "bn": "ম্যাডাম, আপনি কি আমার খাতাটা দেখে দেবেন প্লিজ?",
     "en": "Madam, could you please check my notebook?"
   },
   {
     "id": 242,
-    "category": "পড়াশোনা ও পরীক্ষা",
+    "category": "পড়াশোনা ও পরীক্ষা",
     "register": "তুমি",
     "bn": "তুমি ক্লাসে কেন দেরি করে এসেছ?",
     "en": "Why were you late to class?"
   },
   {
     "id": 243,
-    "category": "পড়াশোনা ও পরীক্ষা",
+    "category": "পড়াশোনা ও পরীক্ষা",
     "register": "তুমি",
-    "bn": "তুমি কি হোমওয়ার্ক করে এনেছ?",
+    "bn": "তুমি কি হোমওয়ার্ক করে এনেছ?",
     "en": "Have you done your homework?"
   },
   {
     "id": 244,
-    "category": "পড়াশোনা ও পরীক্ষা",
+    "category": "পড়াশোনা ও পরীক্ষা",
     "register": "তুমি",
-    "bn": "তুমি কি আজকের পাঠ পড়ে এসেছ?",
+    "bn": "তুমি কি আজকের পাঠ পড়ে এসেছ?",
     "en": "Did you read today's lesson before coming?"
   },
   {
     "id": 245,
-    "category": "পড়াশোনা ও পরীক্ষা",
+    "category": "পড়াশোনা ও পরীক্ষা",
     "register": "তুমি",
-    "bn": "তুমি কেন খাতায় নাম লেখা ভুলে গেছ?",
+    "bn": "তুমি কেন খাতায় নাম লেখা ভুলে গেছ?",
     "en": "Why did you forget to write your name on the answer sheet?"
   },
   {
     "id": 246,
-    "category": "পড়াশোনা ও পরীক্ষা",
+    "category": "পড়াশোনা ও পরীক্ষা",
     "register": "তুই",
-    "bn": "তুই কি ডায়েরি লিখিস?",
+    "bn": "তুই কি ডায়েরি লিখিস?",
     "en": "Do you keep a diary?"
   },
   {
     "id": 247,
-    "category": "পড়াশোনা ও পরীক্ষা",
+    "category": "পড়াশোনা ও পরীক্ষা",
     "register": "তুমি",
-    "bn": "তুমি কি প্রতিদিন কবিতা পড়ো?",
+    "bn": "তুমি কি প্রতিদিন কবিতা পড়ো?",
     "en": "Do you read poems every day?"
   },
   {
     "id": 248,
-    "category": "পড়াশোনা ও পরীক্ষা",
+    "category": "পড়াশোনা ও পরীক্ষা",
     "register": "আপনি",
-    "bn": "আপনি কি প্রতিদিন সকালে খবরের কাগজ পড়েন?",
+    "bn": "আপনি কি প্রতিদিন সকালে খবরের কাগজ পড়েন?",
     "en": "Do you read the newspaper every morning?"
   },
   {
@@ -1746,42 +1746,42 @@
     "id": 250,
     "category": "কাজ ও অফিস",
     "register": "তুমি",
-    "bn": "তুমি কি আজ ছুটি নিয়েছ?",
+    "bn": "তুমি কি আজ ছুটি নিয়েছ?",
     "en": "Have you taken a day off today?"
   },
   {
     "id": 251,
     "category": "কাজ ও অফিস",
     "register": "আপনি",
-    "bn": "আপনি কি স্যারকে রিপোর্টটা জমা দিয়েছেন?",
+    "bn": "আপনি কি স্যারকে রিপোর্টটা জমা দিয়েছেন?",
     "en": "Have you submitted the report to your boss?"
   },
   {
     "id": 252,
     "category": "কাজ ও অফিস",
     "register": "তুই",
-    "bn": "তুই কি মিটিং শেষ করে বাড়ি গেলি?",
+    "bn": "তুই কি মিটিং শেষ করে বাড়ি গেলি?",
     "en": "Did you go home after the meeting?"
   },
   {
     "id": 253,
     "category": "কাজ ও অফিস",
     "register": "তুমি",
-    "bn": "তুমি কি ফাইলটা হারিয়ে ফেলেছ?",
+    "bn": "তুমি কি ফাইলটা হারিয়ে ফেলেছ?",
     "en": "Have you lost the file?"
   },
   {
     "id": 254,
     "category": "কাজ ও অফিস",
     "register": "আপনি",
-    "bn": "আপনি কি ডকুমেন্টটা প্রিন্ট করে দিয়েছেন?",
+    "bn": "আপনি কি ডকুমেন্টটা প্রিন্ট করে দিয়েছেন?",
     "en": "Have you printed the document?"
   },
   {
     "id": 255,
     "category": "কাজ ও অফিস",
     "register": "তুই",
-    "bn": "তুই কি বসের সঙ্গে ঝগড়া করেছিস?",
+    "bn": "তুই কি বসের সঙ্গে ঝগড়া করেছিস?",
     "en": "Did you quarrel with your boss?"
   },
   {
@@ -1809,7 +1809,7 @@
     "id": 259,
     "category": "কাজ ও অফিস",
     "register": "তুমি",
-    "bn": "তুমি কি সময়মতো অফিসে পৌঁছাবে?",
+    "bn": "তুমি কি সময়মতো অফিসে পৌঁছাবে?",
     "en": "Will you reach the office on time?"
   },
   {
@@ -1830,14 +1830,14 @@
     "id": 262,
     "category": "কাজ ও অফিস",
     "register": "তুমি",
-    "bn": "তুমি কি ইমেইলটা পাঠিয়ে দিয়েছ?",
+    "bn": "তুমি কি ইমেইলটা পাঠিয়ে দিয়েছ?",
     "en": "Have you sent the email?"
   },
   {
     "id": 263,
     "category": "কাজ ও অফিস",
     "register": "আপনি",
-    "bn": "আপনি কি প্রজেক্টটা সময়মতো শেষ করতে পারবেন?",
+    "bn": "আপনি কি প্রজেক্টটা সময়মতো শেষ করতে পারবেন?",
     "en": "Can you finish the project on time?"
   },
   {
@@ -1858,42 +1858,42 @@
     "id": 266,
     "category": "কাজ ও অফিস",
     "register": "আপনি",
-    "bn": "আপনি কি বরখাস্ত হয়েছেন?",
+    "bn": "আপনি কি বরখাস্ত হয়েছেন?",
     "en": "Have you been dismissed from the job?"
   },
   {
     "id": 267,
     "category": "কাজ ও অফিস",
     "register": "তুই",
-    "bn": "তুই কি অফিসের টাকা খেয়েছিস রে!",
+    "bn": "তুই কি অফিসের টাকা খেয়েছিস রে!",
     "en": "You pocketed the office money!"
   },
   {
     "id": 268,
     "category": "কাজ ও অফিস",
     "register": "তুমি",
-    "bn": "তুমি কি সার্টিফিকেটটা নিয়ে এসেছ?",
+    "bn": "তুমি কি সার্টিফিকেটটা নিয়ে এসেছ?",
     "en": "Have you brought the certificate?"
   },
   {
     "id": 269,
     "category": "কাজ ও অফিস",
     "register": "আপনি",
-    "bn": "আপনি কি আপনার প্রতিষ্ঠানের নিয়ম মানেন?",
+    "bn": "আপনি কি আপনার প্রতিষ্ঠানের নিয়ম মানেন?",
     "en": "Do you follow your organisation's rules?"
   },
   {
     "id": 270,
     "category": "কাজ ও অফিস",
     "register": "তুই",
-    "bn": "তুই কি চাকরি ছেড়ে দিবি?",
+    "bn": "তুই কি চাকরি ছেড়ে দিবি?",
     "en": "Are you going to quit the job?"
   },
   {
     "id": 271,
     "category": "কাজ ও অফিস",
     "register": "তুমি",
-    "bn": "তুমি কি পদোন্নতি পেয়েছ?",
+    "bn": "তুমি কি পদোন্নতি পেয়েছ?",
     "en": "Have you got a promotion?"
   },
   {
@@ -1905,268 +1905,268 @@
   },
   {
     "id": 273,
-    "category": "ভ্রমণ ও যাতায়াত",
+    "category": "ভ্রমণ ও যাতায়াত",
     "register": "তুই",
     "bn": "তুই কি বাসে আসবি না ট্রেনে?",
     "en": "Will you come by bus or by train?"
   },
   {
     "id": 274,
-    "category": "ভ্রমণ ও যাতায়াত",
+    "category": "ভ্রমণ ও যাতায়াত",
     "register": "তুমি",
     "bn": "তুমি কি বাসে আসবে না ট্রেনে?",
     "en": "Will you come by bus or by train?"
   },
   {
     "id": 275,
-    "category": "ভ্রমণ ও যাতায়াত",
+    "category": "ভ্রমণ ও যাতায়াত",
     "register": "আপনি",
     "bn": "আপনি কোন ট্রেনে যাবেন?",
     "en": "Which train will you take?"
   },
   {
     "id": 276,
-    "category": "ভ্রমণ ও যাতায়াত",
+    "category": "ভ্রমণ ও যাতায়াত",
     "register": "তুই",
-    "bn": "তুই কি গাড়ি চালাতে জানিস?",
+    "bn": "তুই কি গাড়ি চালাতে জানিস?",
     "en": "Can you drive a car?"
   },
   {
     "id": 277,
-    "category": "ভ্রমণ ও যাতায়াত",
+    "category": "ভ্রমণ ও যাতায়াত",
     "register": "তুমি",
-    "bn": "তুমি কি নিজে গাড়ি চালাবে?",
+    "bn": "তুমি কি নিজে গাড়ি চালাবে?",
     "en": "Will you drive yourself?"
   },
   {
     "id": 278,
-    "category": "ভ্রমণ ও যাতায়াত",
+    "category": "ভ্রমণ ও যাতায়াত",
     "register": "আপনি",
-    "bn": "আপনি কি ওই জায়গার রাস্তা চেনেন?",
+    "bn": "আপনি কি ওই জায়গার রাস্তা চেনেন?",
     "en": "Do you know the way to that place?"
   },
   {
     "id": 279,
-    "category": "ভ্রমণ ও যাতায়াত",
+    "category": "ভ্রমণ ও যাতায়াত",
     "register": "তুই",
-    "bn": "তুই কি ছুটিতে গ্রামে গিয়েছিলি?",
+    "bn": "তুই কি ছুটিতে গ্রামে গিয়েছিলি?",
     "en": "Did you go to the village during the holidays?"
   },
   {
     "id": 280,
-    "category": "ভ্রমণ ও যাতায়াত",
+    "category": "ভ্রমণ ও যাতায়াত",
     "register": "তুমি",
-    "bn": "তুমি কি কখনো সমুদ্রের ধারে গিয়েছিলে?",
+    "bn": "তুমি কি কখনো সমুদ্রের ধারে গিয়েছিলে?",
     "en": "Have you ever been to the seashore?"
   },
   {
     "id": 281,
-    "category": "ভ্রমণ ও যাতায়াত",
+    "category": "ভ্রমণ ও যাতায়াত",
     "register": "আপনি",
-    "bn": "আপনি কি কখনো বিদেশ গিয়েছেন?",
+    "bn": "আপনি কি কখনো বিদেশ গিয়েছেন?",
     "en": "Have you ever been abroad?"
   },
   {
     "id": 282,
-    "category": "ভ্রমণ ও যাতায়াত",
+    "category": "ভ্রমণ ও যাতায়াত",
     "register": "তুই",
-    "bn": "তুই কি প্রথমবার ঢাকায় এসেছিস?",
+    "bn": "তুই কি প্রথমবার ঢাকায় এসেছিস?",
     "en": "Is this your first visit to Dhaka?"
   },
   {
     "id": 283,
-    "category": "ভ্রমণ ও যাতায়াত",
+    "category": "ভ্রমণ ও যাতায়াত",
     "register": "তুমি",
     "bn": "তুমি কি হোটেল বুক করেছ?",
     "en": "Have you booked a hotel?"
   },
   {
     "id": 284,
-    "category": "ভ্রমণ ও যাতায়াত",
+    "category": "ভ্রমণ ও যাতায়াত",
     "register": "আপনি",
     "bn": "আপনি কি টিকিটটা আগেই কেটেছেন?",
     "en": "Have you bought the ticket already?"
   },
   {
     "id": 285,
-    "category": "ভ্রমণ ও যাতায়াত",
+    "category": "ভ্রমণ ও যাতায়াত",
     "register": "তুমি",
-    "bn": "তুমি কি আমাকে বাসস্ট্যান্ড পর্যন্ত ছেড়ে দেবে?",
+    "bn": "তুমি কি আমাকে বাসস্ট্যান্ড পর্যন্ত ছেড়ে দেবে?",
     "en": "Will you drop me at the bus stand?"
   },
   {
     "id": 286,
-    "category": "ভ্রমণ ও যাতায়াত",
+    "category": "ভ্রমণ ও যাতায়াত",
     "register": "আপনি",
-    "bn": "আপনি কি আমাকে স্টেশন পর্যন্ত এগিয়ে দেবেন?",
+    "bn": "আপনি কি আমাকে স্টেশন পর্যন্ত এগিয়ে দেবেন?",
     "en": "Would you kindly see me off at the station?"
   },
   {
     "id": 287,
-    "category": "ভ্রমণ ও যাতায়াত",
+    "category": "ভ্রমণ ও যাতায়াত",
     "register": "তুই",
     "bn": "তুই কি রেল মিস করেছিলি রে?",
     "en": "Did you miss the train?"
   },
   {
     "id": 288,
-    "category": "ভ্রমণ ও যাতায়াত",
+    "category": "ভ্রমণ ও যাতায়াত",
     "register": "তুমি",
     "bn": "তুমি কি কাল রওনা দেবে?",
     "en": "Are you leaving tomorrow?"
   },
   {
     "id": 289,
-    "category": "ভ্রমণ ও যাতায়াত",
+    "category": "ভ্রমণ ও যাতায়াত",
     "register": "আপনি",
     "bn": "আপনি কবে ফিরে আসবেন?",
     "en": "When will you be back?"
   },
   {
     "id": 290,
-    "category": "ভ্রমণ ও যাতায়াত",
+    "category": "ভ্রমণ ও যাতায়াত",
     "register": "তুই",
     "bn": "তুই কি রিকশা নেবি না হাঁটবি?",
     "en": "Will you take a rickshaw or walk?"
   },
   {
     "id": 291,
-    "category": "ভ্রমণ ও যাতায়াত",
+    "category": "ভ্রমণ ও যাতায়াত",
     "register": "তুমি",
     "bn": "তুমি কি রিকশা নেবে না হাঁটবে?",
     "en": "Will you take a rickshaw or walk?"
   },
   {
     "id": 292,
-    "category": "ভ্রমণ ও যাতায়াত",
+    "category": "ভ্রমণ ও যাতায়াত",
     "register": "আপনি",
     "bn": "আপনি কি হেঁটে অফিসে যান?",
     "en": "Do you walk to the office?"
   },
   {
     "id": 293,
-    "category": "ভ্রমণ ও যাতায়াত",
+    "category": "ভ্রমণ ও যাতায়াত",
     "register": "তুই",
-    "bn": "তুই কি বাইক নিয়ে যাবি?",
+    "bn": "তুই কি বাইক নিয়ে যাবি?",
     "en": "Will you take the bike?"
   },
   {
     "id": 294,
-    "category": "ভ্রমণ ও যাতায়াত",
+    "category": "ভ্রমণ ও যাতায়াত",
     "register": "তুমি",
-    "bn": "তুমি কি বাইক নিয়ে যাবে?",
+    "bn": "তুমি কি বাইক নিয়ে যাবে?",
     "en": "Will you take the bike?"
   },
   {
     "id": 295,
-    "category": "ভ্রমণ ও যাতায়াত",
+    "category": "ভ্রমণ ও যাতায়াত",
     "register": "আপনি",
-    "bn": "আপনি কি কাল গাড়ি নিয়ে যাবেন?",
+    "bn": "আপনি কি কাল গাড়ি নিয়ে যাবেন?",
     "en": "Will you take the car tomorrow?"
   },
   {
     "id": 296,
-    "category": "ভ্রমণ ও যাতায়াত",
+    "category": "ভ্রমণ ও যাতায়াত",
     "register": "তুই",
-    "bn": "তুই কি ওদের বাড়ির রাস্তা চিনিস?",
+    "bn": "তুই কি ওদের বাড়ির রাস্তা চিনিস?",
     "en": "Do you know the way to their place?"
   },
   {
     "id": 297,
-    "category": "ভ্রমণ ও যাতায়াত",
+    "category": "ভ্রমণ ও যাতায়াত",
     "register": "তুমি",
-    "bn": "তুমি কি জানো এই বাসটা নিউমার্কেট যায়?",
+    "bn": "তুমি কি জানো এই বাসটা নিউমার্কেট যায়?",
     "en": "Do you know whether this bus goes to New Market?"
   },
   {
     "id": 298,
-    "category": "ভ্রমণ ও যাতায়াত",
+    "category": "ভ্রমণ ও যাতায়াত",
     "register": "আপনি",
-    "bn": "আপনি কি বলবেন কোন বাসে হাসপাতাল যায়?",
+    "bn": "আপনি কি বলবেন কোন বাসে হাসপাতাল যায়?",
     "en": "Could you tell me which bus goes to the hospital?"
   },
   {
     "id": 299,
-    "category": "ভ্রমণ ও যাতায়াত",
+    "category": "ভ্রমণ ও যাতায়াত",
     "register": "তুই",
     "bn": "তুই কি কাল আসবি না পরশু?",
     "en": "Will you come tomorrow or the day after?"
   },
   {
     "id": 300,
-    "category": "ভ্রমণ ও যাতায়াত",
+    "category": "ভ্রমণ ও যাতায়াত",
     "register": "তুমি",
     "bn": "তুমি কি সন্ধ্যার আগে ফিরবে?",
     "en": "Will you be back before evening?"
   },
   {
     "id": 301,
-    "category": "ভ্রমণ ও যাতায়াত",
+    "category": "ভ্রমণ ও যাতায়াত",
     "register": "আপনি",
-    "bn": "আপনি কি ফেরার সময় একটু দেরি করবেন?",
+    "bn": "আপনি কি ফেরার সময় একটু দেরি করবেন?",
     "en": "Will you be a little late on your way back?"
   },
   {
     "id": 302,
-    "category": "ভ্রমণ ও যাতায়াত",
+    "category": "ভ্রমণ ও যাতায়াত",
     "register": "তুই",
-    "bn": "তুই কি ব্যাগটা সঙ্গে নিয়েছিস?",
+    "bn": "তুই কি ব্যাগটা সঙ্গে নিয়েছিস?",
     "en": "Have you taken the bag with you?"
   },
   {
     "id": 303,
-    "category": "ভ্রমণ ও যাতায়াত",
+    "category": "ভ্রমণ ও যাতায়াত",
     "register": "তুমি",
-    "bn": "তুমি কি ব্যাগটা সঙ্গে নিয়েছ?",
+    "bn": "তুমি কি ব্যাগটা সঙ্গে নিয়েছ?",
     "en": "Have you taken the bag with you?"
   },
   {
     "id": 304,
-    "category": "ভ্রমণ ও যাতায়াত",
+    "category": "ভ্রমণ ও যাতায়াত",
     "register": "আপনি",
     "bn": "আপনি কি ব্যাগটা সঙ্গে রেখেছেন?",
     "en": "Have you kept the bag with you?"
   },
   {
     "id": 305,
-    "category": "ভ্রমণ ও যাতায়াত",
+    "category": "ভ্রমণ ও যাতায়াত",
     "register": "তুই",
     "bn": "তুই কি ফেরার পথে একটু ঘুরে আসবি?",
     "en": "Will you take a small detour on your way back?"
   },
   {
     "id": 306,
-    "category": "ভ্রমণ ও যাতায়াত",
+    "category": "ভ্রমণ ও যাতায়াত",
     "register": "তুমি",
     "bn": "তুমি কি ফিরতে ফিরতে ওকে দেখে আসবে?",
     "en": "Will you see him on your way back?"
   },
   {
     "id": 307,
-    "category": "ভ্রমণ ও যাতায়াত",
+    "category": "ভ্রমণ ও যাতায়াত",
     "register": "আপনি",
-    "bn": "আপনি কি ফিরতে ফিরতে আমাদের বাড়ি আসবেন?",
+    "bn": "আপনি কি ফিরতে ফিরতে আমাদের বাড়ি আসবেন?",
     "en": "Will you stop by our place on your way back?"
   },
   {
     "id": 308,
-    "category": "ভ্রমণ ও যাতায়াত",
+    "category": "ভ্রমণ ও যাতায়াত",
     "register": "তুমি",
     "bn": "তুমি কি কাল রাতে ওপরের শব্দ শুনেছিলে?",
     "en": "Did you hear the noise upstairs last night?"
   },
   {
     "id": 309,
-    "category": "ভ্রমণ ও যাতায়াত",
+    "category": "ভ্রমণ ও যাতায়াত",
     "register": "আপনি",
     "bn": "আপনি কি দেখেছেন কে আমার ডাকবাক্স খুলেছে?",
     "en": "Did you see who opened my mailbox?"
   },
   {
     "id": 310,
-    "category": "ভ্রমণ ও যাতায়াত",
+    "category": "ভ্রমণ ও যাতায়াত",
     "register": "আপনি",
-    "bn": "আপনি কি জানেন এই রাস্তাটা কোথায় যায়?",
+    "bn": "আপনি কি জানেন এই রাস্তাটা কোথায় যায়?",
     "en": "Do you know where this road leads?"
   },
   {
@@ -2194,7 +2194,7 @@
     "id": 314,
     "category": "স্বাস্থ্য ও শরীর",
     "register": "তুই",
-    "bn": "তোর কি জ্বর হয়েছে?",
+    "bn": "তোর কি জ্বর হয়েছে?",
     "en": "Have you caught a fever?"
   },
   {
@@ -2215,7 +2215,7 @@
     "id": 317,
     "category": "স্বাস্থ্য ও শরীর",
     "register": "তুই",
-    "bn": "তুই কি ওষুধ খেয়েছিস?",
+    "bn": "তুই কি ওষুধ খেয়েছিস?",
     "en": "Did you take the medicine?"
   },
   {
@@ -2229,21 +2229,21 @@
     "id": 319,
     "category": "স্বাস্থ্য ও শরীর",
     "register": "আপনি",
-    "bn": "আপনি কি রক্ত পরীক্ষা করিয়েছেন?",
+    "bn": "আপনি কি রক্ত পরীক্ষা করিয়েছেন?",
     "en": "Have you had a blood test done?"
   },
   {
     "id": 320,
     "category": "স্বাস্থ্য ও শরীর",
     "register": "তুই",
-    "bn": "তুই কি নিয়মিত শরীরচর্চা করিস?",
+    "bn": "তুই কি নিয়মিত শরীরচর্চা করিস?",
     "en": "Do you exercise regularly?"
   },
   {
     "id": 321,
     "category": "স্বাস্থ্য ও শরীর",
     "register": "তুমি",
-    "bn": "তুমি কি নিয়মিত শরীরচর্চা করো?",
+    "bn": "তুমি কি নিয়মিত শরীরচর্চা করো?",
     "en": "Do you work out regularly?"
   },
   {
@@ -2271,7 +2271,7 @@
     "id": 325,
     "category": "স্বাস্থ্য ও শরীর",
     "register": "আপনি",
-    "bn": "আপনি কি সময়মতো ঘুমাতে যান?",
+    "bn": "আপনি কি সময়মতো ঘুমাতে যান?",
     "en": "Do you go to bed on time?"
   },
   {
@@ -2299,7 +2299,7 @@
     "id": 329,
     "category": "স্বাস্থ্য ও শরীর",
     "register": "তুমি",
-    "bn": "তুমি কি ধূমপান ছাড়বে?",
+    "bn": "তুমি কি ধূমপান ছাড়বে?",
     "en": "Will you quit smoking?"
   },
   {
@@ -2313,7 +2313,7 @@
     "id": 331,
     "category": "স্বাস্থ্য ও শরীর",
     "register": "তুই",
-    "bn": "তুই কি মোটা হয়ে যাচ্ছিস?",
+    "bn": "তুই কি মোটা হয়ে যাচ্ছিস?",
     "en": "Are you putting on weight?"
   },
   {
@@ -2327,7 +2327,7 @@
     "id": 333,
     "category": "স্বাস্থ্য ও শরীর",
     "register": "আপনি",
-    "bn": "আপনি কি ডায়াবেটিসে ভুগছেন?",
+    "bn": "আপনি কি ডায়াবেটিসে ভুগছেন?",
     "en": "Are you suffering from diabetes?"
   },
   {
@@ -2362,7 +2362,7 @@
     "id": 338,
     "category": "স্বাস্থ্য ও শরীর",
     "register": "তুই",
-    "bn": "তোর কি চোখের সমস্যা হয়েছে?",
+    "bn": "তোর কি চোখের সমস্যা হয়েছে?",
     "en": "Have you been having eye trouble?"
   },
   {
@@ -2390,14 +2390,14 @@
     "id": 342,
     "category": "স্বাস্থ্য ও শরীর",
     "register": "আপনি",
-    "bn": "আপনার কবে থেকে জ্বর হয়েছে?",
+    "bn": "আপনার কবে থেকে জ্বর হয়েছে?",
     "en": "Since when have you been having fever?"
   },
   {
     "id": 343,
     "category": "স্বাস্থ্য ও শরীর",
     "register": "আপনি",
-    "bn": "আপনি কি এই ওষুধটা আগে খেয়েছেন?",
+    "bn": "আপনি কি এই ওষুধটা আগে খেয়েছেন?",
     "en": "Have you taken this medicine before?"
   },
   {
@@ -2409,63 +2409,63 @@
   },
   {
     "id": 345,
-    "category": "আবহাওয়া ও ঋতু",
+    "category": "আবহাওয়া ও ঋতু",
     "register": "তুই",
     "bn": "তুই কি বৃষ্টি ভালোবাসিস?",
     "en": "Do you love the rain?"
   },
   {
     "id": 346,
-    "category": "আবহাওয়া ও ঋতু",
+    "category": "আবহাওয়া ও ঋতু",
     "register": "তুমি",
     "bn": "তুমি কি তুষার পছন্দ করো?",
     "en": "Do you like snow?"
   },
   {
     "id": 347,
-    "category": "আবহাওয়া ও ঋতু",
+    "category": "আবহাওয়া ও ঋতু",
     "register": "আপনি",
     "bn": "আপনি কি গরমে বেশি কষ্ট পান?",
     "en": "Do you suffer a lot in hot weather?"
   },
   {
     "id": 348,
-    "category": "আবহাওয়া ও ঋতু",
+    "category": "আবহাওয়া ও ঋতু",
     "register": "তুই",
-    "bn": "তুই কি ছাতা নিয়ে গেছিস?",
+    "bn": "তুই কি ছাতা নিয়ে গেছিস?",
     "en": "Did you take an umbrella?"
   },
   {
     "id": 349,
-    "category": "আবহাওয়া ও ঋতু",
+    "category": "আবহাওয়া ও ঋতু",
     "register": "তুমি",
-    "bn": "তুমি কি জ্যাকেট পরে গিয়েছিলে?",
+    "bn": "তুমি কি জ্যাকেট পরে গিয়েছিলে?",
     "en": "Did you put on a jacket before going out?"
   },
   {
     "id": 350,
-    "category": "আবহাওয়া ও ঋতু",
+    "category": "আবহাওয়া ও ঋতু",
     "register": "আপনি",
-    "bn": "আপনি বাইরে গেলে গরম কাপড় পরে যাবেন।",
+    "bn": "আপনি বাইরে গেলে গরম কাপড় পরে যাবেন।",
     "en": "Please wear warm clothes when you go out."
   },
   {
     "id": 351,
-    "category": "আবহাওয়া ও ঋতু",
+    "category": "আবহাওয়া ও ঋতু",
     "register": "তুই",
     "bn": "তুই কি বৃষ্টিতে ভিজে গেলি রে!",
     "en": "You got soaked in the rain!"
   },
   {
     "id": 352,
-    "category": "আবহাওয়া ও ঋতু",
+    "category": "আবহাওয়া ও ঋতু",
     "register": "তুমি",
     "bn": "তুমি কি কাল বৃষ্টির জন্য আসতে পারনি?",
     "en": "Could you not come yesterday because of the rain?"
   },
   {
     "id": 353,
-    "category": "আবহাওয়া ও ঋতু",
+    "category": "আবহাওয়া ও ঋতু",
     "register": "আপনি",
     "bn": "আপনি কি এই তাপে হাঁটেন?",
     "en": "Do you walk in this heat?"
@@ -2579,21 +2579,21 @@
     "id": 369,
     "category": "অনুরোধ ও অনুমতি",
     "register": "তুই",
-    "bn": "তোর বাইকটা কি নিয়ে যেতে পারি?",
+    "bn": "তোর বাইকটা কি নিয়ে যেতে পারি?",
     "en": "May I borrow your bike?"
   },
   {
     "id": 370,
     "category": "অনুরোধ ও অনুমতি",
     "register": "তুমি",
-    "bn": "তোমার বাইকটা কি নিয়ে যেতে পারি?",
+    "bn": "তোমার বাইকটা কি নিয়ে যেতে পারি?",
     "en": "Can I take your bike for a while?"
   },
   {
     "id": 371,
     "category": "অনুরোধ ও অনুমতি",
     "register": "আপনি",
-    "bn": "আপনার গাড়িটা কি একটু ধার করা যাবে?",
+    "bn": "আপনার গাড়িটা কি একটু ধার করা যাবে?",
     "en": "May I borrow your car for a while?"
   },
   {
@@ -2677,56 +2677,56 @@
     "id": 383,
     "category": "অনুরোধ ও অনুমতি",
     "register": "আপনি",
-    "bn": "আপনি একটু শুয়ে পড়ুন, বুকটা শুনে দেখি।",
+    "bn": "আপনি একটু শুয়ে পড়ুন, বুকটা শুনে দেখি।",
     "en": "Please lie down; let me listen to your chest."
   },
   {
     "id": 384,
     "category": "ঘর ও দৈনন্দিন কাজ",
     "register": "তুই",
-    "bn": "তুই কি ঘরটা গুছিয়েছিস?",
+    "bn": "তুই কি ঘরটা গুছিয়েছিস?",
     "en": "Have you tidied your room?"
   },
   {
     "id": 385,
     "category": "ঘর ও দৈনন্দিন কাজ",
     "register": "তুমি",
-    "bn": "তুমি কি থালাবাসন ধুয়েছ?",
+    "bn": "তুমি কি থালাবাসন ধুয়েছ?",
     "en": "Have you washed the dishes?"
   },
   {
     "id": 386,
     "category": "ঘর ও দৈনন্দিন কাজ",
     "register": "আপনি",
-    "bn": "আপনি কি ঘর পরিষ্কার করে দিয়েছেন?",
+    "bn": "আপনি কি ঘর পরিষ্কার করে দিয়েছেন?",
     "en": "Have you cleaned the room?"
   },
   {
     "id": 387,
     "category": "ঘর ও দৈনন্দিন কাজ",
     "register": "তুই",
-    "bn": "তুই কি কাপড় ধুতে জানিস?",
+    "bn": "তুই কি কাপড় ধুতে জানিস?",
     "en": "Do you know how to wash clothes?"
   },
   {
     "id": 388,
     "category": "ঘর ও দৈনন্দিন কাজ",
     "register": "তুমি",
-    "bn": "তুমি কি আজ কাপড় ধুবে?",
+    "bn": "তুমি কি আজ কাপড় ধুবে?",
     "en": "Will you wash clothes today?"
   },
   {
     "id": 389,
     "category": "ঘর ও দৈনন্দিন কাজ",
     "register": "আপনি",
-    "bn": "আপনি কি খাওয়ার আগে হাত ধুয়ে নিয়েছেন?",
+    "bn": "আপনি কি খাওয়ার আগে হাত ধুয়ে নিয়েছেন?",
     "en": "Have you washed your hands before eating?"
   },
   {
     "id": 390,
     "category": "ঘর ও দৈনন্দিন কাজ",
     "register": "তুই",
-    "bn": "তুই কি চাবি হারিয়ে ফেলেছিস?",
+    "bn": "তুই কি চাবি হারিয়ে ফেলেছিস?",
     "en": "Did you lose the key?"
   },
   {
@@ -2740,35 +2740,35 @@
     "id": 392,
     "category": "ঘর ও দৈনন্দিন কাজ",
     "register": "আপনি",
-    "bn": "আপনি কি চাবি সঙ্গে নিয়েছেন?",
+    "bn": "আপনি কি চাবি সঙ্গে নিয়েছেন?",
     "en": "Have you taken the key with you?"
   },
   {
     "id": 393,
     "category": "ঘর ও দৈনন্দিন কাজ",
     "register": "তুই",
-    "bn": "তুই কি বিদ্যুৎ বিল দিয়েছিস?",
+    "bn": "তুই কি বিদ্যুৎ বিল দিয়েছিস?",
     "en": "Did you pay the electricity bill?"
   },
   {
     "id": 394,
     "category": "ঘর ও দৈনন্দিন কাজ",
     "register": "তুমি",
-    "bn": "তুমি কি বিদ্যুৎ বিল দিয়ে দিয়েছ?",
+    "bn": "তুমি কি বিদ্যুৎ বিল দিয়ে দিয়েছ?",
     "en": "Have you paid the electricity bill?"
   },
   {
     "id": 395,
     "category": "ঘর ও দৈনন্দিন কাজ",
     "register": "আপনি",
-    "bn": "আপনি কি বকেয়া বিল পরিশোধ করেছেন?",
+    "bn": "আপনি কি বকেয়া বিল পরিশোধ করেছেন?",
     "en": "Have you paid the overdue bills?"
   },
   {
     "id": 396,
     "category": "ঘর ও দৈনন্দিন কাজ",
     "register": "তুই",
-    "bn": "তুই কি গাছগুলোতে পানি দিয়েছিস?",
+    "bn": "তুই কি গাছগুলোতে পানি দিয়েছিস?",
     "en": "Did you water the plants?"
   },
   {
@@ -2789,7 +2789,7 @@
     "id": 399,
     "category": "ঘর ও দৈনন্দিন কাজ",
     "register": "তুই",
-    "bn": "তুই কি লাইট জ্বালিয়ে দিবি?",
+    "bn": "তুই কি লাইট জ্বালিয়ে দিবি?",
     "en": "Will you turn on the light?"
   },
   {
@@ -2803,28 +2803,28 @@
     "id": 401,
     "category": "ঘর ও দৈনন্দিন কাজ",
     "register": "আপনি",
-    "bn": "আপনি কি বাতি নেভিয়ে ঘুমান?",
+    "bn": "আপনি কি বাতি নেভিয়ে ঘুমান?",
     "en": "Do you sleep with the lights off?"
   },
   {
     "id": 402,
     "category": "ঘর ও দৈনন্দিন কাজ",
     "register": "তুই",
-    "bn": "তুই কি আজ ঘর ঝাড়ু দিবি?",
+    "bn": "তুই কি আজ ঘর ঝাড়ু দিবি?",
     "en": "Will you sweep the room today?"
   },
   {
     "id": 403,
     "category": "ঘর ও দৈনন্দিন কাজ",
     "register": "তুমি",
-    "bn": "তুমি কি শনিবার বড় পরিষ্কার করবে?",
+    "bn": "তুমি কি শনিবার বড় পরিষ্কার করবে?",
     "en": "Will you do the big cleaning on Saturday?"
   },
   {
     "id": 404,
     "category": "ঘর ও দৈনন্দিন কাজ",
     "register": "আপনি",
-    "bn": "আপনি কি ময়লাটা ফেলে দিয়েছেন?",
+    "bn": "আপনি কি ময়লাটা ফেলে দিয়েছেন?",
     "en": "Have you thrown out the rubbish?"
   },
   {
@@ -2838,7 +2838,7 @@
     "id": 406,
     "category": "ঘর ও দৈনন্দিন কাজ",
     "register": "তুই",
-    "bn": "তুই কি রান্নায় মাকে সাহায্য করিস?",
+    "bn": "তুই কি রান্নায় মাকে সাহায্য করিস?",
     "en": "Do you help mother with the cooking?"
   },
   {
@@ -2859,7 +2859,7 @@
     "id": 409,
     "category": "ফোন ও মোবাইল",
     "register": "তুই",
-    "bn": "তুই কি ফোনটা চার্জে দিয়েছিস?",
+    "bn": "তুই কি ফোনটা চার্জে দিয়েছিস?",
     "en": "Did you put the phone on charge?"
   },
   {
@@ -2894,7 +2894,7 @@
     "id": 414,
     "category": "ফোন ও মোবাইল",
     "register": "আপনি",
-    "bn": "আপনি কি ওকে হোয়াটসঅ্যাপে মেসেজ পাঠিয়েছেন?",
+    "bn": "আপনি কি ওকে হোয়াটসঅ্যাপে মেসেজ পাঠিয়েছেন?",
     "en": "Have you messaged him on WhatsApp?"
   },
   {
@@ -2908,7 +2908,7 @@
     "id": 416,
     "category": "ফোন ও মোবাইল",
     "register": "তুমি",
-    "bn": "তুমি কি ফোনে নতুন অ্যাপ নামিয়েছ?",
+    "bn": "তুমি কি ফোনে নতুন অ্যাপ নামিয়েছ?",
     "en": "Have you installed a new app on your phone?"
   },
   {
@@ -2943,49 +2943,49 @@
     "id": 421,
     "category": "ফোন ও মোবাইল",
     "register": "তুই",
-    "bn": "তুই কি সোশ্যাল মিডিয়ায় সময় নষ্ট করিস?",
+    "bn": "তুই কি সোশ্যাল মিডিয়ায় সময় নষ্ট করিস?",
     "en": "Do you waste time on social media?"
   },
   {
     "id": 422,
     "category": "ফোন ও মোবাইল",
     "register": "তুমি",
-    "bn": "তুমি কি ফোন নিয়ে গেছিলে?",
+    "bn": "তুমি কি ফোন নিয়ে গেছিলে?",
     "en": "Did you take your phone with you?"
   },
   {
     "id": 423,
     "category": "ফোন ও মোবাইল",
     "register": "আপনি",
-    "bn": "আপনি কি ফোন সবসময় নিঃশব্দে রাখেন?",
+    "bn": "আপনি কি ফোন সবসময় নিঃশব্দে রাখেন?",
     "en": "Do you always keep your phone on silent?"
   },
   {
     "id": 424,
     "category": "ফোন ও মোবাইল",
     "register": "তুই",
-    "bn": "তুই কি আমাকে ছবিগুলো পাঠিয়ে দিবি?",
+    "bn": "তুই কি আমাকে ছবিগুলো পাঠিয়ে দিবি?",
     "en": "Will you send me the photos?"
   },
   {
     "id": 425,
     "category": "ফোন ও মোবাইল",
     "register": "তুমি",
-    "bn": "তুমি কি ওকে ভিডিওটা পাঠিয়েছ?",
+    "bn": "তুমি কি ওকে ভিডিওটা পাঠিয়েছ?",
     "en": "Have you sent him the video?"
   },
   {
     "id": 426,
     "category": "ফোন ও মোবাইল",
     "register": "আপনি",
-    "bn": "আপনি কি ফাইলটা ইমেইলে পাঠিয়ে দেবেন?",
+    "bn": "আপনি কি ফাইলটা ইমেইলে পাঠিয়ে দেবেন?",
     "en": "Will you email me the file?"
   },
   {
     "id": 427,
     "category": "উৎসব ও অনুষ্ঠান",
     "register": "তুই",
-    "bn": "তুই কি পূজায় বাড়ি যাবি?",
+    "bn": "তুই কি পূজায় বাড়ি যাবি?",
     "en": "Are you going home for the Puja?"
   },
   {
@@ -2999,7 +2999,7 @@
     "id": 429,
     "category": "উৎসব ও অনুষ্ঠান",
     "register": "আপনি",
-    "bn": "আপনি কি বিয়ের রিসেপশনে যাবেন?",
+    "bn": "আপনি কি বিয়ের রিসেপশনে যাবেন?",
     "en": "Will you attend the wedding reception?"
   },
   {
@@ -3013,7 +3013,7 @@
     "id": 431,
     "category": "উৎসব ও অনুষ্ঠান",
     "register": "তুমি",
-    "bn": "তুমি কি বিয়ের জন্য নতুন পাঞ্জাবি কিনেছ?",
+    "bn": "তুমি কি বিয়ের জন্য নতুন পাঞ্জাবি কিনেছ?",
     "en": "Have you bought a new panjabi for the wedding?"
   },
   {
@@ -3041,21 +3041,21 @@
     "id": 435,
     "category": "উৎসব ও অনুষ্ঠান",
     "register": "আপনি",
-    "bn": "আপনি কি আমাদের বাড়ির অনুষ্ঠানে উপস্থিত থাকবেন?",
+    "bn": "আপনি কি আমাদের বাড়ির অনুষ্ঠানে উপস্থিত থাকবেন?",
     "en": "Will you grace our house function with your presence?"
   },
   {
     "id": 436,
     "category": "উৎসব ও অনুষ্ঠান",
     "register": "তুই",
-    "bn": "তুই কি শবেবরাতে মসজিদে গিয়েছিলি?",
+    "bn": "তুই কি শবেবরাতে মসজিদে গিয়েছিলি?",
     "en": "Did you go to the mosque on Shab-e-Barat?"
   },
   {
     "id": 437,
     "category": "উৎসব ও অনুষ্ঠান",
     "register": "তুমি",
-    "bn": "তুমি কি বিজয়া দশমীর মেলায় গেছিলে?",
+    "bn": "তুমি কি বিজয়া দশমীর মেলায় গেছিলে?",
     "en": "Did you go to the Vijaya Dashami fair?"
   },
   {
@@ -3069,21 +3069,21 @@
     "id": 439,
     "category": "উৎসব ও অনুষ্ঠান",
     "register": "তুই",
-    "bn": "তুই কি ওদের বিয়েতে যাবি?",
+    "bn": "তুই কি ওদের বিয়েতে যাবি?",
     "en": "Will you go to their wedding?"
   },
   {
     "id": 440,
     "category": "উৎসব ও অনুষ্ঠান",
     "register": "তুমি",
-    "bn": "তুমি কি বিয়ের দাওয়াত পেয়েছ?",
+    "bn": "তুমি কি বিয়ের দাওয়াত পেয়েছ?",
     "en": "Have you been invited to the wedding?"
   },
   {
     "id": 441,
     "category": "উৎসব ও অনুষ্ঠান",
     "register": "আপনি",
-    "bn": "আপনি কি বিয়ের খাবারে আসবেন?",
+    "bn": "আপনি কি বিয়ের খাবারে আসবেন?",
     "en": "Will you come to the wedding feast?"
   },
   {
@@ -3097,7 +3097,7 @@
     "id": 443,
     "category": "উৎসব ও অনুষ্ঠান",
     "register": "তুমি",
-    "bn": "তুমি কি পূজায় উপস্থিত ছিলে?",
+    "bn": "তুমি কি পূজায় উপস্থিত ছিলে?",
     "en": "Were you present at the Puja?"
   },
   {
@@ -3181,21 +3181,21 @@
     "id": 455,
     "category": "সাহায্য ও সান্ত্বনা",
     "register": "তুমি",
-    "bn": "তুমি যাই করো, মন দিয়ে করো।",
+    "bn": "তুমি যাই করো, মন দিয়ে করো।",
     "en": "Whatever you do, do it with your heart."
   },
   {
     "id": 456,
     "category": "সাহায্য ও সান্ত্বনা",
     "register": "আপনি",
-    "bn": "আপনি যা করবেন, মন দিয়ে করবেন।",
+    "bn": "আপনি যা করবেন, মন দিয়ে করবেন।",
     "en": "Whatever you do, do it wholeheartedly."
   },
   {
     "id": 457,
     "category": "সাহায্য ও সান্ত্বনা",
     "register": "তুই",
-    "bn": "তুই ওকে বাড়ির কাজে সাহায্য করবি তো?",
+    "bn": "তুই ওকে বাড়ির কাজে সাহায্য করবি তো?",
     "en": "You will help him with the housework, won't you?"
   },
   {
@@ -3277,63 +3277,63 @@
   },
   {
     "id": 469,
-    "category": "অতিথিপরায়ণ",
+    "category": "অতিথিপরায়ণ",
     "register": "তুই",
-    "bn": "তুই কি অতিথিদের জন্য ঘরটা গুছিয়ে রেখেছিস?",
+    "bn": "তুই কি অতিথিদের জন্য ঘরটা গুছিয়ে রেখেছিস?",
     "en": "Did you tidy the room for the guests?"
   },
   {
     "id": 470,
-    "category": "অতিথিপরায়ণ",
+    "category": "অতিথিপরায়ণ",
     "register": "তুমি",
-    "bn": "তুমি কি মেহমানদের জন্য চা বানিয়েছ?",
+    "bn": "তুমি কি মেহমানদের জন্য চা বানিয়েছ?",
     "en": "Have you made tea for the guests?"
   },
   {
     "id": 471,
-    "category": "অতিথিপরায়ণ",
+    "category": "অতিথিপরায়ণ",
     "register": "আপনি",
-    "bn": "আপনি কি মেহমানদের খেয়ে যেতে বলবেন?",
+    "bn": "আপনি কি মেহমানদের খেয়ে যেতে বলবেন?",
     "en": "Will you ask the guests to have some food?"
   },
   {
     "id": 472,
-    "category": "অতিথিপরায়ণ",
+    "category": "অতিথিপরায়ণ",
     "register": "তুই",
-    "bn": "তুই ওদের ভালো করে বিদায় দে।",
+    "bn": "তুই ওদের ভালো করে বিদায় দে।",
     "en": "See them off properly."
   },
   {
     "id": 473,
-    "category": "অতিথিপরায়ণ",
+    "category": "অতিথিপরায়ণ",
     "register": "তুমি",
-    "bn": "তুমি ওদের গেট পর্যন্ত ছেড়ে দাও।",
+    "bn": "তুমি ওদের গেট পর্যন্ত ছেড়ে দাও।",
     "en": "See them off to the gate."
   },
   {
     "id": 474,
-    "category": "অতিথিপরায়ণ",
+    "category": "অতিথিপরায়ণ",
     "register": "আপনি",
-    "bn": "আপনি ওদের স্টেশন পর্যন্ত এগিয়ে দিন।",
+    "bn": "আপনি ওদের স্টেশন পর্যন্ত এগিয়ে দিন।",
     "en": "Please see them off at the station."
   },
   {
     "id": 475,
-    "category": "অতিথিপরায়ণ",
+    "category": "অতিথিপরায়ণ",
     "register": "তুই",
     "bn": "তুই কি রান্নাঘর থেকে মিষ্টি এনেছিস?",
     "en": "Did you bring sweets from the kitchen?"
   },
   {
     "id": 476,
-    "category": "অতিথিপরায়ণ",
+    "category": "অতিথিপরায়ণ",
     "register": "তুমি",
     "bn": "তুমি কি ওদের জন্য পানি এনে দেবে?",
     "en": "Will you bring them some water?"
   },
   {
     "id": 477,
-    "category": "অতিথিপরায়ণ",
+    "category": "অতিথিপরায়ণ",
     "register": "আপনি",
     "bn": "আপনি কি মেহমানদের সেবাযত্ন নেবেন?",
     "en": "Will you look after the guests?"
@@ -3363,7 +3363,7 @@
     "id": 481,
     "category": "খেলাধুলা ও শখ",
     "register": "তুই",
-    "bn": "তুই কি সন্ধ্যায় ফুটবল খেলিস?",
+    "bn": "তুই কি সন্ধ্যায় ফুটবল খেলিস?",
     "en": "Do you play football in the evening?"
   },
   {
@@ -3391,7 +3391,7 @@
     "id": 485,
     "category": "খেলাধুলা ও শখ",
     "register": "তুমি",
-    "bn": "তুমি কি দাবায় পারদর্শী?",
+    "bn": "তুমি কি দাবায় পারদর্শী?",
     "en": "Are you good at chess?"
   },
   {
@@ -3440,21 +3440,21 @@
     "id": 492,
     "category": "খেলাধুলা ও শখ",
     "register": "তুই",
-    "bn": "তুই কি গল্পের বই পড়িস?",
+    "bn": "তুই কি গল্পের বই পড়িস?",
     "en": "Do you read storybooks?"
   },
   {
     "id": 493,
     "category": "খেলাধুলা ও শখ",
     "register": "তুমি",
-    "bn": "তুমি কি উপন্যাস পড়তে ভালোবাসো?",
+    "bn": "তুমি কি উপন্যাস পড়তে ভালোবাসো?",
     "en": "Do you love reading novels?"
   },
   {
     "id": 494,
     "category": "খেলাধুলা ও শখ",
     "register": "আপনি",
-    "bn": "আপনি কি ইতিহাসের বই পড়েন?",
+    "bn": "আপনি কি ইতিহাসের বই পড়েন?",
     "en": "Do you read history books?"
   },
   {
@@ -3482,28 +3482,28 @@
     "id": 498,
     "category": "দৈনন্দিন ছোট মুহূর্ত",
     "register": "তুই",
-    "bn": "তুই একটু তাড়াতাড়ি কর, রে।",
+    "bn": "তুই একটু তাড়াতাড়ি কর, রে।",
     "en": "Hurry up a bit."
   },
   {
     "id": 499,
     "category": "দৈনন্দিন ছোট মুহূর্ত",
     "register": "তুমি",
-    "bn": "তুমি একটু তাড়াতাড়ি করো।",
+    "bn": "তুমি একটু তাড়াতাড়ি করো।",
     "en": "Please hurry up."
   },
   {
     "id": 500,
     "category": "দৈনন্দিন ছোট মুহূর্ত",
     "register": "আপনি",
-    "bn": "আপনি একটু তাড়াতাড়ি করবেন।",
+    "bn": "আপনি একটু তাড়াতাড়ি করবেন।",
     "en": "Please hurry up a bit."
   },
   {
     "id": 501,
     "category": "দৈনন্দিন ছোট মুহূর্ত",
     "register": "তুই",
-    "bn": "তুই কি আমাকে নিয়ে মজা করছিস?",
+    "bn": "তুই কি আমাকে নিয়ে মজা করছিস?",
     "en": "Are you making fun of me?"
   },
   {
@@ -3517,7 +3517,7 @@
     "id": 503,
     "category": "দৈনন্দিন ছোট মুহূর্ত",
     "register": "আপনি",
-    "bn": "আপনি কি আমাকে নিয়ে মজা করছেন?",
+    "bn": "আপনি কি আমাকে নিয়ে মজা করছেন?",
     "en": "Are you making fun of me?"
   },
   {
@@ -3545,14 +3545,14 @@
     "id": 507,
     "category": "দৈনন্দিন ছোট মুহূর্ত",
     "register": "তুই",
-    "bn": "তুই আজ কটায় উঠেছিস?",
+    "bn": "তুই আজ কটায় উঠেছিস?",
     "en": "What time did you get up today?"
   },
   {
     "id": 508,
     "category": "দৈনন্দিন ছোট মুহূর্ত",
     "register": "তুমি",
-    "bn": "তুমি আজ কটায় উঠেছ?",
+    "bn": "তুমি আজ কটায় উঠেছ?",
     "en": "What time did you get up today?"
   },
   {
@@ -3566,42 +3566,42 @@
     "id": 510,
     "category": "দৈনন্দিন ছোট মুহূর্ত",
     "register": "তুই",
-    "bn": "তুই কি ব্রেকফাস্ট খেয়েছিস?",
+    "bn": "তুই কি ব্রেকফাস্ট খেয়েছিস?",
     "en": "Have you had breakfast?"
   },
   {
     "id": 511,
     "category": "দৈনন্দিন ছোট মুহূর্ত",
     "register": "তুমি",
-    "bn": "তুমি কি ব্রেকফাস্ট খেয়েছ?",
+    "bn": "তুমি কি ব্রেকফাস্ট খেয়েছ?",
     "en": "Have you had your breakfast?"
   },
   {
     "id": 512,
     "category": "দৈনন্দিন ছোট মুহূর্ত",
     "register": "আপনি",
-    "bn": "আপনি কি সকালের খাবার খেয়েছেন?",
+    "bn": "আপনি কি সকালের খাবার খেয়েছেন?",
     "en": "Have you had your breakfast?"
   },
   {
     "id": 513,
     "category": "দৈনন্দিন ছোট মুহূর্ত",
     "register": "তুই",
-    "bn": "তুই কি ওর সঙ্গে সিনেমায় গিয়েছিলি?",
+    "bn": "তুই কি ওর সঙ্গে সিনেমায় গিয়েছিলি?",
     "en": "Did you go to the movies with him?"
   },
   {
     "id": 514,
     "category": "দৈনন্দিন ছোট মুহূর্ত",
     "register": "তুমি",
-    "bn": "তুমি কি ওর সঙ্গে সিনেমা দেখতে গিয়েছিলে?",
+    "bn": "তুমি কি ওর সঙ্গে সিনেমা দেখতে গিয়েছিলে?",
     "en": "Did you go to see a movie with him?"
   },
   {
     "id": 515,
     "category": "দৈনন্দিন ছোট মুহূর্ত",
     "register": "আপনি",
-    "bn": "আপনি কি প্রায়ই সিনেমা দেখতে যান?",
+    "bn": "আপনি কি প্রায়ই সিনেমা দেখতে যান?",
     "en": "Do you often go to the movies?"
   },
   {
@@ -3615,28 +3615,28 @@
     "id": 517,
     "category": "দৈনন্দিন ছোট মুহূর্ত",
     "register": "তুমি",
-    "bn": "তুমি কি আজকের পত্রিকা পড়েছ?",
+    "bn": "তুমি কি আজকের পত্রিকা পড়েছ?",
     "en": "Have you read today's paper?"
   },
   {
     "id": 518,
     "category": "দৈনন্দিন ছোট মুহূর্ত",
     "register": "আপনি",
-    "bn": "আপনি কি আজকের পত্রিকা পড়েছেন?",
+    "bn": "আপনি কি আজকের পত্রিকা পড়েছেন?",
     "en": "Have you read today's paper?"
   },
   {
     "id": 519,
     "category": "দৈনন্দিন ছোট মুহূর্ত",
     "register": "তুই",
-    "bn": "তুই একটু ছায়ায় বোস, গরম অনেক।",
+    "bn": "তুই একটু ছায়ায় বোস, গরম অনেক।",
     "en": "Sit in the shade for a while; it is very hot."
   },
   {
     "id": 520,
     "category": "দৈনন্দিন ছোট মুহূর্ত",
     "register": "তুমি",
-    "bn": "তুমি একটু ছায়ায় বসো, প্রচণ্ড গরম।",
+    "bn": "তুমি একটু ছায়ায় বসো, প্রচণ্ড গরম।",
     "en": "Sit in the shade a bit; it is terribly hot."
   },
   {
@@ -3650,42 +3650,42 @@
     "id": 522,
     "category": "দৈনন্দিন ছোট মুহূর্ত",
     "register": "তুই",
-    "bn": "তুই কি আমাকে ছেড়ে চলে যাবি?",
+    "bn": "তুই কি আমাকে ছেড়ে চলে যাবি?",
     "en": "Will you leave me and go?"
   },
   {
     "id": 523,
     "category": "দৈনন্দিন ছোট মুহূর্ত",
     "register": "তুমি",
-    "bn": "তুমি কি আমাকে ছেড়ে চলে যাবে?",
+    "bn": "তুমি কি আমাকে ছেড়ে চলে যাবে?",
     "en": "Will you leave me behind?"
   },
   {
     "id": 524,
     "category": "দৈনন্দিন ছোট মুহূর্ত",
     "register": "আপনি",
-    "bn": "আপনি কি আমাকে ছেড়ে চলে যাবেন?",
+    "bn": "আপনি কি আমাকে ছেড়ে চলে যাবেন?",
     "en": "Will you leave me behind?"
   },
   {
     "id": 525,
     "category": "দৈনন্দিন ছোট মুহূর্ত",
     "register": "তুই",
-    "bn": "তুই কি আবার ওর বাড়ি যাবি?",
+    "bn": "তুই কি আবার ওর বাড়ি যাবি?",
     "en": "Will you go to his place again?"
   },
   {
     "id": 526,
     "category": "দৈনন্দিন ছোট মুহূর্ত",
     "register": "তুমি",
-    "bn": "তুমি কি আবার ওর বাড়ি যাবে?",
+    "bn": "তুমি কি আবার ওর বাড়ি যাবে?",
     "en": "Will you visit his place again?"
   },
   {
     "id": 527,
     "category": "দৈনন্দিন ছোট মুহূর্ত",
     "register": "আপনি",
-    "bn": "আপনি কি আবার ওর বাড়ি যাবেন?",
+    "bn": "আপনি কি আবার ওর বাড়ি যাবেন?",
     "en": "Will you go to his place again?"
   },
   {
