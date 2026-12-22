@@ -30,9 +30,9 @@ TOKENIZER_DIR = os.getenv("ANUKOM_TOKENIZER_DIR", str(ROOT / "models" / "nllb-60
 LID_MODEL = os.getenv("ANUKOM_LID_MODEL", str(ROOT / "models" / "lid" / "lid.176.ftz"))
 MT5_DIR = os.getenv("ANUKOM_MT5_DIR", str(ROOT / "models" / "mt5-base"))
 
-ENGINE_MT5_RUN2 = "mT5 500k run2 (+4k, best, Apache-2.0)"
-ENGINE_MT5_RESUME = "mT5 500k resume (10k, Apache-2.0)"
-ENGINE_MT5_CLEAN = "mT5-clean (171k, Apache-2.0)"
+ENGINE_MT5_RUN2 = "mT5 500k run2 (research-only)"
+ENGINE_MT5_RESUME = "mT5 500k resume (research-only)"
+ENGINE_MT5_CLEAN = "mT5-clean 171k (research-only)"
 ENGINE_NLLB = "NLLB-600M (research, non-commercial)"
 ENGINE_CHOICES = [ENGINE_MT5_RUN2, ENGINE_MT5_RESUME, ENGINE_MT5_CLEAN, ENGINE_NLLB]
 
@@ -181,7 +181,8 @@ def build_demo() -> gr.Blocks:
 
 **EN / ZH / JA / KO → Bangla**
 
-- **ডিফল্ট (সেরা) ইঞ্জিন:** `mT5-base + LoRA 500k run2` (+৪k step, মোট ২৩,৩৭৫; Apache-2.0)
+- **ডিফল্ট ইঞ্জিন:** `mT5-base + LoRA 500k run2` — **research-only**, রিলিজের জন্য নয়।
+- **রিলিজ ট্র্যাক:** license-clean ১৫৪k ডেটার নতুন adapter শীঘ্রই; কোড/অ্যাডাপ্টার CC0-1.0, weights Apache-2.0।
 - **FLORES+ devtest (২০০/ভাষা, NFC):** chrF++ en **22.88** / zh **20.59** / ja **21.43** / ko **20.20** · ALL chrF++ **21.27**, COMET **0.6420**
 - তুলনার জন্য পুরোনো অ্যাডাপ্টার (`500k resume`, `mT5-clean`) ও `NLLB-600M CT2 INT8` (research-only, COMET 0.8139) ড্রপডাউনে আছে।
 """
@@ -235,7 +236,7 @@ def build_demo() -> gr.Blocks:
 - Numbers/names/code are preserved best-effort; warnings show when entity check fails.
 - mT5 engines share one base model; switching engines is fast. First request loads the model (~15s).
 - Scores are on the 800-sentence FLORES+ subset (200 per language), NFC-normalized. Models may make mistakes.
-- NLLB engine is a non-commercial research baseline; Apache track is the mT5 adapters.
+- 500k mT5 adapters and NLLB are research-only (NLLB is CC-BY-NC-4.0); the release track is the clean-data adapter described in `MODEL_CARD.md`.
 """
         )
     return demo

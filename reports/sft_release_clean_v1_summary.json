@@ -1,0 +1,53 @@
+{
+  "input": "/home/joy/projects/onucom/kaggle/data-release-clean/train_release_clean_mix.jsonl",
+  "out": "/home/joy/projects/onucom/data/sft_release_clean_v1.jsonl",
+  "dev_out": "/home/joy/projects/onucom/data/sft_release_clean_v1.dev.jsonl",
+  "seed": 42,
+  "dev_frac": 0.02,
+  "input_rows": 154293,
+  "kept_rows": 154140,
+  "train": {
+    "total": 151057,
+    "by_lang": {
+      "zh": 18147,
+      "en": 107792,
+      "ja": 20458,
+      "ko": 4660
+    },
+    "by_license": {
+      "CC-BY-4.0": 99870,
+      "CC-BY-SA-4.0": 51187
+    },
+    "by_corpus": {
+      "ALT": 24718,
+      "WikiMatrix": 51187,
+      "Anuvaad": 75152
+    }
+  },
+  "dev": {
+    "total": 3083,
+    "by_lang": {
+      "en": 2200,
+      "ko": 95,
+      "ja": 418,
+      "zh": 370
+    },
+    "by_license": {
+      "CC-BY-4.0": 2051,
+      "CC-BY-SA-4.0": 1032
+    },
+    "by_corpus": {
+      "Anuvaad": 1544,
+      "WikiMatrix": 1032,
+      "ALT": 507
+    }
+  },
+  "dropped": {
+    "short_source": 147,
+    "low_bengali": 4,
+    "eval_overlap": 2
+  },
+  "nfc_replacements": 284871,
+  "eval_sources": 10557,
+  "license_note": "All rows are Anuvaad/ALT CC-BY-4.0 or WikiMatrix CC-BY-SA-4.0; retain ATTRIBUTION.md and upstream notices when redistributing."
+}

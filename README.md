@@ -18,7 +18,7 @@
 | `data/raw/` … | আসল ডেটা (git-ignored) |
 | `eval/`, `reports/` | বেঞ্চমার্ক ও রিপোর্ট |
 | `docs/` | [সেটআপ](docs/SETUP.md), [স্টাইল গাইড](docs/style_guide.md), [অ্যানোটেশন স্পেক](docs/annotation_spec.md), [ক্লাউড GPU](docs/CLOUD_GPU.md), [AWS GPU](docs/AWS_GPU.md) |
-| `app.py` | Gradio ডেমো: ডিফল্ট `mT5 500k run2 + LoRA` (Apache ট্র্যাক); পুরোনো mT5 অ্যাডাপ্টার ও `NLLB-600M` (CTranslate2 INT8) তুলনার জন্য |
+| `app.py` | Gradio ডেমো: ডিফল্ট `mT5 500k run2` (**research-only**); পুরোনো mT5 অ্যাডাপ্টার ও `NLLB-600M` (CTranslate2 INT8) তুলনার জন্য |
 | `eval/` | chrF++/BLEU + COMET (`eval/eval_comet.py`) মূল্যায়ন |
 
 ## দ্রুত শুরু
@@ -49,10 +49,20 @@ python scripts/prepare_opus_cjk.py
 
 - **মান > পরিমাণ।** প্রতিটি ডেটাসেটের উৎস, লাইসেন্স ও ফিল্টার-ভার্সন `data/manifests/`-এ থাকবে।
 - **পরিমাপ না করে প্রশিক্ষণ নয়।** FLORES+/IN22/ALT এবং নিজস্ব গোল্ড সেট কখনো ট্রেনে যাবে না।
-- **লাইসেন্স-নিরাপদ রিলিজ।** নিজের কোড ও ওজন Apache-2.0; NLLB-র CC-BY-NC ওজন রিলিজে নয়।
+- **লাইসেন্স-নিরাপদ রিলিজ।** কোড ও LoRA অ্যাডাপ্টার CC0-1.0; রিলিজ মডেল-ওজন Apache-2.0 (mT5 base); ৫০০k research অ্যাডাপ্টার ও NLLB-র CC-BY-NC ওজন রিলিজে নয়।
 - **বড় ফাইল git-এ নয়।** `data/`, `checkpoints/`, `logs/` বাদ।
+
+## রিলিজ ট্র্যাক (license-clean)
+
+- **ডেটা:** `kaggle/data-release-clean/train_release_clean_mix.jsonl` → `data/sft_release_clean_v1.jsonl` (১,৫১,০৫৭ train / ৩,০৮৩ dev; Anuvaad CC-BY-4.0 + ALT CC-BY-4.0 + WikiMatrix CC-BY-SA-4.0)।
+- **ট্রেনিং:** `scripts/train_release_clean.py` — বেস mT5-base থেকে **নতুন** LoRA; ৫০০k research অ্যাডাপ্টার থেকে init নয়।
+- **মূল্যায়ন:** ট্রেনিং শেষে FLORES+ ৮০০-বাক্যের subset-এ chrF++/BLEU/COMET; বিস্তারিত `reports/release_clean_plan.md`।
 
 ## লাইসেন্স
 
-কোড ও নিজের মডেল-ওজন: **Apache-2.0**।  
-তৃতীয় পক্ষের ডেটা/মডেল তাদের নিজ নিজ লাইসেন্সের অধীন — প্রতিটির রেকর্ড `data/cards/`-এ।
+- কোড, স্ক্রিপ্ট ও LoRA অ্যাডাপ্টার: **CC0-1.0** (`LICENSE`)।
+- বেস mT5 + combined model weights: **Apache-2.0** (`LICENSE-MODEL`)।
+- Release ডেটা: upstream শর্ত (CC-BY-4.0 / CC-BY-SA-4.0) — `ATTRIBUTION.md`।
+- ৫০০k research অ্যাডাপ্টার ও NLLB-600M: **research-only**, রিলিজ আর্টিফ্যাক্টে নয়।
+
+তৃতীয় পক্ষের ডেটা/মডেল তাদের নিজ নিজ লাইসেন্সের অধীন — বিস্তারিত `ATTRIBUTION.md`, `NOTICE` ও `MODEL_CARD.md`-এ।

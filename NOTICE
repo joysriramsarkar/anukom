@@ -1,0 +1,25 @@
+Anukom — Bengali translation project
+Copyright 2026 Joy Sriram Sarkar
+
+License scope
+-------------
+1. Original source code, scripts, documentation and the Anukom LoRA adapter
+   delta are released under CC0 1.0 Universal (see LICENSE).
+
+2. The release model is built on google/mt5-base, Copyright Google LLC,
+   licensed under the Apache License, Version 2.0 (see LICENSE-MODEL).
+   The combined model weights are distributed under Apache-2.0; the mT5
+   copyright, NOTICE and patent terms remain in force.
+
+3. Training data for the release adapter comes from Anuvaad (CC-BY-4.0),
+   ALT (CC-BY-4.0) and WikiMatrix (CC-BY-SA-4.0). Attribution and
+   share-alike obligations for the data are described in ATTRIBUTION.md.
+   The data itself is not relicensed by this repository.
+
+4. The 500k research adapter (SFT mixture containing Samanantar
+   CC-BY-NC-4.0, BPCC/unknown-provenance rows and AI-generated rows) and the
+   NLLB-600M engine are research-only and are NOT part of the release
+   artifact. Do not redistribute their weights or derived artifacts.
+
+If you use Anukom, please cite the project and the upstream datasets listed
+in ATTRIBUTION.md.
