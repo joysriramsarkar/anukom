@@ -1,0 +1,71 @@
+{
+  "ja_bn_arena_merged": {
+    "source_dataset": "bn_ja_arena_merged",
+    "source_files": 11,
+    "out_path": "data/unified/verification_large/cjk_unverified/inputs/ja_bn_arena_merged.jsonl",
+    "rows": 101301,
+    "unique_ids": 101301,
+    "duplicate_ids": 0,
+    "nukta_repairs": 384096,
+    "missing_source": 0,
+    "missing_target": 0,
+    "src_lang": "ja",
+    "tgt_lang": "bn",
+    "source_fields": [
+      "bn",
+      "category",
+      "id",
+      "ja",
+      "original",
+      "source_lang"
+    ],
+    "provenance_class": "ai_generated_prompted"
+  },
+  "ja_bn_batches": {
+    "source_dataset": "bn_ja_batches",
+    "source_files": 1,
+    "out_path": "data/unified/verification_large/cjk_unverified/inputs/ja_bn_batches.jsonl",
+    "rows": 1999,
+    "unique_ids": 1999,
+    "duplicate_ids": 0,
+    "nukta_repairs": 4363,
+    "missing_source": 0,
+    "missing_target": 0,
+    "src_lang": "ja",
+    "tgt_lang": "bn",
+    "source_fields": [
+      "bn",
+      "category",
+      "id",
+      "ja",
+      "source_file"
+    ],
+    "provenance_class": "ai_generated_prompted"
+  },
+  "ko_bn_chunks": {
+    "source_dataset": "bn_ko",
+    "source_files": 1,
+    "out_path": "data/unified/verification_large/cjk_unverified/inputs/ko_bn_chunks.jsonl",
+    "rows": 10000,
+    "unique_ids": 10000,
+    "duplicate_ids": 0,
+    "nukta_repairs": 15130,
+    "missing_source": 0,
+    "missing_target": 0,
+    "src_lang": "ko",
+    "tgt_lang": "bn",
+    "source_fields": [
+      "bn",
+      "category",
+      "domain",
+      "id",
+      "ko",
+      "provenance",
+      "register",
+      "src_lang",
+      "style",
+      "tgt_lang"
+    ],
+    "provenance_class": "ai_generated_prompted"
+  }
+}

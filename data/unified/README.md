@@ -80,7 +80,7 @@ Curated bn-ja total: **3,481** pairs
 - **`en_bn_high` + `en_bn_borderline` (5,677,355 rows): complete** via `gemini-decision-2` Decisions on the free-tier multikey run (`verification_large/en-bn/decisions/prod`, 11,355/11,355 chunks). Merged into `verified/en-bn/by_quality/`: `very_good` **1,639,444** | `medium` **1,424,145** | `rejected` **2,613,766** (`by_quality/summary.json`).
 - **`en_bn_low`** (1,636,541 rows): only the first **9,788** verified (`very_good`: 9,183 | `rejected`: 605; `reports/en_bn_low_verification_summary.json`); the rest is pending.
 - **`en_bn_verified.jsonl`** currently holds only the old low-tier verified subset (9,183 rows), not the full merge.
-- **Unverified 10k-pair JSON chunks:** `unverified_chunks/` (`bn_ko`: 10,000 | `bn_ja_arena_merged`: 101,301 | `bn_ja_batches`: 1,999 | `en_bn_borderline`: 502,152). The `en_bn_borderline` chunks are a stale pre-Decisions snapshot; the prod decisions supersede them. See `unverified_chunks/manifest.json`.
+- **AI-generated CJK chunks (113,300 rows): verified 22 Dec 2026** with `gemini-decision-2` (ja 103,300 = arena 101,301 + batches 1,999; ko 10,000). Merged verdicts: `very_good` **57,163** | `medium` **33,375** | `rejected` **21,262**; 1,500 ja rows remain pending (3 chunks hit free-tier 429). Inputs/manifest: `verification_large/cjk_unverified/`. The only remaining unverified chunk dump is `unverified_chunks/en_bn_borderline` (502,152), a stale pre-Decisions snapshot superseded by the prod decisions. See `unverified_chunks/manifest.json`.
 
 ## 6. Coverage notes
 

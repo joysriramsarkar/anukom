@@ -22,18 +22,21 @@
     "data/unified/verified/ja-bn/by_quality/very_good/ja_bn.jsonl",
     "data/unified/verified/ko-bn/by_quality/very_good/ko_bn.jsonl",
     "data/unified/verified/ko-bn/by_quality/very_good/ko_bn_100001_110000.jsonl",
-    "data/unified/verified/zh-bn/by_quality/very_good/zh_bn.jsonl"
+    "data/unified/verified/zh-bn/by_quality/very_good/zh_bn.jsonl",
+    "data/unified/verification_large/cjk_unverified/by_quality/very_good/ja_bn_arena_merged.jsonl",
+    "data/unified/verification_large/cjk_unverified/by_quality/very_good/ja_bn_batches.jsonl",
+    "data/unified/verification_large/cjk_unverified/by_quality/very_good/ko_bn_chunks.jsonl"
   ],
-  "rows_read": 1702761,
-  "rows_kept": 633546,
+  "rows_read": 1759924,
+  "rows_kept": 637974,
   "release_license_eligible": 54577,
   "kept_by_quality": {
-    "very_good": 633546
+    "very_good": 637974
   },
   "kept_by_lang": {
     "en": 578623,
-    "ja": 23543,
-    "ko": 15172,
+    "ja": 27398,
+    "ko": 15745,
     "zh": 16208
   },
   "kept_by_license": {
@@ -50,14 +53,14 @@
     "CC-BY-SA-4.0": 30581,
     "CC-BY-NC-4.0": 96815,
     "CC-BY-4.0 (BPCC packaging; verify source)": 31301,
-    "?": 4427
+    "?": 8855
   },
   "dropped": {
-    "length": 14178,
-    "low_confidence": 1019236,
+    "length": 14185,
+    "low_confidence": 1069472,
     "decontam": 26,
-    "duplicate": 22274,
-    "flag:number_mismatch": 5197,
+    "duplicate": 24483,
+    "flag:number_mismatch": 5439,
     "flag:unbalanced_curly_quotes": 195,
     "flag:number_mismatch,unbalanced_curly_quotes": 6,
     "flag:assamese_char_target": 6,
@@ -117,6 +120,10 @@
     "flag:foreign_hebrew,latin_words_source,unbalanced_quotes": 1,
     "flag:cjk_in_target,hangul_in_target": 1,
     "flag:foreign_thai": 1,
-    "flag:cjk_in_target,kana_in_zh_source,unbalanced_quotes": 1
+    "flag:cjk_in_target,kana_in_zh_source,unbalanced_quotes": 1,
+    "flag:long_target": 1,
+    "flag:long_target,number_mismatch": 1,
+    "flag:latin_word_target": 38,
+    "flag:latin_word_target,number_mismatch": 1
   }
 }

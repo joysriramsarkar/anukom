@@ -1,0 +1,183 @@
+{
+  "model": "gemini-decision-2",
+  "prompt_version": "ja-bn-decisions-v1",
+  "prompt_sha256": "d96d02ee45ee36134ead38110b5eb9cf7733bd61e71ac50ccad9cdb3a74faa26",
+  "total_rows": 103300,
+  "rows_done": 91300,
+  "pending_rows": 12000,
+  "done_chunks": 183,
+  "failed_chunks": 3,
+  "skipped_chunks": 21,
+  "counts": {
+    "very_good": 45200,
+    "medium": 25357,
+    "rejected": 20743
+  },
+  "local_qa_rejects": 1,
+  "legacy_reused_rows": 0,
+  "run_label": "cjk-free-multikey",
+  "legacy_index": null,
+  "workers": 11,
+  "batch_size": 100,
+  "chunk_size": 500,
+  "usage": {
+    "api_calls": 917,
+    "rows_sent": 91599,
+    "input_tokens": 13878511,
+    "output_tokens": 0,
+    "total_tokens": 13878511,
+    "api_elapsed_s": 2039.36,
+    "avg_input_tokens_per_row": 151.51,
+    "cost_usd": 0.0,
+    "price_per_m_input_tokens_usd": 0.0
+  },
+  "cost_usd": 0.0,
+  "price_per_m_input_tokens_usd": 0.0,
+  "budget_usd": 0.0,
+  "budget_stopped": false,
+  "max_rows_stopped": false,
+  "reserved_usd": 0.0,
+  "key_stats": {
+    "opencode:Gemini API key": {
+      "label": "opencode:Gemini API key",
+      "key_fingerprint": "d168047a07",
+      "api_calls": 85,
+      "rows_sent": 8500,
+      "input_tokens": 1273202,
+      "api_elapsed_s": 191.16,
+      "failed_chunks": 0
+    },
+    "extra:01-বাংলা৭": {
+      "label": "extra:01-বাংলা৭",
+      "key_fingerprint": "aea181d98e",
+      "api_calls": 85,
+      "rows_sent": 8500,
+      "input_tokens": 1324179,
+      "api_elapsed_s": 188.46,
+      "failed_chunks": 0
+    },
+    "extra:02-8": {
+      "label": "extra:02-8",
+      "key_fingerprint": "5fb0a5fa38",
+      "api_calls": 85,
+      "rows_sent": 8500,
+      "input_tokens": 1326253,
+      "api_elapsed_s": 228.77,
+      "failed_chunks": 0
+    },
+    "extra:03-বাংলা৫": {
+      "label": "extra:03-বাংলা৫",
+      "key_fingerprint": "e685bb191a",
+      "api_calls": 85,
+      "rows_sent": 8500,
+      "input_tokens": 1244631,
+      "api_elapsed_s": 173.95,
+      "failed_chunks": 0
+    },
+    "extra:04-বাংলা১০": {
+      "label": "extra:04-বাংলা১০",
+      "key_fingerprint": "808375b9bd",
+      "api_calls": 85,
+      "rows_sent": 8500,
+      "input_tokens": 1288491,
+      "api_elapsed_s": 172.61,
+      "failed_chunks": 0
+    },
+    "extra:05-টম_ওকে": {
+      "label": "extra:05-টম_ওকে",
+      "key_fingerprint": "a6f085c27d",
+      "api_calls": 81,
+      "rows_sent": 8001,
+      "input_tokens": 1212653,
+      "api_elapsed_s": 188.71,
+      "failed_chunks": 0
+    },
+    "extra:06-টম_সাইক্লোন": {
+      "label": "extra:06-টম_সাইক্লোন",
+      "key_fingerprint": "67f5b3d227",
+      "api_calls": 81,
+      "rows_sent": 8100,
+      "input_tokens": 1260603,
+      "api_elapsed_s": 150.69,
+      "failed_chunks": 0
+    },
+    "extra:07-হুকা": {
+      "label": "extra:07-হুকা",
+      "key_fingerprint": "bd9c0ed6e1",
+      "api_calls": 85,
+      "rows_sent": 8500,
+      "input_tokens": 1306474,
+      "api_elapsed_s": 186.13,
+      "failed_chunks": 0
+    },
+    "extra:08-বাংলা৬": {
+      "label": "extra:08-বাংলা৬",
+      "key_fingerprint": "cf2a626297",
+      "api_calls": 80,
+      "rows_sent": 7999,
+      "input_tokens": 1188283,
+      "api_elapsed_s": 189.89,
+      "failed_chunks": 0
+    },
+    "extra:09-বাংলা১৩": {
+      "label": "extra:09-বাংলা১৩",
+      "key_fingerprint": "0c6f7baf5d",
+      "api_calls": 85,
+      "rows_sent": 8499,
+      "input_tokens": 1239795,
+      "api_elapsed_s": 181.61,
+      "failed_chunks": 0
+    },
+    "extra:10-শিলিগুড়ি": {
+      "label": "extra:10-শিলিগুড়ি",
+      "key_fingerprint": "621043863d",
+      "api_calls": 80,
+      "rows_sent": 8000,
+      "input_tokens": 1213947,
+      "api_elapsed_s": 187.35,
+      "failed_chunks": 0
+    }
+  },
+  "failed_chunk_details": [
+    {
+      "input": "ja_bn_arena_merged",
+      "chunk": 183,
+      "error": "RuntimeError: HTTP 429: Rate limit exceeded for model gemini-decision-2 (limit: 50000 input tokens per minute on Free Tier). Please retry in 58s or upgrade your tier at https://aistudio.google.com/rate-limit.",
+      "at": 1797948781
+    },
+    {
+      "input": "ja_bn_arena_merged",
+      "chunk": 181,
+      "error": "RuntimeError: HTTP 429: Rate limit exceeded for model gemini-decision-2 (limit: 50000 input tokens per minute on Free Tier). Please retry in 58s or upgrade your tier at https://aistudio.google.com/rate-limit.",
+      "at": 1797948841
+    },
+    {
+      "input": "ja_bn_arena_merged",
+      "chunk": 180,
+      "error": "RuntimeError: HTTP 429: Rate limit exceeded for model gemini-decision-2 (limit: 50000 input tokens per minute on Free Tier). Please retry in 58s or upgrade your tier at https://aistudio.google.com/rate-limit.",
+      "at": 1797948841
+    }
+  ],
+  "recent_errors": [
+    {
+      "input": "ja_bn_arena_merged",
+      "chunk": 183,
+      "error": "RuntimeError: HTTP 429: Rate limit exceeded for model gemini-decision-2 (limit: 50000 input tokens per minute on Free Tier). Please retry in 58s or upgrade your tier at https://aistudio.google.com/rate-limit.",
+      "at": 1797948781
+    },
+    {
+      "input": "ja_bn_arena_merged",
+      "chunk": 181,
+      "error": "RuntimeError: HTTP 429: Rate limit exceeded for model gemini-decision-2 (limit: 50000 input tokens per minute on Free Tier). Please retry in 58s or upgrade your tier at https://aistudio.google.com/rate-limit.",
+      "at": 1797948841
+    },
+    {
+      "input": "ja_bn_arena_merged",
+      "chunk": 180,
+      "error": "RuntimeError: HTTP 429: Rate limit exceeded for model gemini-decision-2 (limit: 50000 input tokens per minute on Free Tier). Please retry in 58s or upgrade your tier at https://aistudio.google.com/rate-limit.",
+      "at": 1797948841
+    }
+  ],
+  "elapsed_s": 2411.4,
+  "updated_at_epoch": 1797948841
+}
