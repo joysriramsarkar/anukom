@@ -65,6 +65,7 @@ token
 
 # Training checkpoints and duplicated tokenizer copies
 kaggle/*/ckpt/
+kaggle/output-sft-500k-run2-ckpt3500/
 tokenizer.json
 spiece.model
 

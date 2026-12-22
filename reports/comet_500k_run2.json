@@ -1,0 +1,27 @@
+{
+  "mt5_500k_run2": {
+    "path": "reports/preds/mt5_500k_run2_flores200.jsonl",
+    "field": "pred",
+    "n": 800,
+    "system": 0.642,
+    "by_lang": {
+      "en": {
+        "n": 200,
+        "comet": 0.676
+      },
+      "ja": {
+        "n": 200,
+        "comet": 0.6323
+      },
+      "ko": {
+        "n": 200,
+        "comet": 0.6201
+      },
+      "zh": {
+        "n": 200,
+        "comet": 0.6393
+      }
+    },
+    "ids_from": "kaggle/output-mt5-v2/predictions.jsonl"
+  }
+}

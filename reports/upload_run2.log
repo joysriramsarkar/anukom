@@ -1,0 +1,81 @@
+sizes: data 49127151, adapter 54325384, chunks 50
+Welcome to vast.ai. If authentication fails, try again after a few seconds, and double check your ssh key.
+Have fun!
+Welcome to vast.ai. If authentication fails, try again after a few seconds, and double check your ssh key.
+Have fun!
+chunk adapter_000 OK
+chunk adapter_002 OK
+chunk adapter_003 OK
+chunk adapter_008 OK
+chunk adapter_007 OK
+chunk adapter_006 OK
+chunk adapter_004 OK
+chunk adapter_012 OK
+chunk adapter_011 OK
+chunk adapter_014 OK
+chunk adapter_015 OK
+chunk adapter_016 OK
+chunk adapter_017 OK
+chunk adapter_019 OK
+chunk adapter_020 OK
+chunk adapter_018 OK
+chunk adapter_021 OK
+chunk adapter_025 OK
+chunk adapter_024 OK
+chunk adapter_023 OK
+chunk adapter_009 retry 1 got=1305600 exp=2097152
+chunk adapter_005 retry 1 got=1305600 exp=2097152
+chunk adapter_001 retry 1 got=1305600 exp=2097152
+chunk adapter_010 retry 1 got=1305600 exp=2097152
+chunk adapter_005 OK
+chunk adapter_013 retry 1 got=1305600 exp=2097152
+chunk adapter_001 OK
+chunk data_004 OK
+chunk data_005 OK
+chunk adapter_022 retry 1 got=1305600 exp=2097152
+chunk data_001 retry 1 got=1305600 exp=2097152
+chunk data_000 retry 1 got=1305600 exp=2097152
+chunk adapter_022 OK
+chunk data_002 retry 1 got=1305600 exp=2097152
+chunk data_001 OK
+chunk data_002 OK
+chunk data_000 OK
+chunk data_010 OK
+chunk data_011 OK
+chunk data_013 OK
+chunk data_003 OK
+chunk data_015 OK
+chunk data_016 OK
+chunk data_012 retry 1 got=0 exp=2097152
+chunk data_017 OK
+chunk data_006 OK
+chunk data_018 retry 1 got= exp=2097152
+chunk data_018 OK
+chunk data_019 OK
+chunk data_020 OK
+chunk data_022 OK
+chunk adapter_009 retry 2 got=1305600 exp=2097152
+chunk data_009 OK
+chunk adapter_013 retry 2 got=1305600 exp=2097152
+chunk adapter_009 OK
+chunk adapter_010 retry 2 got=1566720 exp=2097152
+chunk adapter_013 OK
+chunk data_007 retry 1 got=1566720 exp=2097152
+chunk adapter_010 retry 3 got=1566720 exp=2097152
+chunk data_008 retry 1 got=1305600 exp=2097152
+chunk adapter_010 OK
+chunk data_008 OK
+chunk data_014 retry 1 got=1305600 exp=2097152
+chunk data_014 OK
+chunk data_021 OK
+chunk data_012 retry 2 got=1305600 exp=2097152
+chunk data_023 OK
+chunk data_012 OK
+chunk data_007 OK
+=== assemble ===
+Have fun!
+181754537 /workspace/data/sft_500k_v1.jsonl
+54326081 /workspace/adapter500/adapter_model.safetensors
+697 /workspace/adapter500/adapter_config.json
+500000 /workspace/data/sft_500k_v1.jsonl
+UPLOAD_R2_DONE

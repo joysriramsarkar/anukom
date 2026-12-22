@@ -1,0 +1,8 @@
+2026-12-22T03:49:57Z export_watch start soft=050130 hard=050400
+2026-12-22T04:17:47Z export_watch2 start soft=050130 hard=050600
+2026-12-22T04:53:35Z exported checkpoint-3500 size=54325384
+2026-12-22T05:03:01Z exported checkpoint-4000 size=54325384
+2026-12-22T05:03:01Z checkpoint-4000 exported after soft time, stopping
+2026-12-22T05:03:01Z cutoff reached, stopping watchdog and trainer
+2026-12-22T05:03:05Z FINAL checkpoint-4000
+2026-12-22T05:03:05Z stopped

@@ -1,0 +1,14 @@
+2026-12-22T03:50:05Z finalize start
+2026-12-22T04:54:21Z remote export_ckpt3500 ready, downloading backup
+2026-12-22T04:57:21Z downloaded /workspace/export_ckpt3500 -> /home/joy/projects/onucom/kaggle/output-sft-500k-run2-ckpt3500 sha OK size=54325384
+2026-12-22T05:03:36Z stopped=1
+2026-12-22T05:05:51Z download incomplete for /workspace/export_final try=1
+2026-12-22T05:07:25Z download incomplete for /workspace/export_final try=2
+2026-12-22T05:09:12Z downloaded /workspace/export_final -> /home/joy/projects/onucom/kaggle/output-sft-500k-run2-ckpt sha OK size=54325384
+2026-12-22T05:09:18Z final step.txt=4000
+2026-12-22T05:09:36Z destroying instance 67250078
+destroying instance 67250078.
+2026-12-22T05:09:40Z destroy rc=0
+2026-12-22T05:09:40Z
+remaining credit: 0
+2026-12-22T05:09:50Z FINALIZE_DONE

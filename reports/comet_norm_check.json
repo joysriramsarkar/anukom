@@ -1,0 +1,52 @@
+{
+  "mt5_100k_resume": {
+    "path": "reports/preds/mt5_100k_resume_flores200.jsonl",
+    "field": "pred",
+    "n": 800,
+    "system": 0.6245,
+    "by_lang": {
+      "en": {
+        "n": 200,
+        "comet": 0.6555
+      },
+      "ja": {
+        "n": 200,
+        "comet": 0.6184
+      },
+      "ko": {
+        "n": 200,
+        "comet": 0.6086
+      },
+      "zh": {
+        "n": 200,
+        "comet": 0.6154
+      }
+    },
+    "ids_from": "kaggle/output-mt5-v2/predictions.jsonl"
+  },
+  "mt5_500k_resume": {
+    "path": "reports/preds/mt5_500k_resume_flores200.jsonl",
+    "field": "pred",
+    "n": 800,
+    "system": 0.6388,
+    "by_lang": {
+      "en": {
+        "n": 200,
+        "comet": 0.6699
+      },
+      "ja": {
+        "n": 200,
+        "comet": 0.6367
+      },
+      "ko": {
+        "n": 200,
+        "comet": 0.6105
+      },
+      "zh": {
+        "n": 200,
+        "comet": 0.6381
+      }
+    },
+    "ids_from": "kaggle/output-mt5-v2/predictions.jsonl"
+  }
+}
