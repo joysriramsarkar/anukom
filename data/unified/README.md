@@ -75,18 +75,16 @@ Curated bn-ja total: **3,481** pairs
 
 ## 5. English→Bengali cleaned corpus semantic verification (7,752,001 pairs)
 
-In progress — not complete yet.
-
 - **Deterministic pre-filter** (`scripts/filter_clean_en_bn.py`): 7,752,001 → **7,313,896** clean candidates, **438,105** auto-rejected, **3,465** auto-repaired (`reports/en_bn_prefilter_summary.json`).
-- **GPU LaBSE scoring** (`scripts/score_en_bn_labse_gpu.py`, auto-resume): **1,985,501** scored (`high`: 1,425,811 | `borderline`: 549,902 | `low`: 9,788).
-- **`en_bn_low`** (9,788 rows): **100% verified/repaired** (`very_good`: 9,183 | `rejected`: 605; `reports/en_bn_low_verification_summary.json`).
-- **`en_bn_borderline`** (549,902 rows): **47,750 / 549,902** verified/repaired (`ok_very_good`: 12,988 | `repaired_very_good`: 34,745 | `rejected`: 17); remaining 502,152 rows exported to `unverified_chunks/en_bn_borderline/`.
-- **Unverified 10k-pair JSON chunks:** `unverified_chunks/` (`bn_ko`: 10,000 | `bn_ja_arena_merged`: 101,301 | `bn_ja_batches`: 1,999 | `en_bn_borderline`: 502,152). See `unverified_chunks/manifest.json`.
-- Outputs will be written to `verified/en-bn/en_bn_verified.jsonl` and `verified/en-bn/by_quality/{very_good,medium,rejected}/en_bn.jsonl`.
+- **GPU LaBSE scoring** (`scripts/score_en_bn_labse_gpu.py`): **7,313,896** scored (`high`: 3,108,391 | `borderline`: 2,568,964 | `low`: 1,636,541; `reports/en_bn_labse_summary.json`).
+- **`en_bn_high` + `en_bn_borderline` (5,677,355 rows): complete** via `gemini-decision-2` Decisions on the free-tier multikey run (`verification_large/en-bn/decisions/prod`, 11,355/11,355 chunks). Merged into `verified/en-bn/by_quality/`: `very_good` **1,639,444** | `medium` **1,424,145** | `rejected` **2,613,766** (`by_quality/summary.json`).
+- **`en_bn_low`** (1,636,541 rows): only the first **9,788** verified (`very_good`: 9,183 | `rejected`: 605; `reports/en_bn_low_verification_summary.json`); the rest is pending.
+- **`en_bn_verified.jsonl`** currently holds only the old low-tier verified subset (9,183 rows), not the full merge.
+- **Unverified 10k-pair JSON chunks:** `unverified_chunks/` (`bn_ko`: 10,000 | `bn_ja_arena_merged`: 101,301 | `bn_ja_batches`: 1,999 | `en_bn_borderline`: 502,152). The `en_bn_borderline` chunks are a stale pre-Decisions snapshot; the prod decisions supersede them. See `unverified_chunks/manifest.json`.
 
 ## 6. Coverage notes
 
-The 3,481 curated bn-ja pairs, 58,946 CJK→Bengali pairs, and 44,317 MADLAD-3B synthetic ja→bn pairs have complete one-by-one semantic verification. Full semantic review of the 7,752,001 `en-bn` rows is in progress; no final `en-bn` verified/category files are reported as complete until all rows are validated and merged.
+The 3,481 curated bn-ja pairs, 58,946 CJK→Bengali pairs, and 44,317 MADLAD-3B synthetic ja→bn pairs have complete one-by-one semantic verification. For the 7,752,001 `en-bn` rows, the LaBSE high+borderline tiers (5,677,355) are fully verified and merged into `by_quality/`; the low tier (1,636,541) is pending except for 9,788 rows.
 
 ## 7. Reproduce
 

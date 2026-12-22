@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""English→Bengali semantic verification through the Gemini Decisions API.
+"""Semantic verification through the Gemini Decisions API.
+
+Originally English→Bengali; `--direction` also supports ja-bn, ko-bn and zh-bn
+(the rubric and local QA rules are direction-specific, inputs always use
+`source`/`target` fields).
 
 Uses `gemini-decision-2` on the Decisions API (`/v1beta/decisions`):
 - $0.10 per 1M input tokens; zero output tokens.
@@ -13,7 +17,9 @@ Design:
   descriptions because labels are defined once in the shared rubric).
 - Each request is a batch of rows (default 50, max 1000); chunks of rows
   (default 500) are checkpointed atomically so runs are resumable.
-- Local QA runs before API calls (reuses `verify_en_bn_gemini.local_qa`).
+- Local QA runs before API calls (direction-specific: en-bn reuses the
+  deterministic pre-filter in `verify_en_bn_gemini.local_qa`, CJK directions
+  use script/length/number checks in `make_cjk_local_qa`).
 - Optional client-side TPM pacing + 429 Retry-After handling for the free tier.
 - Optional hard USD budget cap and `--dry-run` token/cost estimate.
 - Calibrated per-row probabilities and confidence are stored with each row.
@@ -37,6 +43,7 @@ import subprocess
 import sys
 import threading
 import time
+import unicodedata
 import urllib.error
 import urllib.request
 from pathlib import Path
@@ -67,6 +74,107 @@ V = very_good: full meaning preserved (all facts, numbers, names, negation, enti
 M = medium: core meaning preserved; only minor non-fatal issues such as slightly stiff or literal phrasing, awkward register/style, or a small nuance loss/addition that does not change core facts; still usable.
 R = rejected: any substantive problem: mistranslation; changed meaning; wrong, missing, or added fact/number/name/negation; major omission or addition; untranslated or foreign-script text; nonsense; corrupted Bengali (missing letters, missing spaces inside words, garbled spelling, invented words); severe grammar; or wrong language.
 Rules: Common English acronyms/loanwords are fine. Minor punctuation differences are not errors by themselves. Political, religious, or historical topics are not errors. Missing SPACES between words or letters forming unreadable/garbled words IS an R error. Judge strictly: when in doubt between M and R, choose R if a normal Bengali reader would find the sentence broken or meaning changed. Each line is: index||English||Bengali."""
+
+DIRECTION_SRC_NAMES = {
+    "en-bn": "English",
+    "ja-bn": "Japanese",
+    "ko-bn": "Korean",
+    "zh-bn": "Chinese",
+}
+
+CJK_BN_SCRIPT_RE = re.compile(r"[\u0980-\u09ff]")
+CJK_SRC_SCRIPT_RE = {
+    "ja": re.compile(r"[\u3040-\u30ff\u4e00-\u9fff\u3400-\u4dbf]"),
+    "ko": re.compile(r"[\uac00-\ud7af\u1100-\u11ff\u3130-\u318f]"),
+    "zh": re.compile(r"[\u4e00-\u9fff\u3400-\u4dbf]"),
+}
+CJK_ANY_SCRIPT_RE = re.compile(
+    r"[\u3040-\u30ff\u4e00-\u9fff\u3400-\u4dbf\uac00-\ud7af\u1100-\u11ff\u3130-\u318f]"
+)
+DECOMPOSED_NUKTA_RE = re.compile("[\u09a1\u09a2\u09af]\u09bc")
+
+
+def make_rubric(direction: str) -> str:
+    if direction == "en-bn":
+        return DECISION_RUBRIC
+    src_name = DIRECTION_SRC_NAMES[direction]
+    return f"""Evaluate each numbered {src_name}→Bengali translation pair independently. Choose exactly one label per pair:
+V = very_good: full meaning preserved (all facts, numbers, names, negation, entities, relationships, nuance); fluent, natural Bengali; no errors.
+M = medium: core meaning preserved; only minor non-fatal issues such as slightly stiff or literal phrasing, awkward register/style, or a small nuance loss/addition that does not change core facts; still usable.
+R = rejected: any substantive problem: mistranslation; changed meaning; wrong, missing, or added fact/number/name/negation; major omission or addition; untranslated text; source-script (kana/kanji/hangul) or other foreign-script text left in the Bengali target; nonsense; corrupted Bengali (missing letters, missing spaces inside words, garbled spelling, invented words); severe grammar; or wrong language.
+Rules: Common English acronyms/loanwords and transliterated proper names in Bengali are fine. Minor punctuation differences are not errors by themselves. Political, religious, or historical topics are not errors. Missing SPACES between words or letters forming unreadable/garbled words IS an R error. Judge strictly: when in doubt between M and R, choose R if a normal Bengali reader would find the sentence broken or meaning changed. Each line is: index||{src_name}||Bengali."""
+
+
+def _digit_tokens(s: str) -> list[str]:
+    out: list[str] = []
+    for ch in s:
+        if ch.isdigit():
+            try:
+                out.append(str(unicodedata.digit(ch)))
+            except (TypeError, ValueError):
+                pass
+    return out
+
+
+def make_cjk_local_qa(direction: str):
+    src_lang = direction.split("-")[0]
+    src_re = CJK_SRC_SCRIPT_RE[src_lang]
+
+    def qa(source: str, target: str) -> tuple[list[str], list[str]]:
+        hard: list[str] = []
+        flags: list[str] = []
+        if len(source) < 2 or len(target) < 2:
+            return ["empty_or_too_short"], []
+        if source == target:
+            hard.append("identical_copy")
+        if not src_re.search(source):
+            hard.append("missing_source_script")
+        stripped = "".join(target.split())
+        bn_ratio = (
+            len(CJK_BN_SCRIPT_RE.findall(stripped)) / len(stripped)
+            if stripped
+            else 0.0
+        )
+        if bn_ratio < 0.35:
+            hard.append("low_bengali_script")
+        if DECOMPOSED_NUKTA_RE.search(target):
+            hard.append("decomposed_nukta_target")
+        if CJK_ANY_SCRIPT_RE.search(target):
+            flags.append("cjk_script_in_target")
+        if re.search(r"[A-Za-z]{2,}", target):
+            flags.append("latin_word_target")
+        if target.count("\u201c") != target.count("\u201d"):
+            flags.append("unbalanced_curly_quotes")
+        if '"' in target:
+            flags.append("ascii_quote_target")
+        if re.search("[\u09e6-\u09ef]", target):
+            flags.append("bengali_digits_target")
+        if len(target) > 500:
+            flags.append("long_target")
+        if _digit_tokens(source) != _digit_tokens(target):
+            flags.append("number_mismatch")
+        return hard, flags
+
+    return qa
+
+
+def configure_direction(direction: str) -> None:
+    global DECISION_RUBRIC, PROMPT_VERSION, local_qa
+    if direction == "en-bn":
+        return
+    DECISION_RUBRIC = make_rubric(direction)
+    PROMPT_VERSION = f"{direction}-decisions-v1"
+    local_qa = make_cjk_local_qa(direction)
+
+
+def validation_sample(direction: str) -> dict:
+    return {
+        "en-bn": {"source": "Hello", "target": "হ্যালো"},
+        "ja-bn": {"source": "こんにちは", "target": "হ্যালো"},
+        "ko-bn": {"source": "안녕하세요", "target": "হ্যালো"},
+        "zh-bn": {"source": "你好", "target": "হ্যালো"},
+    }[direction]
+
 
 LABEL_TO_QUALITY = {"V": "very_good", "M": "medium", "R": "rejected"}
 QUALITY_TO_LABEL = {v: k for k, v in LABEL_TO_QUALITY.items()}
@@ -775,7 +883,7 @@ def production_main(args: argparse.Namespace) -> None:
         valid_clients: list[DecisionsClient] = []
         for c in clients:
             try:
-                c.evaluate_batch([{"source": "Hello", "target": "হ্যালো"}])
+                c.evaluate_batch([validation_sample(args.direction)])
                 print(f"[key ok] {c.label} ({c.key_fingerprint})", flush=True)
                 valid_clients.append(c)
             except Exception as e:
@@ -1126,10 +1234,19 @@ def main() -> None:
         help="Binary legacy verdict index; matching rows reuse legacy labels without API calls",
     )
     ap.add_argument("--run-label", default="", help="Label stored in usage/progress logs (e.g. paid, free)")
+    ap.add_argument(
+        "--direction",
+        choices=sorted(DIRECTION_SRC_NAMES),
+        default="en-bn",
+        help="Translation direction/rubric (inputs still use source/target fields)",
+    )
     ap.add_argument("--dry-run", action="store_true", help="Estimate tokens/cost without API calls")
     args = ap.parse_args()
     if not (1 <= args.batch_size <= 1000):
         ap.error("--batch-size must be between 1 and 1000")
+    if args.direction != "en-bn" and args.legacy_index:
+        ap.error("--legacy-index is only supported for --direction en-bn")
+    configure_direction(args.direction)
     if args.dry_run:
         dry_run(args)
     else:

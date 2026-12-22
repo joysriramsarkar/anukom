@@ -74,4 +74,7 @@ data/unified/unverified_chunks/en_bn_borderline/
 data/unified/unverified_chunks/bn_ja_arena_merged/
 data/unified/unverified_chunks/bn_ko/
 data/unified/unverified_chunks/bn_ja_batches/
+data/unified/verification_large/cjk_unverified/inputs/
+data/unified/verification_large/cjk_unverified/decisions/
+data/unified/verification_large/cjk_unverified/smoke_ja/
 data/good quality/unverified/bn_ja_all_unique_merged.json
