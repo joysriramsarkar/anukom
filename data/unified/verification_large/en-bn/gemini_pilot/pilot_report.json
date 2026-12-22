@@ -1,0 +1,62 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "en-bn-gemini-compact-v1",
+  "prompt_sha256": "2ec10bbcb42bc68e28540d7611897fb25c587059d463847e374f208862e0f579",
+  "seed": 42,
+  "batch_size": 30,
+  "rows": 60,
+  "local_qa_rejects": 0,
+  "soft_flags": {
+    "number_mismatch": 2,
+    "bengali_digits_target": 2,
+    "unbalanced_curly_quotes": 1
+  },
+  "counts": {
+    "very_good": 19,
+    "medium": 19,
+    "rejected": 22
+  },
+  "percent": {
+    "very_good": 31.7,
+    "medium": 31.7,
+    "rejected": 36.7
+  },
+  "per_input": {
+    "en_bn_labse_high": {
+      "very_good": 14,
+      "medium": 7,
+      "rejected": 9
+    },
+    "en_bn_labse_borderline": {
+      "very_good": 5,
+      "medium": 12,
+      "rejected": 13
+    }
+  },
+  "usage": {
+    "api_calls": 2,
+    "rows_sent": 60,
+    "prompt_tokens": 3421,
+    "candidates_tokens": 952,
+    "thoughts_tokens": 0,
+    "total_tokens": 4373,
+    "api_elapsed_s": 4.8,
+    "avg_prompt_tokens_per_row": 57.02,
+    "avg_output_tokens_per_row": 15.87,
+    "api_model_versions": {
+      "gemini-3.5-flash-lite": 2
+    },
+    "service_tiers": {
+      "standard": 2
+    }
+  },
+  "usage_totals": {
+    "prompt_tokens": 3421,
+    "output_tokens": 952,
+    "total_tokens": 4373
+  },
+  "elapsed_s": 4.81,
+  "avg_seconds_per_call": 2.4,
+  "results_file": "data/unified/verification_large/en-bn/gemini_pilot/pilot_results.jsonl",
+  "generated_at_epoch": 1797701474
+}

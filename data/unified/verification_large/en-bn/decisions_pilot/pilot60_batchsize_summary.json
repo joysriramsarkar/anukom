@@ -1,0 +1,56 @@
+{
+  "batch1": {
+    "tokens_per_row": 369.8,
+    "elapsed_s": 6.51,
+    "counts": {
+      "M": 21,
+      "R": 31,
+      "V": 8
+    }
+  },
+  "batch10": {
+    "tokens_per_row": 115.0,
+    "elapsed_s": 0.77,
+    "counts": {
+      "M": 22,
+      "R": 28,
+      "V": 10
+    }
+  },
+  "batch20": {
+    "tokens_per_row": 101.9,
+    "elapsed_s": 0.75,
+    "counts": {
+      "M": 18,
+      "R": 30,
+      "V": 12
+    }
+  },
+  "batch30": {
+    "tokens_per_row": 97.5,
+    "elapsed_s": 0.79,
+    "counts": {
+      "M": 21,
+      "R": 27,
+      "V": 12
+    }
+  },
+  "batch60": {
+    "tokens_per_row": 93.1,
+    "elapsed_s": 1.04,
+    "counts": {
+      "M": 18,
+      "R": 30,
+      "V": 12
+    }
+  },
+  "batch60_rep": {
+    "tokens_per_row": 93.1,
+    "elapsed_s": 0.83,
+    "counts": {
+      "M": 18,
+      "R": 30,
+      "V": 12
+    }
+  }
+}

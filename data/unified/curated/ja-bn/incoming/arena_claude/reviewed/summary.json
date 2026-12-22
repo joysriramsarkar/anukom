@@ -1,0 +1,107 @@
+{
+  "input_rows": 100061,
+  "verdicts_by_quality": {
+    "medium": 48039,
+    "rejected": 39875,
+    "very_good": 12144,
+    "unverified": 3
+  },
+  "accepted_rows_after_exact_dedup": 60183,
+  "rejected_archived": 39875,
+  "unverified": 3,
+  "exact_duplicates_removed_from_accepted": 0,
+  "pair_verdict_conflicts": 0,
+  "outputs": {
+    "all": "data/unified/curated/ja-bn/incoming/arena_claude/reviewed/arena_all_rows_with_verdicts.jsonl",
+    "accepted": "data/unified/curated/ja-bn/incoming/arena_claude/reviewed/arena_accepted_very_good_medium.jsonl",
+    "rejected_archive": "data/unified/curated/ja-bn/incoming/arena_claude/reviewed/arena_rejected_archive.jsonl",
+    "unverified": "data/unified/curated/ja-bn/incoming/arena_claude/reviewed/arena_unverified.jsonl",
+    "exact_duplicates_removed_from_accepted": "data/unified/curated/ja-bn/incoming/arena_claude/reviewed/arena_accepted_exact_duplicates.jsonl"
+  },
+  "by_batch": {
+    "bn_ja_bd_india_diaspora_3001_4001.json": {
+      "medium": 837,
+      "rejected": 160,
+      "very_good": 4
+    },
+    "bn_ja_circuit_eng_20001_30000.json": {
+      "medium": 814,
+      "rejected": 9186
+    },
+    "bn_ja_cs_ai_cons_dev_8001_10000.json": {
+      "medium": 737,
+      "rejected": 1262,
+      "very_good": 1
+    },
+    "bn_ja_famous_people_10001_20000.json": {
+      "medium": 784,
+      "rejected": 9216
+    },
+    "bn_ja_hollywood_4002_5000.json": {
+      "medium": 708,
+      "very_good": 2,
+      "rejected": 289
+    },
+    "bn_ja_korea_nk_5001_6000.json": {
+      "medium": 805,
+      "rejected": 194,
+      "very_good": 1
+    },
+    "bn_ja_marx_soc_ussr_welfare_6001_7500.json": {
+      "medium": 1203,
+      "rejected": 291,
+      "very_good": 6
+    },
+    "bn_ja_math_geom_30001_40000.json": {
+      "medium": 3618,
+      "rejected": 6360,
+      "very_good": 22
+    },
+    "bn_ja_pairs_300_399.json": {
+      "very_good": 8,
+      "medium": 1
+    },
+    "bn_ja_pairs_500_700.json": {
+      "very_good": 19,
+      "medium": 3
+    },
+    "bn_ja_pairs_701_1000.json": {
+      "very_good": 12,
+      "medium": 3
+    },
+    "bn_ja_parallel_corpus_2000.json": {
+      "very_good": 136,
+      "medium": 1745,
+      "rejected": 119
+    },
+    "bn_ja_parallel_corpus_3000.json": {
+      "medium": 925,
+      "very_good": 22,
+      "rejected": 53
+    },
+    "bn_ja_pd_stories_novels_55001_70000.json": {
+      "very_good": 6411,
+      "medium": 8306,
+      "rejected": 283
+    },
+    "bn_ja_phys_bio_quant_multi_7501_8000.json": {
+      "medium": 403,
+      "rejected": 97
+    },
+    "bn_ja_religion_god_sci_fest_40001_55000.json": {
+      "very_good": 50,
+      "medium": 4228,
+      "rejected": 10719,
+      "unverified": 3
+    },
+    "jp-bn.json": {
+      "medium": 12,
+      "very_good": 3
+    },
+    "world_poetry_70001_100000.json": {
+      "very_good": 5447,
+      "medium": 22907,
+      "rejected": 1646
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "total": 100000,
+  "by_src_lang": {
+    "en": 50000,
+    "zh": 15000,
+    "ko": 10000,
+    "ja": 25000
+  },
+  "en_collected": 50000,
+  "cjk_pool": 50000,
+  "unique_after_dedup": 100000
+}

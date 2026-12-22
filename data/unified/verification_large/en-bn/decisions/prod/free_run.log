@@ -1,0 +1,5 @@
+legacy index loaded: 929,400 hashes
+inputs: 2 files, 5,677,355 rows; chunk_size=500, batch_size=100, workers=4, tpm=40000.0, budget_usd=0.0
+[FAILED] en_bn_labse_high chunk 2921: RuntimeError: HTTP 400: Input blocked: The prompt could not be submitted. The prompt contains sensitive words that violate Google's [Generative AI Prohibited Use policy](https://policies.google.com/terms/generative-ai/use-policy). Try rephrasing the prompt.
+[retry 1/6] URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (sleep 1.5s)
+[FAILED] en_bn_labse_high chunk 2242: RuntimeError: HTTP 400: Input blocked: The prompt could not be submitted. The prompt contains sensitive words that violate Google's [Generative AI Prohibited Use policy](https://policies.google.com/terms/generative-ai/use-policy). Try rephrasing the prompt.

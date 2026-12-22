@@ -1,0 +1,70 @@
+{
+  "rows": 58946,
+  "flag_counts": {
+    "latin_words_source": 6468,
+    "latin_words_target": 1526,
+    "unbalanced_quotes": 1051,
+    "digit_number_mismatch": 109,
+    "foreign_greek": 45,
+    "low_ja_kana": 40,
+    "foreign_arabic": 58,
+    "cjk_in_target": 15,
+    "foreign_cyrillic": 24,
+    "foreign_hebrew": 6,
+    "foreign_devanagari": 6,
+    "hangul_in_source": 2,
+    "hangul_in_target": 4,
+    "low_bengali_script": 2,
+    "cjk_in_ko_source": 149,
+    "kana_in_zh_source": 57,
+    "bengali_in_source": 1,
+    "foreign_thai": 1
+  },
+  "by_lang": {
+    "ja": {
+      "latin_words_source": 3601,
+      "latin_words_target": 773,
+      "unbalanced_quotes": 544,
+      "digit_number_mismatch": 46,
+      "foreign_greek": 18,
+      "low_ja_kana": 40,
+      "foreign_arabic": 23,
+      "cjk_in_target": 7,
+      "foreign_cyrillic": 13,
+      "foreign_hebrew": 2,
+      "foreign_devanagari": 4,
+      "hangul_in_source": 2,
+      "hangul_in_target": 2,
+      "low_bengali_script": 2
+    },
+    "ko": {
+      "latin_words_source": 1055,
+      "latin_words_target": 306,
+      "unbalanced_quotes": 108,
+      "cjk_in_ko_source": 149,
+      "digit_number_mismatch": 24,
+      "foreign_arabic": 10,
+      "foreign_greek": 7,
+      "foreign_cyrillic": 5,
+      "cjk_in_target": 4,
+      "foreign_hebrew": 1,
+      "foreign_devanagari": 1
+    },
+    "zh": {
+      "latin_words_target": 447,
+      "latin_words_source": 1812,
+      "kana_in_zh_source": 57,
+      "unbalanced_quotes": 399,
+      "digit_number_mismatch": 39,
+      "cjk_in_target": 4,
+      "foreign_greek": 20,
+      "foreign_arabic": 25,
+      "foreign_hebrew": 3,
+      "foreign_cyrillic": 6,
+      "bengali_in_source": 1,
+      "hangul_in_target": 2,
+      "foreign_thai": 1,
+      "foreign_devanagari": 1
+    }
+  }
+}

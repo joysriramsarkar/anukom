@@ -1,0 +1,9 @@
+{
+  "total_rows": 5677355,
+  "by_quality": {
+    "very_good": 1639444,
+    "medium": 1424145,
+    "rejected": 2613766
+  },
+  "source": "en_bn_decisions prod chunks"
+}

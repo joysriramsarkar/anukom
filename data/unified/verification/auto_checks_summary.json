@@ -1,0 +1,29 @@
+{
+  "rows": 3481,
+  "flagged_rows": 358,
+  "flag_counts": {
+    "digit_number_mismatch": 278,
+    "latin_words_ja": 13,
+    "latin_words_bn": 30,
+    "cjk_in_bn": 15,
+    "foreign_devanagari": 3,
+    "extreme_length_ratio": 16,
+    "foreign_arabic": 12,
+    "extra_whitespace": 9,
+    "low_bn_script": 1,
+    "foreign_hangul": 4
+  },
+  "length_ratio_ja_bn": {
+    "min": 0.3095,
+    "median": 0.5106,
+    "max": 1.3333
+  },
+  "duplicate_bn_values": 0,
+  "duplicate_ja_values": 2,
+  "duplicate_ja_ids": [
+    2316,
+    2344,
+    2416,
+    2443
+  ]
+}

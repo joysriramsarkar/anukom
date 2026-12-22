@@ -1,0 +1,145 @@
+{
+  "model": "gemini-decision-2",
+  "prompt_version": "en-bn-decisions-v1",
+  "prompt_sha256": "4320a4ff49832b1e9ee835eb65f53b0487922941581f064085ffe7f194522091",
+  "total_rows": 5677355,
+  "rows_done": 19500,
+  "pending_rows": 5657855,
+  "done_chunks": 39,
+  "failed_chunks": 0,
+  "skipped_chunks": 11316,
+  "counts": {
+    "very_good": 5239,
+    "medium": 4324,
+    "rejected": 9937
+  },
+  "local_qa_rejects": 13,
+  "legacy_reused_rows": 0,
+  "run_label": "free-multikey",
+  "legacy_index": "data/unified/verification_large/en-bn/decisions/legacy_verdict_index.bin",
+  "workers": 11,
+  "batch_size": 100,
+  "chunk_size": 500,
+  "usage": {
+    "api_calls": 320,
+    "rows_sent": 19478,
+    "input_tokens": 1672665,
+    "output_tokens": 0,
+    "total_tokens": 1672665,
+    "api_elapsed_s": 459.64,
+    "avg_input_tokens_per_row": 85.87,
+    "cost_usd": 0.0,
+    "price_per_m_input_tokens_usd": 0.0
+  },
+  "cost_usd": 0.0,
+  "price_per_m_input_tokens_usd": 0.0,
+  "budget_usd": 0.0,
+  "budget_stopped": false,
+  "max_rows_stopped": false,
+  "reserved_usd": 0.0,
+  "key_stats": {
+    "opencode:Gemini API key": {
+      "label": "opencode:Gemini API key",
+      "key_fingerprint": "d168047a07",
+      "api_calls": 25,
+      "rows_sent": 1997,
+      "input_tokens": 173028,
+      "api_elapsed_s": 45.7,
+      "failed_chunks": 0
+    },
+    "extra:01-বাংলা৭": {
+      "label": "extra:01-বাংলা৭",
+      "key_fingerprint": "aea181d98e",
+      "api_calls": 30,
+      "rows_sent": 1999,
+      "input_tokens": 166722,
+      "api_elapsed_s": 36.2,
+      "failed_chunks": 0
+    },
+    "extra:02-8": {
+      "label": "extra:02-8",
+      "key_fingerprint": "5fb0a5fa38",
+      "api_calls": 28,
+      "rows_sent": 1997,
+      "input_tokens": 163232,
+      "api_elapsed_s": 39.86,
+      "failed_chunks": 0
+    },
+    "extra:03-বাংলা৫": {
+      "label": "extra:03-বাংলা৫",
+      "key_fingerprint": "e685bb191a",
+      "api_calls": 32,
+      "rows_sent": 2000,
+      "input_tokens": 161983,
+      "api_elapsed_s": 41.24,
+      "failed_chunks": 0
+    },
+    "extra:04-বাংলা১০": {
+      "label": "extra:04-বাংলা১০",
+      "key_fingerprint": "808375b9bd",
+      "api_calls": 40,
+      "rows_sent": 1997,
+      "input_tokens": 175771,
+      "api_elapsed_s": 55.07,
+      "failed_chunks": 0
+    },
+    "extra:05-টম_ওকে": {
+      "label": "extra:05-টম_ওকে",
+      "key_fingerprint": "a6f085c27d",
+      "api_calls": 38,
+      "rows_sent": 1997,
+      "input_tokens": 174947,
+      "api_elapsed_s": 45.45,
+      "failed_chunks": 0
+    },
+    "extra:06-টম_সাইক্লোন": {
+      "label": "extra:06-টম_সাইক্লোন",
+      "key_fingerprint": "67f5b3d227",
+      "api_calls": 20,
+      "rows_sent": 1498,
+      "input_tokens": 125531,
+      "api_elapsed_s": 29.34,
+      "failed_chunks": 0
+    },
+    "extra:07-হুকা": {
+      "label": "extra:07-হুকা",
+      "key_fingerprint": "bd9c0ed6e1",
+      "api_calls": 27,
+      "rows_sent": 1499,
+      "input_tokens": 145231,
+      "api_elapsed_s": 44.88,
+      "failed_chunks": 0
+    },
+    "extra:08-বাংলা৬": {
+      "label": "extra:08-বাংলা৬",
+      "key_fingerprint": "cf2a626297",
+      "api_calls": 29,
+      "rows_sent": 1497,
+      "input_tokens": 139927,
+      "api_elapsed_s": 46.28,
+      "failed_chunks": 0
+    },
+    "extra:09-বাংলা১৩": {
+      "label": "extra:09-বাংলা১৩",
+      "key_fingerprint": "0c6f7baf5d",
+      "api_calls": 24,
+      "rows_sent": 1499,
+      "input_tokens": 123534,
+      "api_elapsed_s": 55.37,
+      "failed_chunks": 0
+    },
+    "extra:10-শিলিগুড়ি": {
+      "label": "extra:10-শিলিগুড়ি",
+      "key_fingerprint": "621043863d",
+      "api_calls": 27,
+      "rows_sent": 1498,
+      "input_tokens": 122759,
+      "api_elapsed_s": 20.17,
+      "failed_chunks": 0
+    }
+  },
+  "failed_chunk_details": [],
+  "recent_errors": [],
+  "elapsed_s": 436.6,
+  "updated_at_epoch": 1797759996
+}

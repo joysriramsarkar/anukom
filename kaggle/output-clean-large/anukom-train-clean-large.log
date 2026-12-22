@@ -1,0 +1,33 @@
+[{"stream_name":"stdout","time":1.018851217,"data":"removing incompatible torchao 0.10.0\n"}
+,{"stream_name":"stdout","time":31.152377485,"data":"peft has version 0.21.2, want 0.22.0\n"}
+,{"stream_name":"stdout","time":39.363054915,"data":"using input: /kaggle/input/datasets/joysriramsarkar/anukom-data-release-clean\n"}
+,{"stream_name":"stdout","time":39.613243231,"data":"torch 2.11.0+cu130 cuda True\n"}
+,{"stream_name":"stdout","time":39.650227023,"data":"gpu Tesla T4\n"}
+,{"stream_name":"stdout","time":41.912786421,"data":"train rows 154293\n"}
+,{"stream_name":"stdout","time":42.039109011,"data":"no FLORES eval found; using last 64 train rows as dev\n"}
+,{"stream_name":"stderr","time":42.168867779,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":43.34745294,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":72.880333114,"data":"\rLoading weights:   0%|          | 0/560 [00:00\u003c?, ?it/s]\rLoading weights: 100%|██████████| 560/560 [00:00\u003c00:00, 8628.86it/s]\n"}
+,{"stream_name":"stderr","time":73.286003001,"data":"[transformers] The tied weights mapping and config for this model specifies to tie shared.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.\n"}
+,{"stream_name":"stdout","time":75.998299223,"data":"trainable params: 18,284,544 || all params: 1,247,865,856 || trainable%: 1.4653\n"}
+,{"stream_name":"stdout","time":79.706747691,"data":"training from scratch (batch=2, accum=8)\n"}
+,{"stream_name":"stderr","time":101.683735875,"data":"\r  0%|          | 0/1800 [00:00\u003c?, ?it/s][transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.\n"}
+,{"stream_name":"stderr","time":102.579148026,"data":"/usr/local/lib/python3.13/dist-packages/torch/autograd/function.py:596: UserWarning: Was asked to gather along dimension 0, but all input tensors were scalars; will instead unsqueeze and return a vector.\n"}
+,{"stream_name":"stderr","time":102.579184658,"data":"  return super().apply(*args, **kwargs)  # type: ignore[misc]\n"}
+,{"stream_name":"stdout","time":103.824761532,"data":"OOM with batch=2 accum=8; trying smaller batch\n"}
+,{"stream_name":"stderr","time":104.080311581,"data":"\r  0%|          | 0/1800 [00:05\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":104.08269998,"data":"training from scratch (batch=1, accum=16)\n"}
+,{"stream_name":"stderr","time":106.378721762,"data":"\r  0%|          | 0/1800 [00:00\u003c?, ?it/s]/usr/local/lib/python3.13/dist-packages/torch/autograd/function.py:596: UserWarning: Was asked to gather along dimension 0, but all input tensors were scalars; will instead unsqueeze and return a vector.\n"}
+,{"stream_name":"stderr","time":106.378757276,"data":"  return super().apply(*args, **kwargs)  # type: ignore[misc]\n"}
+,{"stream_name":"stdout","time":107.413530532,"data":"OOM with batch=1 accum=16; trying smaller batch\n"}
+,{"stream_name":"stdout","time":108.251181374,"data":"saved /kaggle/working/anukom-clean-large-v1\n"}
+,{"stream_name":"stdout","time":298.270349571,"data":"dev_fallback {'n': 64, 'chrF++': 0.4602774428063494, 'BLEU': 0.02015951152556841}\n"}
+,{"stream_name":"stdout","time":298.272133974,"data":"DONE 297.4 s {'dev_fallback': {'n': 64, 'chrF++': 0.4602774428063494, 'BLEU': 0.02015951152556841}}\n"}
+,{"stream_name":"stderr","time":298.27257059,"data":"\r  0%|          | 0/1800 [03:13\u003c?, ?it/s]\n"}
+,{"stream_name":"stderr","time":304.659384488,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":304.659436006,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":304.863209367,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":304.863237008,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":305.664622999,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":306.672169528,"data":"[NbConvertApp] Writing 348689 bytes to __results__.html\n"}
+]

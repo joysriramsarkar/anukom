@@ -1,0 +1,286 @@
+{
+  "generated_at": "2026-12-19",
+  "api": "Gemini Decisions API",
+  "model": "gemini-decision-2",
+  "pricing": {
+    "input_usd_per_million_tokens": 0.1,
+    "output_usd_per_million_tokens": 0.0,
+    "batch_api": "not supported",
+    "context_caching": "not supported",
+    "free_tier": {
+      "available": true,
+      "input_price": "free of charge",
+      "limits": {
+        "rpm": 200,
+        "tpm_input_tokens": 50000,
+        "rpd": 10000
+      },
+      "data_policy": "free-tier data used to improve Google products",
+      "verified_with": "OpenCode credential label 'Gemini API key'; 700-pair request returned HTTP 429: 'limit: 50000 input tokens per minute on Free Tier'"
+    },
+    "paid_tier_1_limits_per_docs": {
+      "rpm": 4500,
+      "tpm_input_tokens": 3000000,
+      "rpd": 150000
+    }
+  },
+  "prompt": {
+    "version": "en-bn-decisions-v1",
+    "sha256": "4320a4ff49832b1e9ee835eb65f53b0487922941581f064085ffe7f194522091",
+    "format": "shared input = detailed V/M/R rubric + lines 'i||EN||BN'; one choice question per pair: 'Rate pair i' with keys V/M/R and empty criteria descriptions",
+    "why_detailed_rubric": "Detailed rubric catches corrupted/broken Bengali and mistranslations much better than a minimal rubric, while costing only ~200-300 extra shared input tokens per batch."
+  },
+  "token_measurements": {
+    "pilot_60_rows_avg_139_chars": {
+      "tokens": 5588,
+      "tokens_per_row": 93.13,
+      "cost_usd_per_million_rows": 9.31
+    },
+    "opus_alt_700_rows_avg_269_chars": {
+      "tokens": 86324,
+      "tokens_per_row": 123.32,
+      "cost_usd_per_million_rows": 12.33
+    },
+    "single_pair_per_request_60_rows": {
+      "tokens_per_row": 369.8,
+      "note": "rubric repeated per request; not recommended"
+    },
+    "dry_run_estimate_high_plus_borderline": {
+      "rows": 5677355,
+      "avg_chars_per_pair": 118.6,
+      "estimated_input_tokens": 532264324,
+      "estimated_cost_usd": 53.2264,
+      "high_split": {
+        "rows": 3108391,
+        "avg_chars_per_pair": 140.1,
+        "estimated_tokens": 307044538,
+        "estimated_cost_usd": 30.7045
+      },
+      "borderline_split": {
+        "rows": 2568964,
+        "avg_chars_per_pair": 92.6,
+        "estimated_tokens": 225219786,
+        "estimated_cost_usd": 22.522
+      },
+      "rows_within_usd_20_45": 2181282,
+      "estimator": "tokens ~= 61 * rows + 0.234 * sum(len(source)+len(target)) + 250 per request"
+    }
+  },
+  "quality_pilot_60_rows": {
+    "flash_lite_reasoned": {
+      "very_good": 19,
+      "medium": 19,
+      "rejected": 22
+    },
+    "decisions_detailed_rubric": {
+      "very_good": 10,
+      "medium": 16,
+      "rejected": 34
+    },
+    "exact_agreement_with_flash_reasoned": "39/60",
+    "reject_vs_nonreject_agreement_with_flash_reasoned": "46/60",
+    "flash_rejected_caught": "21/22 (old-format detailed rubric run)",
+    "observations": [
+      "Decisions is stricter than Flash-Lite reasoned and flags broken/corrupted Bengali and semantic mistranslations.",
+      "Examples rejected correctly: 'Andrea Masi ... try' -> 'অ্যান্ড্রিয়া মেসি ... ট্রাইব্রেকার' (wrong names and wrong meaning), 'People dont understand.' -> 'সে মানুষ বুঝতে পারে না।' (role swap), corrupted opensubtitles rows such as 'পপছ ড়কনম নুষ নই,জুডথ।'.",
+      "Still misses some borderline formatting/mistranslation cases depending on batch grouping."
+    ]
+  },
+  "batch_stability_60_rows": {
+    "modes": {
+      "batch1": {
+        "tokens_per_row": 369.8,
+        "labels": {
+          "very_good": 8,
+          "medium": 21,
+          "rejected": 31
+        }
+      },
+      "batch10": {
+        "tokens_per_row": 115.0,
+        "labels": {
+          "very_good": 10,
+          "medium": 22,
+          "rejected": 28
+        }
+      },
+      "batch20": {
+        "tokens_per_row": 101.9,
+        "labels": {
+          "very_good": 12,
+          "medium": 18,
+          "rejected": 30
+        }
+      },
+      "batch30": {
+        "tokens_per_row": 97.5,
+        "labels": {
+          "very_good": 12,
+          "medium": 21,
+          "rejected": 27
+        }
+      },
+      "batch60": {
+        "tokens_per_row": 93.1,
+        "labels": {
+          "very_good": 12,
+          "medium": 18,
+          "rejected": 30
+        }
+      },
+      "batch60_repeat": {
+        "tokens_per_row": 93.1,
+        "labels": {
+          "very_good": 12,
+          "medium": 18,
+          "rejected": 30
+        }
+      }
+    },
+    "exact_agreement_range": "47-53 / 60 (78-88%)",
+    "reject_vs_nonreject_agreement_range": "51-57 / 60 (85-95%)",
+    "repeat_identical_payload": "deterministic (60/60 identical)",
+    "implication": "Fix one batch shape (30-60 rows/request), store probabilities/confidence, and optionally threshold or second-pass low-confidence rows."
+  },
+  "legacy_overlap_with_filtered_splits": {
+    "report_file": "data/unified/reports/en_bn_legacy_overlap_check.json",
+    "matched_legacy_rows": 877054,
+    "high": {
+      "total": 3108391,
+      "matched_legacy": 507294,
+      "remaining": 2601097
+    },
+    "borderline": {
+      "total": 2568964,
+      "matched_legacy": 369760,
+      "remaining": 2199204
+    },
+    "total_remaining": 4800301,
+    "estimated_remaining_cost_usd": 44.98,
+    "note": "Match by (id, source, target) hash against the 929,400 legacy Gemma-4-31B verdicts; reuse them only if their quality is trusted."
+  },
+  "free_tier_throughput": {
+    "tokens_per_row_estimate": 93.75,
+    "at_45000_tpm_client_cap": {
+      "rows_per_minute": 480,
+      "rows_per_hour": 28800,
+      "rows_per_day": 691200,
+      "days_full_high_borderline": 8.21,
+      "days_remaining_after_legacy": 6.94
+    },
+    "at_50000_tpm_theoretical": {
+      "rows_per_minute": 533,
+      "rows_per_hour": 32000,
+      "rows_per_day": 768000,
+      "days_full_high_borderline": 7.39
+    },
+    "rpd_note": "At batch 80-100 rows/request, daily request count stays under the 10,000 RPD free-tier cap."
+  },
+  "paid_budget_scenarios": {
+    "usd_20_45_approx_inr_1800": {
+      "rows_at_avg_cost": 2181282
+    },
+    "usd_15_3_approx_bdt_1800": {
+      "rows_at_avg_cost": 1632000
+    },
+    "remaining_high_only_usd": 25.69,
+    "remaining_borderline_only_usd": 19.28,
+    "remaining_all_usd": 44.97
+  },
+  "script": {
+    "path": "scripts/verify_en_bn_decisions.py",
+    "features": [
+      "streaming chunked checkpoints + resume",
+      "local QA before API calls",
+      "detailed shared rubric + compact i||EN||BN pairs + per-pair V/M/R choice questions",
+      "probabilities/confidence stored per row",
+      "client-side TPM pacing and 429 retry handling",
+      "hard --budget-usd cap and --max-rows limit",
+      "--dry-run token/cost estimate",
+      "OpenCode credential label selection (paid 'Google Gemini' or free 'Gemini API key')"
+    ],
+    "smoke_tests": {
+      "paid_35_rows": {
+        "rows": 35,
+        "input_tokens": 5735,
+        "cost_usd": 0.000574,
+        "counts": {
+          "very_good": 23,
+          "medium": 11,
+          "rejected": 1
+        }
+      },
+      "free_tier_3_rows": {
+        "rows": 3,
+        "input_tokens": 650,
+        "cost_usd_estimate_if_paid": 6.5e-05
+      }
+    }
+  },
+  "legacy_index": {
+    "script": "scripts/build_en_bn_legacy_index.py",
+    "path": "data/unified/verification_large/en-bn/decisions/legacy_verdict_index.bin",
+    "summary_file": "data/unified/reports/en_bn_legacy_index_summary.json",
+    "row_count": 929400,
+    "unique_hashes": 929400,
+    "quality_counts": {
+      "very_good": 300841,
+      "medium": 375217,
+      "rejected": 253342
+    },
+    "size_bytes": 60762002,
+    "matching": "blake2b(id \\x1f source \\x1f target, digest_size=16)",
+    "overlap_note": "Matched filtered rows are almost entirely at the start of each split: high positions 0..~508k (507,294 rows), borderline positions 0..~370k (369,760 rows).",
+    "pilot_audit": "On the 60-row Flash pilot, 11 rows were legacy-matched; Decisions detailed rubric agreed exactly with legacy on 10/11."
+  },
+  "production_pipeline": {
+    "chain_script": "scripts/run_en_bn_decisions_chain.sh",
+    "output_dir": "data/unified/verification_large/en-bn/decisions/prod",
+    "paid_stage": {
+      "cap_usd": 12.0,
+      "price_usd_per_m_input_tokens": 0.1,
+      "batch_size": 100,
+      "chunk_size": 500,
+      "workers": 8,
+      "tpm": 2500000,
+      "progress": "data/unified/reports/en_bn_decisions_paid_progress.json",
+      "run_label": "paid-tier1"
+    },
+    "free_stage": {
+      "api_key_source": "OpenCode google credential label 'Gemini API key'",
+      "batch_size": 100,
+      "chunk_size": 500,
+      "workers": 4,
+      "tpm": 40000,
+      "price_usd_per_m_input_tokens": 0.0,
+      "progress": "data/unified/reports/en_bn_decisions_free_progress.json",
+      "run_label": "free-tier"
+    },
+    "legacy_reuse": "Both stages pass --legacy-index so matched legacy Gemma-4-31B verdicts are copied without API calls."
+  },
+  "full_dry_run_with_legacy_batch100": {
+    "legacy_index": "data/unified/verification_large/en-bn/decisions/legacy_verdict_index.bin",
+    "batch_size": 100,
+    "rows_total": 5677355,
+    "legacy_reused_rows": 877054,
+    "local_qa_rejected_rows": 3491,
+    "api_rows": 4796810,
+    "api_rows_high": 2598530,
+    "api_rows_borderline": 2198280,
+    "avg_chars": 111.5,
+    "estimated_tokens": 429805380,
+    "estimated_cost_usd": 42.9805,
+    "estimated_cost_high_usd": 24.8473,
+    "estimated_cost_borderline_usd": 18.1332,
+    "estimated_tokens_per_api_row": 89.6,
+    "paid_cap_usd": 12.0,
+    "paid_expected_api_rows": 1253000,
+    "paid_expected_high_cost_usd": 24.8473,
+    "free_remaining_api_rows_after_paid": 3544000,
+    "free_remaining_tokens_after_paid": 310000000,
+    "free_eta_days_at_40000_tpm": 5.38,
+    "free_requests_per_day_at_40000_tpm_batch100": 6394,
+    "free_rpd_limit": 10000,
+    "note": "Excludes 877,054 legacy-reused rows and 3,491 deterministic local-QA rejects; the paid stage will stop inside high because $12 < $24.85."
+  }
+}

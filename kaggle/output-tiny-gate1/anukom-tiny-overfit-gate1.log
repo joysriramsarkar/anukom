@@ -1,0 +1,70 @@
+[{"stream_name":"stderr","time":44.092247389,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":45.766612205,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":61.033306771,"data":"\rLoading weights:   0%|          | 0/284 [00:00\u003c?, ?it/s]\rLoading weights: 100%|██████████| 284/284 [00:00\u003c00:00, 10129.19it/s]\n"}
+,{"stream_name":"stderr","time":61.229700071,"data":"[transformers] The tied weights mapping and config for this model specifies to tie shared.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.\n"}
+,{"stream_name":"stdout","time":61.326348224,"data":"=== BASE zero-shot ===\n"}
+,{"stream_name":"stderr","time":62.054113785,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":62.056856559,"data":"  File \"/kaggle/src/script.py\", line 126, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":62.056877908,"data":"    main()\n"}
+,{"stream_name":"stderr","time":62.056882028,"data":"    ~~~~^^\n"}
+,{"stream_name":"stderr","time":62.05688536,"data":"  File \"/kaggle/src/script.py\", line 90, in main\n"}
+,{"stream_name":"stderr","time":62.056889102,"data":"    res[\"base_train\"] = evaluate(base, tok, TRAIN, \"base/train100\")\n"}
+,{"stream_name":"stderr","time":62.056893002,"data":"                        ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":62.056897674,"data":"  File \"/kaggle/src/script.py\", line 73, in evaluate\n"}
+,{"stream_name":"stderr","time":62.056902479,"data":"    gen = model.generate(**enc, max_new_tokens=64, num_beams=4)\n"}
+,{"stream_name":"stderr","time":62.056907849,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/utils/_contextlib.py\", line 124, in decorate_context\n"}
+,{"stream_name":"stderr","time":62.056913283,"data":"    return func(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":62.056918675,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/generation/utils.py\", line 2891, in generate\n"}
+,{"stream_name":"stderr","time":62.056922826,"data":"    model_kwargs = self._maybe_prepare_encoder_kwargs_for_generation(\n"}
+,{"stream_name":"stderr","time":62.056926556,"data":"        inputs_tensor, model_kwargs, model_input_name, generation_config\n"}
+,{"stream_name":"stderr","time":62.056930618,"data":"    )\n"}
+,{"stream_name":"stderr","time":62.056934277,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/generation/utils.py\", line 966, in _maybe_prepare_encoder_kwargs_for_generation\n"}
+,{"stream_name":"stderr","time":62.05693844,"data":"    return self._prepare_text_encoder_decoder_kwargs_for_generation(\n"}
+,{"stream_name":"stderr","time":62.0569422,"data":"           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":62.056946044,"data":"        inputs_tensor=inputs_tensor,\n"}
+,{"stream_name":"stderr","time":62.056949913,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":62.056953508,"data":"    ...\u003c2 lines\u003e...\n"}
+,{"stream_name":"stderr","time":62.056957177,"data":"        generation_config=generation_config,\n"}
+,{"stream_name":"stderr","time":62.056960828,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":62.056964456,"data":"    )\n"}
+,{"stream_name":"stderr","time":62.056967952,"data":"    ^\n"}
+,{"stream_name":"stderr","time":62.056971416,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/generation/utils.py\", line 1017, in _prepare_text_encoder_decoder_kwargs_for_generation\n"}
+,{"stream_name":"stderr","time":62.056987062,"data":"    model_kwargs[\"encoder_outputs\"]: ModelOutput = encoder(**encoder_kwargs)\n"}
+,{"stream_name":"stderr","time":62.056990741,"data":"                                                   ~~~~~~~^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":62.056994228,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1779, in _wrapped_call_impl\n"}
+,{"stream_name":"stderr","time":62.056997743,"data":"    return self._call_impl(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":62.057000998,"data":"           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":62.057004248,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1790, in _call_impl\n"}
+,{"stream_name":"stderr","time":62.057007759,"data":"    return forward_call(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":62.057011028,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/utils/generic.py\", line 1081, in wrapper\n"}
+,{"stream_name":"stderr","time":62.057014688,"data":"    output = func(self, *args, **kwargs)\n"}
+,{"stream_name":"stderr","time":62.057020658,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/utils/output_capturing.py\", line 287, in wrapper\n"}
+,{"stream_name":"stderr","time":62.057025593,"data":"    outputs = func(self, *args, **kwargs)\n"}
+,{"stream_name":"stderr","time":62.057030566,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/mt5/modeling_mt5.py\", line 690, in forward\n"}
+,{"stream_name":"stderr","time":62.057036096,"data":"    inputs_embeds = self.embed_tokens(input_ids)\n"}
+,{"stream_name":"stderr","time":62.057041088,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1779, in _wrapped_call_impl\n"}
+,{"stream_name":"stderr","time":62.057045426,"data":"    return self._call_impl(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":62.057050105,"data":"           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":62.057054068,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1790, in _call_impl\n"}
+,{"stream_name":"stderr","time":62.057058848,"data":"    return forward_call(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":62.057063342,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/sparse.py\", line 189, in forward\n"}
+,{"stream_name":"stderr","time":62.057067544,"data":"    return F.embedding(\n"}
+,{"stream_name":"stderr","time":62.057071164,"data":"           ~~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":62.057074837,"data":"        input,\n"}
+,{"stream_name":"stderr","time":62.057078626,"data":"        ^^^^^^\n"}
+,{"stream_name":"stderr","time":62.057082327,"data":"    ...\u003c5 lines\u003e...\n"}
+,{"stream_name":"stderr","time":62.057086447,"data":"        self.sparse,\n"}
+,{"stream_name":"stderr","time":62.057090111,"data":"        ^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":62.057093904,"data":"    )\n"}
+,{"stream_name":"stderr","time":62.057097616,"data":"    ^\n"}
+,{"stream_name":"stderr","time":62.057100972,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/functional.py\", line 2567, in embedding\n"}
+,{"stream_name":"stderr","time":62.057104761,"data":"    return torch.embedding(weight, input, padding_idx, scale_grad_by_freq, sparse)\n"}
+,{"stream_name":"stderr","time":62.057108607,"data":"           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":62.057239855,"data":"RuntimeError: Expected all tensors to be on the same device, but got index is on cuda:0, different from other tensors on cpu (when checking argument in method wrapper_CUDA__index_select)\n"}
+,{"stream_name":"stderr","time":83.698754808,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":83.698806995,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":83.95471423,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":83.954737057,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":84.744642131,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":85.906838478,"data":"[NbConvertApp] Writing 383532 bytes to __results__.html\n"}
+]

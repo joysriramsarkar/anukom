@@ -1,7 +1,21 @@
 # Anukom — Bengali parallel clean dataset (open licenses)
 
+**বাংলা সারাংশ:** খোলা-লাইসেন্সের সোর্স থেকে পরিষ্কার করা ৪ ভাষার (en/zh/ja/ko) সমান্তরাল কর্পাস — ৮,১৪,৬২৫টি অনন্য জোড়া, সবগুলো বাংলা লক্ষ্যে, সাথে FLORES-২০০ ইভাল স্লাইস। লাইসেন্স: CC-BY-SA-4.0।
+
 Cleaned en, ja, ko, zh → Bengali parallel corpus for training and evaluating
 Many-to-One Bengali translation models. **License: CC-BY-SA-4.0** (see ATTRIBUTION.md).
+
+## Row schema
+
+| Field | Meaning |
+|---|---|
+| `id` | row identifier |
+| `source`, `target` | source sentence, Bengali translation |
+| `src_lang`, `tgt_lang` | source language code, target language (`bn`) |
+| `corpus` | upstream corpus of the row (e.g. ALT, WikiMatrix) |
+| `domain`, `style`, `split` | subject area, tone/register, split |
+| `provenance` | how the row was produced |
+| `license`, `license_tier` | per-row upstream license and its tier |
 
 ## Contents
 

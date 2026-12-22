@@ -1,0 +1,10 @@
+{
+  "total": 9788,
+  "verdict_breakdown": {
+    "repaired_very_good": 8919,
+    "rejected": 605,
+    "ok_very_good": 264
+  },
+  "very_good": 9183,
+  "rejected": 605
+}

@@ -1,0 +1,12 @@
+{
+  "source_rows": 39875,
+  "candidate_rows": 39875,
+  "unique_ids": 39875,
+  "missing_or_extra_ids": 0,
+  "flag_counts": {
+    "extreme_length_ratio": 1959,
+    "low_bengali_ratio": 4
+  },
+  "flagged_rows": 1962,
+  "license": "CC-BY-NC-4.0; research-only; not release-ready"
+}

@@ -1,0 +1,94 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "pricing_usd_per_million": {
+    "input": 0.3,
+    "output": 2.5,
+    "batch_discount": "50%"
+  },
+  "inputs": {
+    "high": 3108391,
+    "borderline": 2568964,
+    "total": 5677355
+  },
+  "variants": {
+    "reasoned_b30": {
+      "labels_only": false,
+      "prompt_version": "en-bn-gemini-compact-v1",
+      "batch_size": 30,
+      "rows": 60,
+      "counts": {
+        "very_good": 19,
+        "medium": 19,
+        "rejected": 22
+      },
+      "percent": {
+        "very_good": 31.7,
+        "medium": 31.7,
+        "rejected": 36.7
+      },
+      "prompt_tokens": 3421,
+      "output_tokens": 952,
+      "prompt_tokens_per_row": 57.02,
+      "output_tokens_per_row": 15.87,
+      "pilot_cost_usd": 0.003406,
+      "cost_per_million_rows_usd": 56.77,
+      "cost_full_high_borderline_standard_usd": 322.31,
+      "cost_full_high_borderline_batch50_usd": 161.16,
+      "rows_within_usd20_45_standard": 360214,
+      "rows_within_usd20_45_batch50": 720429
+    },
+    "labels_b30": {
+      "labels_only": true,
+      "prompt_version": "en-bn-gemini-labels-v1",
+      "batch_size": 30,
+      "rows": 60,
+      "counts": {
+        "very_good": 12,
+        "medium": 23,
+        "rejected": 25
+      },
+      "percent": {
+        "very_good": 20.0,
+        "medium": 38.3,
+        "rejected": 41.7
+      },
+      "prompt_tokens": 3089,
+      "output_tokens": 368,
+      "prompt_tokens_per_row": 51.48,
+      "output_tokens_per_row": 6.13,
+      "pilot_cost_usd": 0.001847,
+      "cost_per_million_rows_usd": 30.78,
+      "cost_full_high_borderline_standard_usd": 174.74,
+      "cost_full_high_borderline_batch50_usd": 87.37,
+      "rows_within_usd20_45_standard": 664428,
+      "rows_within_usd20_45_batch50": 1328856
+    },
+    "labels_b60": {
+      "labels_only": true,
+      "prompt_version": "en-bn-gemini-labels-v1",
+      "batch_size": 60,
+      "rows": 60,
+      "counts": {
+        "very_good": 20,
+        "medium": 25,
+        "rejected": 15
+      },
+      "percent": {
+        "very_good": 33.3,
+        "medium": 41.7,
+        "rejected": 25.0
+      },
+      "prompt_tokens": 2849,
+      "output_tokens": 349,
+      "prompt_tokens_per_row": 47.48,
+      "output_tokens_per_row": 5.82,
+      "pilot_cost_usd": 0.001727,
+      "cost_per_million_rows_usd": 28.79,
+      "cost_full_high_borderline_standard_usd": 163.43,
+      "cost_full_high_borderline_batch50_usd": 81.72,
+      "rows_within_usd20_45_standard": 710398,
+      "rows_within_usd20_45_batch50": 1420796
+    }
+  },
+  "note": "Pilot samples are 30 random rows from each LaBSE split (seed=42); cost estimates use pilot token averages and official standard-tier USD pricing. Batch API is 50% cheaper."
+}

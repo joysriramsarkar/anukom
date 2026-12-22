@@ -1,0 +1,142 @@
+Building input index for en-bn (may take ~10s)...
+en_bn_labse_high 3108391 rows indexed
+en_bn_labse_borderline 2568964 rows indexed
+Waiting for en-bn verification to finish...
+  waiting... pids=[129920] done_chunks=8947 state=running
+  waiting... pids=[129920] done_chunks=8968 state=running
+  waiting... pids=[129920] done_chunks=8991 state=running
+  waiting... pids=[129920] done_chunks=9014 state=running
+  waiting... pids=[129920] done_chunks=9035 state=running
+  waiting... pids=[129920] done_chunks=9057 state=running
+  waiting... pids=[129920] done_chunks=9080 state=running
+  waiting... pids=[129920] done_chunks=9102 state=running
+  waiting... pids=[129920] done_chunks=9124 state=running
+  waiting... pids=[129920] done_chunks=9145 state=running
+  waiting... pids=[129920] done_chunks=9166 state=running
+  waiting... pids=[129920] done_chunks=9189 state=running
+  waiting... pids=[129920] done_chunks=9212 state=running
+  waiting... pids=[129920] done_chunks=9233 state=running
+  waiting... pids=[129920] done_chunks=9255 state=running
+  waiting... pids=[129920] done_chunks=9278 state=running
+  waiting... pids=[129920] done_chunks=9299 state=running
+  waiting... pids=[129920] done_chunks=9322 state=running
+  waiting... pids=[129920] done_chunks=9343 state=running
+  waiting... pids=[129920] done_chunks=9366 state=running
+  waiting... pids=[129920] done_chunks=9388 state=running
+  waiting... pids=[129920] done_chunks=9409 state=running
+  waiting... pids=[129920] done_chunks=9432 state=running
+  waiting... pids=[129920] done_chunks=9453 state=running
+  waiting... pids=[129920] done_chunks=9475 state=running
+  waiting... pids=[129920] done_chunks=9497 state=running
+  waiting... pids=[129920] done_chunks=9520 state=running
+  waiting... pids=[129920] done_chunks=9541 state=running
+  waiting... pids=[129920] done_chunks=9564 state=running
+  waiting... pids=[129920] done_chunks=9586 state=running
+  waiting... pids=[129920] done_chunks=9606 state=running
+  waiting... pids=[129920] done_chunks=9629 state=running
+  waiting... pids=[129920] done_chunks=9652 state=running
+  waiting... pids=[129920] done_chunks=9673 state=running
+  waiting... pids=[129920] done_chunks=9696 state=running
+  waiting... pids=[129920] done_chunks=9716 state=running
+  waiting... pids=[129920] done_chunks=9740 state=running
+  waiting... pids=[129920] done_chunks=9761 state=running
+  waiting... pids=[129920] done_chunks=9783 state=running
+  waiting... pids=[129920] done_chunks=9804 state=running
+  waiting... pids=[129920] done_chunks=9826 state=running
+  waiting... pids=[129920] done_chunks=9849 state=running
+  waiting... pids=[129920] done_chunks=9871 state=running
+  waiting... pids=[129920] done_chunks=9893 state=running
+  waiting... pids=[129920] done_chunks=9914 state=running
+  waiting... pids=[129920] done_chunks=9937 state=running
+  waiting... pids=[129920] done_chunks=9959 state=running
+  waiting... pids=[129920] done_chunks=9981 state=running
+  waiting... pids=[129920] done_chunks=10002 state=running
+  waiting... pids=[129920] done_chunks=10023 state=running
+  waiting... pids=[129920] done_chunks=10045 state=running
+  waiting... pids=[129920] done_chunks=10068 state=running
+  waiting... pids=[129920] done_chunks=10089 state=running
+  waiting... pids=[129920] done_chunks=10111 state=running
+  waiting... pids=[129920] done_chunks=10133 state=running
+  waiting... pids=[129920] done_chunks=10155 state=running
+  waiting... pids=[129920] done_chunks=10178 state=running
+  waiting... pids=[129920] done_chunks=10200 state=running
+  waiting... pids=[129920] done_chunks=10222 state=running
+  waiting... pids=[129920] done_chunks=10243 state=running
+  waiting... pids=[129920] done_chunks=10266 state=running
+  waiting... pids=[129920] done_chunks=10287 state=running
+  waiting... pids=[129920] done_chunks=10309 state=running
+  waiting... pids=[129920] done_chunks=10331 state=running
+  waiting... pids=[129920] done_chunks=10355 state=running
+  waiting... pids=[129920] done_chunks=10355 state=running
+  waiting... pids=[129920] done_chunks=10376 state=running
+  waiting... pids=[129920] done_chunks=10398 state=running
+  waiting... pids=[129920] done_chunks=10420 state=running
+  waiting... pids=[129920] done_chunks=10435 state=running
+  waiting... pids=[129920] done_chunks=10447 state=running
+  waiting... pids=[129920] done_chunks=10461 state=running
+  waiting... pids=[129920] done_chunks=10480 state=running
+  waiting... pids=[129920] done_chunks=10495 state=running
+  waiting... pids=[129920] done_chunks=10513 state=running
+  waiting... pids=[129920] done_chunks=10530 state=running
+  waiting... pids=[129920] done_chunks=10549 state=running
+  waiting... pids=[129920] done_chunks=10565 state=running
+  waiting... pids=[129920] done_chunks=10583 state=running
+  waiting... pids=[129920] done_chunks=10602 state=running
+  waiting... pids=[129920] done_chunks=10618 state=running
+  waiting... pids=[129920] done_chunks=10637 state=running
+  waiting... pids=[129920] done_chunks=10653 state=running
+  waiting... pids=[129920] done_chunks=10671 state=running
+  waiting... pids=[129920] done_chunks=10690 state=running
+  waiting... pids=[129920] done_chunks=10706 state=running
+  waiting... pids=[129920] done_chunks=10725 state=running
+  waiting... pids=[129920] done_chunks=10741 state=running
+  waiting... pids=[129920] done_chunks=10759 state=running
+  waiting... pids=[129920] done_chunks=10778 state=running
+  waiting... pids=[129920] done_chunks=10794 state=running
+  waiting... pids=[129920] done_chunks=10812 state=running
+  waiting... pids=[129920] done_chunks=10830 state=running
+  waiting... pids=[129920] done_chunks=10847 state=running
+  waiting... pids=[129920] done_chunks=10866 state=running
+  waiting... pids=[129920] done_chunks=10882 state=running
+  waiting... pids=[129920] done_chunks=10901 state=running
+  waiting... pids=[129920] done_chunks=10917 state=running
+  waiting... pids=[129920] done_chunks=10935 state=running
+  waiting... pids=[129920] done_chunks=10954 state=running
+  waiting... pids=[129920] done_chunks=10969 state=running
+  waiting... pids=[129920] done_chunks=10989 state=running
+  waiting... pids=[129920] done_chunks=11006 state=running
+  waiting... pids=[129920] done_chunks=11023 state=running
+  waiting... pids=[129920] done_chunks=11042 state=running
+  waiting... pids=[129920] done_chunks=11058 state=running
+  waiting... pids=[129920] done_chunks=11076 state=running
+  waiting... pids=[129920] done_chunks=11093 state=running
+  waiting... pids=[129920] done_chunks=11110 state=running
+  waiting... pids=[129920] done_chunks=11129 state=running
+  waiting... pids=[129920] done_chunks=11147 state=running
+  waiting... pids=[129920] done_chunks=11164 state=running
+  waiting... pids=[129920] done_chunks=11182 state=running
+  waiting... pids=[129920] done_chunks=11199 state=running
+  waiting... pids=[129920] done_chunks=11218 state=running
+  waiting... pids=[129920] done_chunks=11235 state=running
+  waiting... pids=[129920] done_chunks=11253 state=running
+  waiting... pids=[129920] done_chunks=11270 state=running
+  waiting... pids=[129920] done_chunks=11284 state=running
+en-bn finished/done. done_chunks= 11300
+collected en-bn very_good: 50000
+cjk pool: 50000
+{
+  "total": 100000,
+  "by_src_lang": {
+    "en": 50000,
+    "zh": 15000,
+    "ko": 10000,
+    "ja": 25000
+  },
+  "en_collected": 50000,
+  "cjk_pool": 50000,
+  "unique_after_dedup": 100000
+}
+Traceback (most recent call last):
+  File "/home/joy/projects/onucom/scripts/build_sft_100k.py", line 139, in <module>
+    EOF
+NameError: name 'EOF' is not defined

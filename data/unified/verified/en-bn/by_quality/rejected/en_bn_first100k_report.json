@@ -1,0 +1,338 @@
+{
+  "total_records": 100000,
+  "category_counts": {
+    "quoted_correction": 119,
+    "other": 60903,
+    "mistranslated_as": 84,
+    "quoted_english": 61,
+    "word_order_or_nonsense": 18994,
+    "no_reason": 10404,
+    "omission_missing": 1357,
+    "added_not_in_source": 1982,
+    "number": 441,
+    "english_leak": 1579,
+    "negation": 1862,
+    "broken_grammar": 1524,
+    "unit": 430,
+    "duplication": 127,
+    "foreign_script": 70,
+    "latin_leak_target": 40,
+    "low_bengali_script": 23
+  },
+  "category_examples": {
+    "quoted_correction": [
+      "opus-alt-1",
+      "“ট্রাই”কে “ট্রাইব্রেকার” বলা হয়েছে এবং গোল করার কথা যোগ হয়েছে; অর্থ বদলে গেছে।"
+    ],
+    "other": [
+      "opus-alt-16",
+      "“প্রশ্নের মুখে পড়ে” অর্থটি “প্রশ্ন তোলে” হয়ে গেছে, ফলে উদ্ধৃতির বক্তব্য বদলেছে।"
+    ],
+    "mistranslated_as": [
+      "opus-alt-44",
+      "“Severe Tropical Storm” is mistranslated as a summer storm, omitting its tropical classification."
+    ],
+    "quoted_english": [
+      "opus-alt-266",
+      "“Top executives” is mistranslated as “senior editors.”"
+    ],
+    "word_order_or_nonsense": [
+      "opus-alt-968",
+      "The Bengali is severely garbled and mistranslates the Geneva Convention and ICRC access details."
+    ],
+    "omission_missing": [
+      "opus-alt-11375",
+      "“missing man formation” নিখোঁজ ব্যক্তির খোঁজ হিসেবে ভুল অনূদিত হয়েছে।"
+    ],
+    "added_not_in_source": [
+      "opus-anuvaad-7756",
+      "added extra accused names not in source"
+    ],
+    "number": [
+      "opus-anuvaad-13176",
+      "Wrong number: four people in English, three in Bengali"
+    ],
+    "english_leak": [
+      "opus-anuvaad-241808",
+      "Truncated incomplete sentence with foreign English leakage corrupts translation"
+    ],
+    "negation": [
+      "opus-anuvaad-242055",
+      "Convicted mistranslated as accused, negation of conviction lost"
+    ],
+    "broken_grammar": [
+      "opus-anuvaad-260708",
+      "mistranslates attached and released, broken grammar and meaning"
+    ],
+    "unit": [
+      "opus-anuvaad-267998",
+      "relationship reversed Manish called Punit nephew instead of converse"
+    ],
+    "duplication": [
+      "opus-anuvaad-387246",
+      "Duplicated word লিগ্যাল লিগ্যাল causes repetition error"
+    ],
+    "foreign_script": [
+      "opus-anuvaad-393288",
+      "Bengali corrupted with foreign script repetition and nonsense text"
+    ],
+    "latin_leak_target": [
+      "opus-ccaligned-486177",
+      "local QA: latin_leak_target"
+    ],
+    "low_bengali_script": [
+      "opus-ccaligned-488250",
+      "local QA: low_bengali_script"
+    ]
+  },
+  "fix": {
+    "changed_records": 1130,
+    "rule_counts": {
+      "term_mistranslation": 888,
+      "day_swap": 233,
+      "remove_added_day": 9
+    },
+    "sample_fix_log": [
+      [
+        "opus-alt-13626",
+        "term_mistranslation"
+      ],
+      [
+        "opus-anuvaad-244641",
+        "day_swap"
+      ],
+      [
+        "opus-anuvaad-258115",
+        "day_swap"
+      ],
+      [
+        "opus-anuvaad-260321",
+        "day_swap"
+      ],
+      [
+        "opus-anuvaad-264363",
+        "day_swap"
+      ],
+      [
+        "opus-anuvaad-281820",
+        "day_swap"
+      ],
+      [
+        "opus-anuvaad-300311",
+        "day_swap"
+      ],
+      [
+        "opus-anuvaad-321281",
+        "day_swap"
+      ],
+      [
+        "opus-anuvaad-324267",
+        "day_swap"
+      ],
+      [
+        "opus-anuvaad-326943",
+        "term_mistranslation"
+      ],
+      [
+        "opus-anuvaad-327263",
+        "day_swap"
+      ],
+      [
+        "opus-anuvaad-345801",
+        "day_swap"
+      ],
+      [
+        "opus-anuvaad-348914",
+        "day_swap"
+      ],
+      [
+        "opus-anuvaad-384870",
+        "term_mistranslation"
+      ],
+      [
+        "opus-anuvaad-385094",
+        "term_mistranslation"
+      ],
+      [
+        "opus-anuvaad-385138",
+        "term_mistranslation"
+      ],
+      [
+        "opus-anuvaad-387608",
+        "term_mistranslation"
+      ],
+      [
+        "opus-anuvaad-387880",
+        "term_mistranslation"
+      ],
+      [
+        "opus-anuvaad-388215",
+        "term_mistranslation"
+      ],
+      [
+        "opus-anuvaad-388304",
+        "term_mistranslation"
+      ],
+      [
+        "opus-anuvaad-390336",
+        "term_mistranslation"
+      ],
+      [
+        "opus-anuvaad-390803",
+        "term_mistranslation"
+      ],
+      [
+        "opus-anuvaad-391057",
+        "term_mistranslation"
+      ],
+      [
+        "opus-anuvaad-393632",
+        "term_mistranslation"
+      ],
+      [
+        "opus-anuvaad-394051",
+        "term_mistranslation"
+      ],
+      [
+        "opus-anuvaad-394155",
+        "term_mistranslation"
+      ],
+      [
+        "opus-anuvaad-394186",
+        "term_mistranslation"
+      ],
+      [
+        "opus-anuvaad-394311",
+        "term_mistranslation"
+      ],
+      [
+        "opus-anuvaad-395396",
+        "term_mistranslation"
+      ],
+      [
+        "opus-anuvaad-395470",
+        "term_mistranslation"
+      ],
+      [
+        "opus-anuvaad-396336",
+        "term_mistranslation"
+      ],
+      [
+        "opus-anuvaad-397040",
+        "term_mistranslation"
+      ],
+      [
+        "opus-anuvaad-397380",
+        "term_mistranslation"
+      ],
+      [
+        "opus-anuvaad-397491",
+        "term_mistranslation"
+      ],
+      [
+        "opus-anuvaad-397499",
+        "term_mistranslation"
+      ],
+      [
+        "opus-anuvaad-397817",
+        "term_mistranslation"
+      ],
+      [
+        "opus-anuvaad-398041",
+        "term_mistranslation"
+      ],
+      [
+        "opus-anuvaad-399961",
+        "term_mistranslation"
+      ],
+      [
+        "opus-anuvaad-400801",
+        "term_mistranslation"
+      ],
+      [
+        "opus-anuvaad-400979",
+        "term_mistranslation"
+      ],
+      [
+        "opus-anuvaad-401390",
+        "term_mistranslation"
+      ],
+      [
+        "opus-anuvaad-457810",
+        "term_mistranslation"
+      ],
+      [
+        "opus-anuvaad-536411",
+        "remove_added_day"
+      ],
+      [
+        "opus-anuvaad-542308",
+        "remove_added_day"
+      ],
+      [
+        "opus-anuvaad-543275",
+        "remove_added_day"
+      ],
+      [
+        "opus-anuvaad-544219",
+        "remove_added_day"
+      ],
+      [
+        "opus-anuvaad-547283",
+        "remove_added_day"
+      ],
+      [
+        "opus-anuvaad-552230",
+        "remove_added_day"
+      ],
+      [
+        "opus-anuvaad-555385",
+        "remove_added_day"
+      ],
+      [
+        "opus-anuvaad-558203",
+        "remove_added_day"
+      ],
+      [
+        "opus-anuvaad-562627",
+        "term_mistranslation"
+      ],
+      [
+        "opus-anuvaad-565380",
+        "day_swap"
+      ],
+      [
+        "opus-anuvaad-566471",
+        "remove_added_day"
+      ],
+      [
+        "opus-anuvaad-569219",
+        "term_mistranslation"
+      ],
+      [
+        "opus-anuvaad-571592",
+        "day_swap"
+      ],
+      [
+        "opus-anuvaad-589821",
+        "day_swap"
+      ],
+      [
+        "opus-anuvaad-592295",
+        "term_mistranslation"
+      ],
+      [
+        "opus-anuvaad-600326",
+        "term_mistranslation"
+      ],
+      [
+        "opus-anuvaad-600329",
+        "term_mistranslation"
+      ],
+      [
+        "opus-anuvaad-602386",
+        "term_mistranslation"
+      ]
+    ]
+  }
+}

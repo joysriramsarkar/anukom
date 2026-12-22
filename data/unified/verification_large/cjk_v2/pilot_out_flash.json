@@ -1,0 +1,306 @@
+{
+  "results": [
+    {
+      "id": "opus-ja-alt-13327",
+      "issues": [
+        "omission",
+        "addition",
+        "punctuation"
+      ],
+      "reason": "Original target omitted 'as a member of an office involved in', added 'his' before the TV show, and had awkward comma/hyphen punctuation; repaired to match the Japanese source accurately.",
+      "target": "কয়েক সপ্তাহ আগে, জনপ্রিয় টেলিভিশন অনুষ্ঠান আলফা টিভির \"জৌংলা\"-তে সাংবাদিক ম্যাকিস ট্রায়ান্টাফাইলোপৌলাস তথ্য প্রকাশ করার পর, বেআইনি দুর্নীতি ও ঘুষের সঙ্গে জড়িত একটি দপ্তরের সদস্য হিসেবে সংসদ সদস্য ও আইনজীবী পেট্রোস ম্যান্টৌভালোসকে পদচ্যুত করা হয়।",
+      "verdict": "repaired_very_good"
+    },
+    {
+      "id": "opus-ko-wikimatrix-2525",
+      "issues": [
+        "omission",
+        "mistranslation"
+      ],
+      "reason": "Original target omitted 'one of' (turning 'one of the most prominent figures' into 'the most important person') and rendered 'early 1970s' ambiguously as '১৯৭০-এর প্রথম দিকে'; repaired for full accuracy.",
+      "target": "১৯৭০-এর দশকের শুরুতে তিনি বলিউড চলচ্চিত্রে \"রাগী যুবক\" হিসেবে খ্যাতি অর্জন করেন এবং এরপর ভারতীয় চলচ্চিত্রের ইতিহাসে অন্যতম খ্যাতনামা ব্যক্তিত্ব হয়ে ওঠেন।",
+      "verdict": "repaired_very_good"
+    },
+    {
+      "id": "opus-zh-wikimatrix-11449",
+      "issues": [
+        "mistranslation",
+        "spelling"
+      ],
+      "reason": "Original target changed '品牌的絲綢和服務' (the brand's silk and service) to 'সিল্ক এন্ড শাইন', misspelled 'ফিয়েট পিয়েলা এর' instead of 'ফিয়াট প্যালিওর', and 'জুয়েলারী'; repaired faithfully to the Chinese source.",
+      "target": "এরপর তিনি ব্র্যান্ডের সিল্ক ও সার্ভিস, হুইসপার, নাথেল্লা জুয়েলারি এবং ফিয়াট প্যালিওর জন্য প্রচারণামূলক কাজ করেছেন।",
+      "verdict": "repaired_very_good"
+    },
+    {
+      "id": "opus-zh-wikimatrix-16250",
+      "issues": [
+        "typo",
+        "omission"
+      ],
+      "reason": "Original target had typo 'স্থাপকরবে' instead of 'স্থাপন করবে' and omitted '完整的' (complete/full-fledged); repaired.",
+      "target": "সতীশ ধাওয়ান মহাকাশ কেন্দ্রের পরিচালক এমসি দাথান জানান যে, ইসরো বেঙ্গালুরুতে একটি পূর্ণাঙ্গ মহাকাশচারী প্রশিক্ষণ কেন্দ্র স্থাপন করবে।",
+      "verdict": "repaired_very_good"
+    },
+    {
+      "id": "opus-ja-alt-11167",
+      "issues": [
+        "addition",
+        "awkward"
+      ],
+      "reason": "Original target hallucinated 'তাঁর' (his) before publisher and had repetitive phrasing with 'সঙ্গে'; repaired cleanly.",
+      "target": "উইকিনিউজ ভিডিও সরিয়ে ফেলার বিষয়ে বিবৃতির জন্য গির্জা, প্রকাশনা সংস্থা এবং ইউটিউবের সঙ্গে যোগাযোগ করেছে, তবে এখনও কোনো উত্তর পায়নি।",
+      "verdict": "repaired_very_good"
+    },
+    {
+      "id": "opus-zh-wikimatrix-3384",
+      "issues": [
+        "omission",
+        "mistranslation"
+      ],
+      "reason": "Original target omitted 'these' (這些), 'later' (後來), and 'a' (一個), and translated 'their own country' as 'home'; repaired for complete fidelity.",
+      "target": "এই রোডেশিয়ানরা তিন বছর দায়িত্ব পালনের পর নিজেদের দেশে ফিরে যায় এবং পরবর্তীতে একটি নিউজিল্যান্ড স্কোয়াড্রন তাদের স্থলাভিষিক্ত হয়।",
+      "verdict": "repaired_very_good"
+    },
+    {
+      "id": "opus-ja-kde4-5919",
+      "issues": [
+        "grammar"
+      ],
+      "reason": "Original target 'ফাইল সিস্টেম তথ্য' lacked the possessive ending 'ের' corresponding to 'の' ('ফাইল সিস্টেমের তথ্য'); repaired for natural Bengali grammar.",
+      "target": "ফাইল সিস্টেমের তথ্য পরীক্ষা করা যায়নি:",
+      "verdict": "repaired_very_good"
+    },
+    {
+      "id": "opus-zh-wikimatrix-6078",
+      "issues": [
+        "english_leak",
+        "mistranslation",
+        "omission"
+      ],
+      "reason": "Original target leaked 'p. 18', mistranslated 'other famines' as 'most famines', and omitted 'this time' (這次); repaired.",
+      "target": "পৃষ্ঠা ১৮: অন্যান্য দুর্ভিক্ষের মতো, বাংলাদেশে এবারের দুর্ভিক্ষের কারণও ছিল বহুবিধ।",
+      "verdict": "repaired_very_good"
+    },
+    {
+      "id": "opus-ko-ted2020-6091",
+      "issues": [],
+      "reason": "Accurate and natural conversational Bengali rendering of the Korean source.",
+      "target": "",
+      "verdict": "ok_very_good"
+    },
+    {
+      "id": "opus-ko-ted2020-8397",
+      "issues": [
+        "spelling",
+        "omission",
+        "awkward"
+      ],
+      "reason": "Original target misspelled 'আবিস্কার' (should be 'আবিষ্কার'), omitted '정말' (truly/really), and had slightly calqued word order; repaired.",
+      "target": "আর আপনি যখন এই বিষয়টি বুঝতে পারবেন, তখন সত্যিই অসাধারণ কিছু আবিষ্কার করবেন।",
+      "verdict": "repaired_very_good"
+    },
+    {
+      "id": "opus-zh-ted2020-795",
+      "issues": [
+        "mistranslation",
+        "omission",
+        "punctuation",
+        "spelling"
+      ],
+      "reason": "Original target changed singular '佢' to plural 'তাদের', omitted '好多' (greatly), misspelled 'সম্ভবনা', missed spaces after commas, and used '|' instead of '।'; repaired.",
+      "target": "তার পুষ্টিকর খাবার—অর্থাৎ ফল ও দুধ, কম চিনি ও কম লবণযুক্ত খাবার—খাওয়ার সম্ভাবনা অনেক বেড়ে যায়।",
+      "verdict": "repaired_very_good"
+    },
+    {
+      "id": "opus-zh-alt-7838",
+      "issues": [
+        "mistranslation",
+        "spelling"
+      ],
+      "reason": "Original target mistranslated 'tour guide' as 'ভ্রমণ প্রদর্শক', 'cultural relics' as 'শিল্পকর্ম', and exaggerated/misspelled 'অগুণিত'; repaired.",
+      "target": "একজন অস্ট্রিয়ান ট্যুর গাইডের বাড়িতে অনেক পাচারকৃত প্রত্নবস্তু পাওয়া গেছে।",
+      "verdict": "repaired_very_good"
+    },
+    {
+      "id": "opus-zh-wikimatrix-26574",
+      "issues": [
+        "omission",
+        "addition"
+      ],
+      "reason": "Original target omitted 'of Bangladeshis' (孟加拉國人的) and 'continuous' (不斷), and hallucinated 'in Pakistan'; repaired.",
+      "target": "১৯৯৫ সালের মধ্যে বাংলাদেশিদের ক্রমাগত অভিবাসন ২,৫০০,০০০ জন ছাড়িয়ে যায়।",
+      "verdict": "repaired_very_good"
+    },
+    {
+      "id": "opus-zh-wikimatrix-1048",
+      "issues": [
+        "addition",
+        "grammar",
+        "punctuation"
+      ],
+      "reason": "Original target hallucinated 'সম্ভাব্য সহযোগিতার জন্য', had ungrammatical 'মাইক্রোসফট উপর', and missing space after semicolon; repaired.",
+      "target": "আইবিএম-এর সাথে অংশীদারিত্বের কারণে ১৯৯০ সালে ফেডারেল ট্রেড কমিশন মাইক্রোসফটের ওপর নজরদারি শুরু করে; এটি মার্কিন সরকারের সঙ্গে এক দশকেরও বেশি সময়ব্যাপী আইনি সংঘাতের সূচনা চিহ্নিত করে।",
+      "verdict": "repaired_very_good"
+    },
+    {
+      "id": "opus-zh-alt-11127",
+      "issues": [
+        "mistranslation",
+        "spelling"
+      ],
+      "reason": "Original target mistranslated 'in the original document' as 'মূল পূরণের সময়ে' and misspelled 'ঘন্টা' instead of 'ঘণ্টা'; repaired.",
+      "target": "মূল নথিতে ঘণ্টাপ্রতি মজুরি কমিয়ে ঘণ্টায় ১২.৫০ ডলার করার অনুরোধ জানানো হয়েছিল।",
+      "verdict": "repaired_very_good"
+    },
+    {
+      "id": "opus-ja-ted2020-4342",
+      "issues": [
+        "mistranslation",
+        "punctuation",
+        "spelling"
+      ],
+      "reason": "Original target mistranslated '子ども' (child) as 'কিশোর' (adolescent), lacked proper punctuation, and misspelled 'কোনো' and 'কী'; repaired.",
+      "target": "এই শব্দটার সাথে যখন আমার প্রথম পরিচয় হয়, তখন আমি ছোট ছিলাম—এটি আমার খুব পছন্দ হয়েছিল, কিন্তু এর অর্থ বুঝতে পারিনি।",
+      "verdict": "repaired_very_good"
+    },
+    {
+      "id": "opus-ja-alt-620",
+      "issues": [
+        "omission",
+        "spelling",
+        "grammar"
+      ],
+      "reason": "Original target omitted 'backed by international maritime treaties' (国際海事条約を裏付けに), misspelled 'ইস্রায়েল'/'ফী', and distorted active/passive voice; repaired.",
+      "target": "কর্মকর্তারা জানিয়েছেন যে, আন্তর্জাতিক সামুদ্রিক চুক্তির ভিত্তিতে ইসরায়েল জাহাজ পরিচালকদের সতর্ক করবে যে জব্দের খরচ পরিশোধ না করা পর্যন্ত নাবিক ও জাহাজগুলোকে আটক রাখা হতে পারে।",
+      "verdict": "repaired_very_good"
+    },
+    {
+      "id": "opus-ja-alt-12467",
+      "issues": [
+        "addition",
+        "spelling"
+      ],
+      "reason": "Original target hallucinated 'লেলিহান শিখা এবং' (blazing flames) even though the Japanese states only smoke was seen, and misspelled 'অগ্নিকান্ডের'; repaired.",
+      "target": "সন্ধ্যা ৭:০০টার দিকে আগুনের বেশিরভাগই নিভিয়ে ফেলা সম্ভব হয়েছিল, তবে ভবন থেকে তখনও ধোঁয়া বের হতে দেখা যাচ্ছিল।",
+      "verdict": "repaired_very_good"
+    },
+    {
+      "id": "opus-ja-alt-16931",
+      "issues": [
+        "mistranslation",
+        "addition",
+        "spelling"
+      ],
+      "reason": "Original target asserted 'claimed responsibility for the shooting' instead of translating the Japanese source ('発砲に対する非難が問われている' - condemnation/blame for the shooting is questioned), and had English loan/spelling issues ('মেসেজের', 'দাবী'); repaired to accurately reflect the Japanese source.",
+      "target": "কন্টিনিউইটি আইআরএ-র উত্তর আরমাঘ ব্যাটালিয়নের পক্ষ থেকে বেলফাস্টের সংবাদমাধ্যমে পাঠানো একটি সাংকেতিক বার্তায় গুলিবর্ষণের নিন্দা নিয়ে প্রশ্ন তোলা হয়েছে।",
+      "verdict": "repaired_very_good"
+    },
+    {
+      "id": "opus-ko-wikimatrix-2047",
+      "issues": [
+        "mistranslation",
+        "omission"
+      ],
+      "reason": "Original target omitted 'morning' (아침) and mistranslated 'information' (정보) as 'news analysis'; repaired.",
+      "target": "এটি একটি সকালের সংবাদ অনুষ্ঠান, যা সংবাদ ও তথ্য পরিবেশন করে।",
+      "verdict": "repaired_very_good"
+    },
+    {
+      "id": "opus-ja-wikimatrix-12182",
+      "issues": [
+        "mistranslation"
+      ],
+      "reason": "Original target was a complete mistranslation ('নারীর চরমানন্দে কোনও রূপ বীর্যপাত হয় না'); re-translated accurately from the Japanese source.",
+      "target": "নারীদের তো একেবারেই কোনো অনুভূতি নেই, তাই না।",
+      "verdict": "repaired_very_good"
+    },
+    {
+      "id": "opus-zh-wikimatrix-3463",
+      "issues": [
+        "grammar",
+        "mistranslation"
+      ],
+      "reason": "Original target was garbled machine-translationese with wrong terminology ('সর্বৈব বিরোধীতা' for totalitarianism); re-translated fluently and accurately.",
+      "target": "স্টিফেন কোটকিনের যুক্তি অনুসারে, ১৯৯১ সাল \"রাজনৈতিক ইতিহাসের পুনরুদ্ধার এবং সর্বগ্রাসীবাদের স্পষ্ট পুনরাবির্ভাবকে ত্বরান্বিত করেছিল, যা সেই দৃষ্টিভঙ্গিটিকে ভিন্নভাবে ব্যাখ্যা করে... যা সংশোধনবাদীরা কবর দিতে চেয়েছিল\"।",
+      "verdict": "repaired_very_good"
+    },
+    {
+      "id": "opus-ja-alt-5667",
+      "issues": [
+        "mistranslation"
+      ],
+      "reason": "Original target reversed the meaning by translating '廃止する' (abolish) as 'অনুমোদন করার' (approve); repaired.",
+      "target": "আন্তর্জাতিক সম্প্রদায় ফিজির রাষ্ট্রপতির সংবিধান বাতিল করার সিদ্ধান্তের নিন্দা করেছে।",
+      "verdict": "repaired_very_good"
+    },
+    {
+      "id": "opus-zh-wikimatrix-15550",
+      "issues": [
+        "mistranslation",
+        "spelling"
+      ],
+      "reason": "Original target was a completely unrelated mistranslation with broken character encoding ('অালেম', 'অাহ্বান'); re-translated accurately.",
+      "target": "তিনি তাঁর অসাধারণ বুদ্ধিমত্তার জোরে একে একে সবকিছুর সমাধান করেন, অসৎ কাজ দমন ও সৎ কাজের প্রসার ঘটান, অযোগ্য কর্মকর্তাদের শাস্তি দেন এবং ন্যায়বিচার সমুন্নত করেন।",
+      "verdict": "repaired_very_good"
+    },
+    {
+      "id": "opus-ko-wikimatrix-7231",
+      "issues": [
+        "mistranslation",
+        "omission"
+      ],
+      "reason": "Original target mistranslated '우유 토스트' (milk toast) as 'পিগমেন্ট পাথর' (pigment stones) and dropped 'also' (도); repaired.",
+      "target": "এশিয়াতেও মিল্ক টোস্ট প্রচুর পাওয়া যায়।",
+      "verdict": "repaired_very_good"
+    },
+    {
+      "id": "opus-ja-wikimatrix-29909",
+      "issues": [
+        "mistranslation",
+        "number",
+        "addition"
+      ],
+      "reason": "Original target mistranslated '5,000 ドル' (dollars) as '৫০০০ টাকা', changed 'these companies' to 'each of them', and added 'ও' (also); repaired.",
+      "target": "এই কোম্পানিগুলোকে ৫,০০০ ডলার জরিমানা করা হয়েছিল।",
+      "verdict": "repaired_very_good"
+    },
+    {
+      "id": "opus-ko-ted2020-404",
+      "issues": [
+        "mistranslation",
+        "name"
+      ],
+      "reason": "Original target mistranslated '교육감' (school superintendent) as 'সহকারি' (assistant) and added 'শুধু'; repaired.",
+      "target": "আমি একজন সরকারি স্কুলের শিক্ষক। আমি আমাদের শিক্ষা তত্ত্বাবধায়কের বিষয়ে একটি ঘটনা আপনাদের শোনাতে চাই।",
+      "verdict": "repaired_very_good"
+    },
+    {
+      "id": "opus-ja-wikimatrix-36012",
+      "issues": [
+        "mistranslation",
+        "spelling"
+      ],
+      "reason": "Original target mistranslated '青' (blue) as 'সবুজ' (green) and misspelled 'বর্নে'; repaired.",
+      "target": "এরপর মূল রঙ পরিবর্তন করে নীল করা হয়।",
+      "verdict": "repaired_very_good"
+    },
+    {
+      "id": "opus-ko-wikimatrix-12813",
+      "issues": [
+        "mistranslation"
+      ],
+      "reason": "Original target completely mistranslated 'recent match results and upcoming schedule' as 'past winners and runners-up'; repaired.",
+      "target": "নিচে সাম্প্রতিক খেলার ফলাফল এবং আসন্ন সময়সূচির তালিকা দেওয়া হলো।",
+      "verdict": "repaired_very_good"
+    },
+    {
+      "id": "opus-ko-wikimatrix-14343",
+      "issues": [
+        "mistranslation"
+      ],
+      "reason": "Original target was a completely unrelated mistranslation; re-translated accurately from the Korean source.",
+      "target": "এটি আরোহবাদের বিপরীত, যে মতবাদ অনুসারে বিজ্ঞান সম্পূর্ণ প্রশ্নাতীত তথ্যের ওপর ভিত্তি করে প্রতিষ্ঠিত।",
+      "verdict": "repaired_very_good"
+    }
+  ]
+}

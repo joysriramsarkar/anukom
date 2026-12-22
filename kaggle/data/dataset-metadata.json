@@ -7,5 +7,5 @@
     }
   ],
   "isPrivate": true,
-  "description": "Anukom: balanced 100k en/zh/ja/ko->bn SFT subset + dev + FLORES eval slices."
+  "description": "Anukom first-generation SFT data for multilingual (en/zh/ja/ko) -> Bengali translation. train_100k.jsonl: 99,943 rows (en 60,000, ja 14,943, zh 15,000, ko 10,000); dev_2k.jsonl: 2,000 en->bn dev rows. Row schema: id, source, target, src_lang, tgt_lang, domain, style, split, provenance, license, license_tier. Mixed upstream licenses - each row carries its own license and license_tier; this dataset grants no new license over the underlying text. See README.md for details."
 }

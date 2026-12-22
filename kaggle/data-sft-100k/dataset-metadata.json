@@ -1,0 +1,10 @@
+{
+  "title": "Anukom 100k very-good SFT mix v1",
+  "id": "joysriramsarkar/anukom-data-sft-100k",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "description": "Anukom 100k high-quality SFT mix for multilingual->Bengali translation: 100,000 rows in train_100k_v1.jsonl (en 50,000, ja 25,000, zh 15,000, ko 10,000). Row schema: source, target, src_lang, tgt_lang, provenance, quality. Dataset license declared CC-BY-4.0; rows derive from upstream corpora that carry their own licenses - check before commercial reuse. See README.md."
+}

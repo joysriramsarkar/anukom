@@ -1,0 +1,11 @@
+{
+  "source_rows": 1832,
+  "judged_rows": 1832,
+  "missing": 0,
+  "verdict_counts": {
+    "very_good": 1170,
+    "medium": 653,
+    "rejected": 9
+  },
+  "missing_ids": []
+}

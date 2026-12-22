@@ -1,14 +1,14 @@
 {
   "total_rows": 101301,
-  "rows_with_issues": 93878,
+  "rows_with_issues": 93870,
   "severity": {
-    "warn": 53991,
+    "warn": 53983,
     "bad": 39887
   },
   "issue_counts": {
     "semantic_medium": 48239,
     "semantic_rejected": 39873,
-    "extreme_length_ratio": 31494,
+    "extreme_length_ratio": 30516,
     "digit_number_mismatch": 23858,
     "newline": 22788,
     "unbalanced_quotes": 98,

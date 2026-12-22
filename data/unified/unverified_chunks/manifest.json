@@ -1,0 +1,22 @@
+{
+  "bn_ko": {
+    "rows": 10000,
+    "files": 1
+  },
+  "bn_ja_arena_merged": {
+    "rows": 101301,
+    "files": 11
+  },
+  "bn_ja_batches": {
+    "rows": 1999,
+    "files": 1
+  },
+  "en_bn_borderline": {
+    "rows": 502152,
+    "files": 51
+  },
+  "en_bn_unscored": {
+    "rows": 0,
+    "files": 0
+  }
+}

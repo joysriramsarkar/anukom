@@ -1,0 +1,14 @@
+{
+  "single_pair_tokens": {
+    "tokens_total_1pair_hello": 81,
+    "tokens_30pair_shared_plus_1_noul": 2015,
+    "detail": "tiny pair + 1 choice = 81 tokens; full rubric single-pair runs averaged 369.8 tokens/row on 60-row pilot"
+  },
+  "batch_60_optimized_detailed_rubric_tokens": 5588,
+  "batch_700_opus_alt_tokens": 86324,
+  "choice_vs_noul_100_rows_old_format": {
+    "choice_tokens": 9184,
+    "score_tokens": 11284,
+    "noul_tokens": 10884
+  }
+}

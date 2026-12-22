@@ -1,0 +1,64 @@
+/home/joy/projects/onucom/.venv/lib/python3.11/site-packages/peft/import_utils.py:52: FutureWarning: Support for Transformers < 5.6 is deprecated in PEFT and will be removed in the next release, v1.0. You have Transformers 4.57.6. Please upgrade to Transformers >= 5.6.
+  warnings.warn(
+You are using the default legacy behaviour of the <class 'transformers.models.t5.tokenization_t5.T5Tokenizer'>. This is expected, and simply means that the `legacy` (previous) behavior will be used so nothing changes for you. If you want to use the new behaviour, set `legacy=False`. This should only be set if you understand what it means, and thoroughly read the reason why this was added as explained in https://github.com/huggingface/transformers/pull/24565
+/home/joy/projects/onucom/.venv/lib/python3.11/site-packages/transformers/convert_slow_tokenizer.py:566: UserWarning: The sentencepiece tokenizer that you are converting to a fast tokenizer uses the byte fallback option which is not implemented in the fast tokenizers. In practice this means that the fast version of the tokenizer can produce unknown tokens whereas the sentencepiece version would have converted these unknown tokens into a sequence of byte tokens matching the original piece of text.
+  warnings.warn(
+`torch_dtype` is deprecated! Use `dtype` instead!
+distill/en: chrF++ 6.81 BLEU 0.27 empty 0/1012
+  SRC : "We now have 4-month-old mice that are non-diabetic that used to be diabetic," he added.
+  PRED: দিনের মধ্যে আমরা কিন্তু একটি বাচ্চা that ছিল diabetic, তবে তারা ছিলেন diabetic।
+  REF : """আমাদের এখন ৪-মাস-বয়সী ডায়াবেটিস রোগ ছাড়া ইদুর আছে যেগুলোর আগে ডায়াবেটিস রোগ ছিল,"" তিনি যোগ করলেন।"
+  SRC : Dr. Ehud Ur, professor of medicine at Dalhousie University in Halifax, Nova Scotia and cha
+  PRED: তিনি added, "The research is still in its early stages"।
+  REF : হেলিফ্যাক্সে ডালহৌসি বিশ্ববিদ্যালয়ের মেডিসিন বিভাগের প্রফেসর ডঃ ইহুড আর, নোভা স্কটিয়া এবং কানাডিয়ান ডায়াবেটিস এসোসিয়েশনে
+distill/zh: chrF++ 8.77 BLEU 0.13 empty 0/1012
+  SRC : 他补充道：“我们现在有 4 个月大没有糖尿病的老鼠，但它们曾经得过该病。”
+  PRED: বিষয়টি তিনি বলেন, "আমরা এই সময় তিন দিন বয়স্ক মানুষ কিন্তু আমি বিশ্বাস করি, আমরা এখন কোন মানুষের মৃত্যু নেই, তবে তারা 
+  REF : """আমাদের এখন ৪-মাস-বয়সী ডায়াবেটিস রোগ ছাড়া ইদুর আছে যেগুলোর আগে ডায়াবেটিস রোগ ছিল,"" তিনি যোগ করলেন।"
+  SRC : 埃胡德·乌尔博士（新斯科舍省哈利法克斯市达尔豪西大学医学教授，加拿大糖尿病协会临床与科学部门教授）提醒，这项研究仍处在早期阶段。
+  PRED: বিষয়টি বর্তমানে চলছে।
+  REF : হেলিফ্যাক্সে ডালহৌসি বিশ্ববিদ্যালয়ের মেডিসিন বিভাগের প্রফেসর ডঃ ইহুড আর, নোভা স্কটিয়া এবং কানাডিয়ান ডায়াবেটিস এসোসিয়েশনে
+distill/ja: chrF++ 8.36 BLEU 0.05 empty 0/1012
+  SRC : 「我々が飼っている生後4か月のマウスはかつて糖尿病でしたが現在は糖尿病ではない、」と彼は付け加えました。
+  PRED: দিনের মধ্যে তিনি মৃত্যুর জন্য অসুস্থ ছিলেন।
+  REF : """আমাদের এখন ৪-মাস-বয়সী ডায়াবেটিস রোগ ছাড়া ইদুর আছে যেগুলোর আগে ডায়াবেটিস রোগ ছিল,"" তিনি যোগ করলেন।"
+  SRC : ノバスコシア州ハリファックスにあるダルハウジー大学医学部教授でカナダ糖尿病協会の臨床・科学部門の責任者を務めるエフード・ウル博士は、この研究はまだ初期段階にあるとして注意を促しまし
+  PRED: দিল্লি বিশ্ববিদ্যালয়ের অধ্যাপক এবং বিজ্ঞানী ছিলেন।
+  REF : হেলিফ্যাক্সে ডালহৌসি বিশ্ববিদ্যালয়ের মেডিসিন বিভাগের প্রফেসর ডঃ ইহুড আর, নোভা স্কটিয়া এবং কানাডিয়ান ডায়াবেটিস এসোসিয়েশনে
+distill/ko: chrF++ 9.05 BLEU 0.10 empty 0/1012
+  SRC : "그는 ""현재 4개월 된 당뇨병에서 치료된 생쥐가 있다""고 덧붙였다."
+  PRED: বিষয়টি তিনি "বর্তমানে 4 মাস বয়সী ছিল"।
+  REF : """আমাদের এখন ৪-মাস-বয়সী ডায়াবেটিস রোগ ছাড়া ইদুর আছে যেগুলোর আগে ডায়াবেটিস রোগ ছিল,"" তিনি যোগ করলেন।"
+  SRC : 노바스코샤주 핼리팩스의 댈하우지대학교 의과 교수이자 캐나다 당뇨 협회 임상과학부 의장인 Ehud Ur 박사는 이 연구가 아직 초기 단계라고 경고했습니다.
+  PRED: বিষয়টি বেশ দ্রুত পর্যবেক্ষণ করা হয়।
+  REF : হেলিফ্যাক্সে ডালহৌসি বিশ্ববিদ্যালয়ের মেডিসিন বিভাগের প্রফেসর ডঃ ইহুড আর, নোভা স্কটিয়া এবং কানাডিয়ান ডায়াবেটিস এসোসিয়েশনে
+{
+  "en": {
+    "chrf": 6.810242655680662,
+    "bleu": 0.27167684707642015,
+    "empty": 0,
+    "n": 1012
+  },
+  "zh": {
+    "chrf": 8.767305969464694,
+    "bleu": 0.12697351150078673,
+    "empty": 0,
+    "n": 1012
+  },
+  "ja": {
+    "chrf": 8.3612877947466,
+    "bleu": 0.053506845986709455,
+    "empty": 0,
+    "n": 1012
+  },
+  "ko": {
+    "chrf": 9.048372517799304,
+    "bleu": 0.10190685288748595,
+    "empty": 0,
+    "n": 1012
+  }
+}
+Traceback (most recent call last):
+  File "/home/joy/projects/onucom/scripts/eval_distill_adapter.py", line 47, in <module>
+    EOF
+NameError: name 'EOF' is not defined

@@ -1,0 +1,127 @@
+{
+  "nllb": {
+    "path": "reports/preds/nllb_ct2_flores_800.jsonl",
+    "field": "pred",
+    "n": 800,
+    "system": 0.8139,
+    "by_lang": {
+      "en": {
+        "n": 200,
+        "comet": 0.862
+      },
+      "ja": {
+        "n": 200,
+        "comet": 0.8021
+      },
+      "ko": {
+        "n": 200,
+        "comet": 0.7887
+      },
+      "zh": {
+        "n": 200,
+        "comet": 0.8026
+      }
+    },
+    "ids_from": "kaggle/output-mt5-v2/predictions.jsonl"
+  },
+  "mt5clean": {
+    "path": "kaggle/output-mt5-clean/predictions.jsonl",
+    "field": "pred",
+    "n": 800,
+    "system": 0.6267,
+    "by_lang": {
+      "en": {
+        "n": 200,
+        "comet": 0.6659
+      },
+      "ja": {
+        "n": 200,
+        "comet": 0.6235
+      },
+      "ko": {
+        "n": 200,
+        "comet": 0.598
+      },
+      "zh": {
+        "n": 200,
+        "comet": 0.6195
+      }
+    },
+    "ids_from": "kaggle/output-mt5-v2/predictions.jsonl"
+  },
+  "mt5v2": {
+    "path": "kaggle/output-mt5-v2/predictions.jsonl",
+    "field": "pred",
+    "n": 800,
+    "system": 0.5377,
+    "by_lang": {
+      "en": {
+        "n": 200,
+        "comet": 0.5695
+      },
+      "ja": {
+        "n": 200,
+        "comet": 0.5163
+      },
+      "ko": {
+        "n": 200,
+        "comet": 0.5326
+      },
+      "zh": {
+        "n": 200,
+        "comet": 0.5322
+      }
+    },
+    "ids_from": "kaggle/output-mt5-v2/predictions.jsonl"
+  },
+  "mt5_100k_resume": {
+    "path": "reports/preds/mt5_100k_resume_flores200.jsonl",
+    "field": "pred",
+    "n": 800,
+    "system": 0.6245,
+    "by_lang": {
+      "en": {
+        "n": 200,
+        "comet": 0.6555
+      },
+      "ja": {
+        "n": 200,
+        "comet": 0.6184
+      },
+      "ko": {
+        "n": 200,
+        "comet": 0.6086
+      },
+      "zh": {
+        "n": 200,
+        "comet": 0.6154
+      }
+    },
+    "ids_from": "kaggle/output-mt5-v2/predictions.jsonl"
+  },
+  "mt5_500k_resume": {
+    "path": "reports/preds/mt5_500k_resume_flores200.jsonl",
+    "field": "pred",
+    "n": 800,
+    "system": 0.6388,
+    "by_lang": {
+      "en": {
+        "n": 200,
+        "comet": 0.6699
+      },
+      "ja": {
+        "n": 200,
+        "comet": 0.6367
+      },
+      "ko": {
+        "n": 200,
+        "comet": 0.6105
+      },
+      "zh": {
+        "n": 200,
+        "comet": 0.6381
+      }
+    },
+    "ids_from": "kaggle/output-mt5-v2/predictions.jsonl"
+  }
+}

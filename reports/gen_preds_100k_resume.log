@@ -1,0 +1,17 @@
+/home/joy/projects/onucom/.venv/lib/python3.11/site-packages/peft/import_utils.py:52: FutureWarning: Support for Transformers < 5.6 is deprecated in PEFT and will be removed in the next release, v1.0. You have Transformers 4.57.6. Please upgrade to Transformers >= 5.6.
+  warnings.warn(
+You are using the default legacy behaviour of the <class 'transformers.models.t5.tokenization_t5.T5Tokenizer'>. This is expected, and simply means that the `legacy` (previous) behavior will be used so nothing changes for you. If you want to use the new behaviour, set `legacy=False`. This should only be set if you understand what it means, and thoroughly read the reason why this was added as explained in https://github.com/huggingface/transformers/pull/24565
+`torch_dtype` is deprecated! Use `dtype` instead!
+en: 200 rows
+  en 16/200  15s
+  en 176/200  139s
+zh: 200 rows
+  zh 16/200  174s
+  zh 176/200  295s
+ja: 200 rows
+  ja 16/200  327s
+  ja 176/200  445s
+ko: 200 rows
+  ko 16/200  476s
+  ko 176/200  588s
+done in 612s -> /home/joy/projects/onucom/reports/preds/mt5_100k_resume_flores200.jsonl

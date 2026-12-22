@@ -55,3 +55,22 @@ token
 .vscode/
 *.xz
 *.zip
+
+# Local runtime / scratch / backup state
+.kilo/
+.repair_lists/
+.runtime/
+.verify_1999/
+*.bak_before_*
+
+# Training checkpoints and duplicated tokenizer copies
+kaggle/*/ckpt/
+tokenizer.json
+spiece.model
+
+# Regenerable bulk dumps (kept locally; rebuild from pipeline scripts/releases)
+data/unified/unverified_chunks/en_bn_borderline/
+data/unified/unverified_chunks/bn_ja_arena_merged/
+data/unified/unverified_chunks/bn_ko/
+data/unified/unverified_chunks/bn_ja_batches/
+data/good quality/unverified/bn_ja_all_unique_merged.json

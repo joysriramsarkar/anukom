@@ -1,0 +1,11 @@
+{
+  "ts": "2026-12-20T10:09:23Z",
+  "state": "done",
+  "done_chunks": 11355,
+  "expected_chunks": 11355,
+  "missing_chunks": 0,
+  "content_blocked_chunks": 39,
+  "done_rows": 5677355,
+  "total_rows": 5677355,
+  "rate_rows_per_min": 2679.8
+}

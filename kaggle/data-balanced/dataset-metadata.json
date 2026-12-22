@@ -7,5 +7,5 @@
     }
   ],
   "isPrivate": true,
-  "description": "Anukom: balanced 4-language (en/zh/ja/ko -> bn) SFT mix (891k pairs) + FLORES eval slices."
+  "description": "Anukom balanced 4-language (en/zh/ja/ko -> bn) SFT mix: 891,893 rows in train_v1_balanced.jsonl (en 600,000, ja 133,830, ko 80,839, zh 77,224). Row schema: id, source, target, src_lang, tgt_lang, domain, style, split, provenance, license, license_tier. Mixed upstream licenses - each row carries its own license and license_tier; no new license is granted over the underlying text. See README.md for details."
 }

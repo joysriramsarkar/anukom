@@ -1,0 +1,24 @@
+{
+  "built_epoch": 1797703189,
+  "elapsed_s": 20.23,
+  "verdict_files": 9294,
+  "canonical": "data/unified/by_language/en-bn/en_bn.jsonl",
+  "verdict_rows": 929400,
+  "max_row_index": 929899,
+  "unique_hashes": 929400,
+  "duplicate_hash_rows": 0,
+  "mismatched_ids": 0,
+  "quality_counts": {
+    "medium": 375217,
+    "rejected": 253342,
+    "very_good": 300841
+  },
+  "output": "data/unified/verification_large/en-bn/decisions/legacy_verdict_index.bin",
+  "output_bytes": 60762002,
+  "format": "16s hash || <IBH row_index,quality_code,reason_len> || reason utf-8",
+  "quality_codes": {
+    "very_good": 0,
+    "medium": 1,
+    "rejected": 2
+  }
+}

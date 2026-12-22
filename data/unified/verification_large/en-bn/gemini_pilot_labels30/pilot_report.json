@@ -1,0 +1,77 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "labels_only": true,
+  "prompt_version": "en-bn-gemini-labels-v1",
+  "prompt_sha256": "04c8105e5a9a5ed9fca898fea03b202cb0bac32e68263a6535c5b56f8d8b9a3a",
+  "seed": 42,
+  "batch_size": 30,
+  "rows": 60,
+  "local_qa_rejects": 0,
+  "soft_flags": {
+    "number_mismatch": 2,
+    "bengali_digits_target": 2,
+    "unbalanced_curly_quotes": 1
+  },
+  "counts": {
+    "very_good": 12,
+    "medium": 23,
+    "rejected": 25
+  },
+  "percent": {
+    "very_good": 20.0,
+    "medium": 38.3,
+    "rejected": 41.7
+  },
+  "per_input": {
+    "en_bn_labse_high": {
+      "very_good": 7,
+      "medium": 14,
+      "rejected": 9
+    },
+    "en_bn_labse_borderline": {
+      "very_good": 5,
+      "medium": 9,
+      "rejected": 16
+    }
+  },
+  "input_totals": {
+    "en_bn_labse_high": 3108391,
+    "en_bn_labse_borderline": 2568964
+  },
+  "usage": {
+    "api_calls": 2,
+    "rows_sent": 60,
+    "prompt_tokens": 3089,
+    "candidates_tokens": 368,
+    "thoughts_tokens": 0,
+    "total_tokens": 3457,
+    "api_elapsed_s": 1.98,
+    "avg_prompt_tokens_per_row": 51.48,
+    "avg_output_tokens_per_row": 6.13,
+    "api_model_versions": {
+      "gemini-3.5-flash-lite": 2
+    },
+    "service_tiers": {
+      "standard": 2
+    }
+  },
+  "usage_totals": {
+    "prompt_tokens": 3089,
+    "output_tokens": 368,
+    "total_tokens": 3457
+  },
+  "pricing_usd_per_million": {
+    "input": 0.3,
+    "output": 2.5,
+    "source": "Google Gemini Developer API list price, standard tier (Dec 2026)"
+  },
+  "pilot_cost_usd": 0.001847,
+  "estimated_full_cost_usd": 174.74,
+  "estimated_full_cost_batch50_usd": 87.37,
+  "estimated_full_prompt_tokens": 292289160,
+  "estimated_full_output_tokens": 34821111,
+  "elapsed_s": 1.99,
+  "avg_seconds_per_call": 0.99,
+  "results_file": "data/unified/verification_large/en-bn/gemini_pilot_labels30/pilot_results.jsonl",
+  "generated_at_epoch": 1797701632
+}

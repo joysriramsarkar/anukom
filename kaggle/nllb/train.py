@@ -118,12 +118,18 @@ class PairDataset(torch.utils.data.Dataset):
 
     def __init__(self, rows: list[dict], tok, max_len: int = MAX_LEN):
         self.items = []
+        tgt_id = tok.convert_tokens_to_ids(TGT_CODE)
         for r in rows:
             code = SRC_CODE.get(r.get("src_lang", "en"), "eng_Latn")
             tok.src_lang = code
             enc = tok(r["source"], max_length=max_len, truncation=True)
             tok.src_lang = TGT_CODE
-            enc["labels"] = tok(r["target"], max_length=max_len, truncation=True)["input_ids"]
+            tgt_ids = tok(r["target"], max_length=max_len, truncation=True)["input_ids"]
+            # The leading target-language token duplicates decoder_start_token_id,
+            # which already starts the decoder: strip it to avoid a double BOS.
+            if tgt_ids and tgt_ids[0] == tgt_id:
+                tgt_ids = tgt_ids[1:]
+            enc["labels"] = tgt_ids
             self.items.append(enc)
         tok.src_lang = TGT_CODE
 
@@ -198,7 +204,7 @@ def main() -> None:
         eval_strategy="no",
         predict_with_generate=True,
         generation_max_length=MAX_LEN,
-        fp16=True,
+        fp16=False,
         bf16=False,
         report_to="none",
         gradient_checkpointing=True,

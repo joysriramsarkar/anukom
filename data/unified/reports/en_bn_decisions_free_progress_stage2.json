@@ -1,0 +1,70 @@
+{
+  "model": "gemini-decision-2",
+  "prompt_version": "en-bn-decisions-v1",
+  "prompt_sha256": "4320a4ff49832b1e9ee835eb65f53b0487922941581f064085ffe7f194522091",
+  "total_rows": 5677355,
+  "rows_done": 33500,
+  "pending_rows": 5643855,
+  "done_chunks": 67,
+  "failed_chunks": 2,
+  "skipped_chunks": 3285,
+  "counts": {
+    "very_good": 9883,
+    "medium": 13587,
+    "rejected": 10030
+  },
+  "local_qa_rejects": 80,
+  "legacy_reused_rows": 0,
+  "run_label": "free-tier",
+  "legacy_index": "/home/joy/projects/onucom/data/unified/verification_large/en-bn/decisions/legacy_verdict_index.bin",
+  "workers": 4,
+  "batch_size": 100,
+  "chunk_size": 500,
+  "usage": {
+    "api_calls": 342,
+    "rows_sent": 34120,
+    "input_tokens": 2990108,
+    "output_tokens": 0,
+    "total_tokens": 2990108,
+    "api_elapsed_s": 513.87,
+    "avg_input_tokens_per_row": 87.64,
+    "cost_usd": 0.0,
+    "price_per_m_input_tokens_usd": 0.0
+  },
+  "cost_usd": 0.0,
+  "price_per_m_input_tokens_usd": 0.0,
+  "budget_usd": 0.0,
+  "budget_stopped": false,
+  "max_rows_stopped": false,
+  "reserved_usd": 0.0,
+  "failed_chunk_details": [
+    {
+      "input": "en_bn_labse_high",
+      "chunk": 2921,
+      "error": "RuntimeError: HTTP 400: Input blocked: The prompt could not be submitted. The prompt contains sensitive words that violate Google's [Generative AI Prohibited Use policy](https://policies.google.com/terms/generative-ai/use-policy). Try rephrasing the prompt.",
+      "at": 1797707658
+    },
+    {
+      "input": "en_bn_labse_high",
+      "chunk": 2242,
+      "error": "RuntimeError: HTTP 400: Input blocked: The prompt could not be submitted. The prompt contains sensitive words that violate Google's [Generative AI Prohibited Use policy](https://policies.google.com/terms/generative-ai/use-policy). Try rephrasing the prompt.",
+      "at": 1797707837
+    }
+  ],
+  "recent_errors": [
+    {
+      "input": "en_bn_labse_high",
+      "chunk": 2921,
+      "error": "RuntimeError: HTTP 400: Input blocked: The prompt could not be submitted. The prompt contains sensitive words that violate Google's [Generative AI Prohibited Use policy](https://policies.google.com/terms/generative-ai/use-policy). Try rephrasing the prompt.",
+      "at": 1797707658
+    },
+    {
+      "input": "en_bn_labse_high",
+      "chunk": 2242,
+      "error": "RuntimeError: HTTP 400: Input blocked: The prompt could not be submitted. The prompt contains sensitive words that violate Google's [Generative AI Prohibited Use policy](https://policies.google.com/terms/generative-ai/use-policy). Try rephrasing the prompt.",
+      "at": 1797707837
+    }
+  ],
+  "elapsed_s": 5148.3,
+  "updated_at_epoch": 1797712763
+}

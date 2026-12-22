@@ -1,0 +1,38 @@
+{
+  "base_train": {
+    "chrf": 0.05682020778108051,
+    "exact": 0,
+    "n": 100
+  },
+  "base_held": {
+    "chrf": 0.09544786012974174,
+    "exact": 0,
+    "n": 20
+  },
+  "trained_train": {
+    "chrf": 1.0954080031818905,
+    "exact": 0,
+    "n": 100
+  },
+  "trained_held": {
+    "chrf": 1.0584403592647063,
+    "exact": 0,
+    "n": 20
+  },
+  "train_log_first": {
+    "loss": 36.3056591796875,
+    "grad_norm": 11892.796875,
+    "learning_rate": 9.916274537819775e-05,
+    "epoch": 3.571428571428571,
+    "step": 25
+  },
+  "train_log_last": {
+    "train_runtime": 328.414,
+    "train_samples_per_second": 12.18,
+    "train_steps_per_second": 0.761,
+    "total_flos": 295213990182912.0,
+    "train_loss": 20.26854528808594,
+    "epoch": 35.714285714285715,
+    "step": 250
+  }
+}

@@ -1,0 +1,42 @@
+gz size: 49127151, chunks: 24
+Welcome to vast.ai. If authentication fails, try again after a few seconds, and double check your ssh key.
+Have fun!
+Welcome to vast.ai. If authentication fails, try again after a few seconds, and double check your ssh key.
+Have fun!
+chunk data_003 OK
+chunk data_007 OK
+chunk data_002 OK
+chunk data_000 OK
+chunk data_001 OK
+chunk data_006 OK
+chunk data_008 OK
+chunk data_009 OK
+chunk data_010 OK
+chunk data_011 OK
+chunk data_013 OK
+chunk data_014 OK
+chunk data_016 OK
+chunk data_019 OK
+chunk data_020 OK
+chunk data_021 OK
+chunk data_022 OK
+chunk data_023 OK
+chunk data_005 retry 1 got=783360 exp=2097152
+chunk data_004 retry 1 got=783360 exp=2097152
+chunk data_012 retry 1 got=1044480 exp=2097152
+chunk data_005 OK
+chunk data_004 OK
+chunk data_018 retry 1 got=1305600 exp=2097152
+chunk data_015 retry 1 got=1044480 exp=2097152
+chunk data_015 OK
+chunk data_018 OK
+chunk data_017 retry 1 got= exp=2097152
+chunk data_012 retry 2 got=1305600 exp=2097152
+chunk data_012 OK
+chunk data_017 retry 2 got=1044480 exp=2097152
+chunk data_017 OK
+=== verify ===
+Have fun!
+24
+49127151
+UPLOAD500_DONE

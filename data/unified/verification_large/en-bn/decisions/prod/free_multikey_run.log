@@ -1,0 +1,260 @@
+legacy index loaded: 929,400 hashes
+[key ok] opencode:Gemini API key (d168047a07)
+[key ok] extra:01-বাংলা৭ (aea181d98e)
+[key ok] extra:02-8 (5fb0a5fa38)
+[key ok] extra:03-বাংলা৫ (e685bb191a)
+[key ok] extra:04-বাংলা১০ (808375b9bd)
+[key ok] extra:05-টম_ওকে (a6f085c27d)
+[key ok] extra:06-টম_সাইক্লোন (67f5b3d227)
+[key ok] extra:07-হুকা (bd9c0ed6e1)
+[key ok] extra:08-বাংলা৬ (cf2a626297)
+[key ok] extra:09-বাংলা১৩ (0c6f7baf5d)
+[key ok] extra:10-শিলিগুড়ি (621043863d)
+api keys: opencode:Gemini API key (d168047a07), extra:01-বাংলা৭ (aea181d98e), extra:02-8 (5fb0a5fa38), extra:03-বাংলা৫ (e685bb191a), extra:04-বাংলা১০ (808375b9bd), extra:05-টম_ওকে (a6f085c27d), extra:06-টম_সাইক্লোন (67f5b3d227), extra:07-হুকা (bd9c0ed6e1), extra:08-বাংলা৬ (cf2a626297), extra:09-বাংলা১৩ (0c6f7baf5d), extra:10-শিলিগুড়ি (621043863d)
+inputs: 2 files, 5,677,355 rows; chunk_size=500, batch_size=100, workers=11, tpm=40000.0, budget_usd=0.0
+[FAILED] en_bn_labse_high chunk 2921: RuntimeError: HTTP 400: Input blocked: The prompt could not be submitted. The prompt contains sensitive words that violate Google's [Generative AI Prohibited Use policy](https://policies.google.com/terms/generative-ai/use-policy). Try rephrasing the prompt.
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[FAILED] en_bn_labse_high chunk 2242: RuntimeError: HTTP 400: Input blocked: The prompt could not be submitted. The prompt contains sensitive words that violate Google's [Generative AI Prohibited Use policy](https://policies.google.com/terms/generative-ai/use-policy). Try rephrasing the prompt.
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[FAILED] en_bn_labse_high chunk 3424: RuntimeError: HTTP 400: Input blocked: The prompt could not be submitted. The prompt contains sensitive words that violate Google's [Generative AI Prohibited Use policy](https://policies.google.com/terms/generative-ai/use-policy). Try rephrasing the prompt.
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[FAILED] en_bn_labse_high chunk 4531: RuntimeError: HTTP 400: Input blocked: The prompt could not be submitted. The prompt contains sensitive words that violate Google's [Generative AI Prohibited Use policy](https://policies.google.com/terms/generative-ai/use-policy). Try rephrasing the prompt.
+[FAILED] en_bn_labse_high chunk 4592: RuntimeError: HTTP 400: Input blocked: The prompt could not be submitted. The prompt contains sensitive words that violate Google's [Generative AI Prohibited Use policy](https://policies.google.com/terms/generative-ai/use-policy). Try rephrasing the prompt.
+[FAILED] en_bn_labse_high chunk 4901: RuntimeError: HTTP 400: Input blocked: The prompt could not be submitted. The prompt contains sensitive words that violate Google's [Generative AI Prohibited Use policy](https://policies.google.com/terms/generative-ai/use-policy). Try rephrasing the prompt.
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[FAILED] en_bn_labse_high chunk 4968: RuntimeError: HTTP 400: Input blocked: The prompt could not be submitted. The prompt contains sensitive words that violate Google's [Generative AI Prohibited Use policy](https://policies.google.com/terms/generative-ai/use-policy). Try rephrasing the prompt.
+[FAILED] en_bn_labse_high chunk 5141: RuntimeError: HTTP 400: Input blocked: The prompt could not be submitted. The prompt contains sensitive words that violate Google's [Generative AI Prohibited Use policy](https://policies.google.com/terms/generative-ai/use-policy). Try rephrasing the prompt.
+[FAILED] en_bn_labse_high chunk 5149: RuntimeError: HTTP 400: Input blocked: The prompt could not be submitted. The prompt contains sensitive words that violate Google's [Generative AI Prohibited Use policy](https://policies.google.com/terms/generative-ai/use-policy). Try rephrasing the prompt.
+[FAILED] en_bn_labse_high chunk 5173: RuntimeError: HTTP 400: Input blocked: The prompt could not be submitted. The prompt contains sensitive words that violate Google's [Generative AI Prohibited Use policy](https://policies.google.com/terms/generative-ai/use-policy). Try rephrasing the prompt.
+[FAILED] en_bn_labse_high chunk 5215: RuntimeError: HTTP 400: Input blocked: The prompt could not be submitted. The prompt contains sensitive words that violate Google's [Generative AI Prohibited Use policy](https://policies.google.com/terms/generative-ai/use-policy). Try rephrasing the prompt.
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[FAILED] en_bn_labse_high chunk 5282: RuntimeError: HTTP 400: Input blocked: The prompt could not be submitted. The prompt contains sensitive words that violate Google's [Generative AI Prohibited Use policy](https://policies.google.com/terms/generative-ai/use-policy). Try rephrasing the prompt.
+[FAILED] en_bn_labse_high chunk 5307: RuntimeError: HTTP 400: Input blocked: The prompt could not be submitted. The prompt contains sensitive words that violate Google's [Generative AI Prohibited Use policy](https://policies.google.com/terms/generative-ai/use-policy). Try rephrasing the prompt.
+[FAILED] en_bn_labse_high chunk 5341: RuntimeError: HTTP 400: Input blocked: The prompt could not be submitted. The prompt contains sensitive words that violate Google's [Generative AI Prohibited Use policy](https://policies.google.com/terms/generative-ai/use-policy). Try rephrasing the prompt.
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[FAILED] en_bn_labse_high chunk 5690: RuntimeError: HTTP 400: Input blocked: The prompt could not be submitted. The prompt contains sensitive words that violate Google's [Generative AI Prohibited Use policy](https://policies.google.com/terms/generative-ai/use-policy). Try rephrasing the prompt.
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[FAILED] en_bn_labse_high chunk 5915: RuntimeError: HTTP 400: Input blocked: The prompt could not be submitted. The prompt contains sensitive words that violate Google's [Generative AI Prohibited Use policy](https://policies.google.com/terms/generative-ai/use-policy). Try rephrasing the prompt.
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[FAILED] en_bn_labse_borderline chunk 930: RuntimeError: HTTP 400: Input blocked: The prompt could not be submitted. The prompt contains sensitive words that violate Google's [Generative AI Prohibited Use policy](https://policies.google.com/terms/generative-ai/use-policy). Try rephrasing the prompt.
+[FAILED] en_bn_labse_borderline chunk 1042: RuntimeError: HTTP 400: Input blocked: The prompt could not be submitted. The prompt contains sensitive words that violate Google's [Generative AI Prohibited Use policy](https://policies.google.com/terms/generative-ai/use-policy). Try rephrasing the prompt.
+[FAILED] en_bn_labse_borderline chunk 1058: RuntimeError: HTTP 400: Input blocked: The prompt could not be submitted. The prompt contains sensitive words that violate Google's [Generative AI Prohibited Use policy](https://policies.google.com/terms/generative-ai/use-policy). Try rephrasing the prompt.
+[FAILED] en_bn_labse_borderline chunk 1082: RuntimeError: HTTP 400: Input blocked: The prompt could not be submitted. The prompt contains sensitive words that violate Google's [Generative AI Prohibited Use policy](https://policies.google.com/terms/generative-ai/use-policy). Try rephrasing the prompt.
+[FAILED] en_bn_labse_borderline chunk 1094: RuntimeError: HTTP 400: Input blocked: The prompt could not be submitted. The prompt contains sensitive words that violate Google's [Generative AI Prohibited Use policy](https://policies.google.com/terms/generative-ai/use-policy). Try rephrasing the prompt.
+[FAILED] en_bn_labse_borderline chunk 1104: RuntimeError: HTTP 400: Input blocked: The prompt could not be submitted. The prompt contains sensitive words that violate Google's [Generative AI Prohibited Use policy](https://policies.google.com/terms/generative-ai/use-policy). Try rephrasing the prompt.
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[FAILED] en_bn_labse_borderline chunk 1214: RuntimeError: HTTP 400: Input blocked: The prompt could not be submitted. The prompt contains sensitive words that violate Google's [Generative AI Prohibited Use policy](https://policies.google.com/terms/generative-ai/use-policy). Try rephrasing the prompt.
+[FAILED] en_bn_labse_borderline chunk 1286: RuntimeError: HTTP 400: Input blocked: The prompt could not be submitted. The prompt contains sensitive words that violate Google's [Generative AI Prohibited Use policy](https://policies.google.com/terms/generative-ai/use-policy). Try rephrasing the prompt.
+[FAILED] en_bn_labse_borderline chunk 1312: RuntimeError: HTTP 400: Input blocked: The prompt could not be submitted. The prompt contains sensitive words that violate Google's [Generative AI Prohibited Use policy](https://policies.google.com/terms/generative-ai/use-policy). Try rephrasing the prompt.
+[FAILED] en_bn_labse_borderline chunk 1358: RuntimeError: HTTP 400: Input blocked: The prompt could not be submitted. The prompt contains sensitive words that violate Google's [Generative AI Prohibited Use policy](https://policies.google.com/terms/generative-ai/use-policy). Try rephrasing the prompt.
+[FAILED] en_bn_labse_borderline chunk 1356: RuntimeError: HTTP 400: Input blocked: The prompt could not be submitted. The prompt contains sensitive words that violate Google's [Generative AI Prohibited Use policy](https://policies.google.com/terms/generative-ai/use-policy). Try rephrasing the prompt.
+[FAILED] en_bn_labse_borderline chunk 1379: RuntimeError: HTTP 400: Input blocked: The prompt could not be submitted. The prompt contains sensitive words that violate Google's [Generative AI Prohibited Use policy](https://policies.google.com/terms/generative-ai/use-policy). Try rephrasing the prompt.
+[FAILED] en_bn_labse_borderline chunk 1412: RuntimeError: HTTP 400: Input blocked: The prompt could not be submitted. The prompt contains sensitive words that violate Google's [Generative AI Prohibited Use policy](https://policies.google.com/terms/generative-ai/use-policy). Try rephrasing the prompt.
+[FAILED] en_bn_labse_borderline chunk 1456: RuntimeError: HTTP 400: Input blocked: The prompt could not be submitted. The prompt contains sensitive words that violate Google's [Generative AI Prohibited Use policy](https://policies.google.com/terms/generative-ai/use-policy). Try rephrasing the prompt.
+[retry 1/6] URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (sleep 1.5s)
+[retry 1/6] URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (sleep 1.5s)
+[retry 1/6] URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (sleep 1.5s)
+[retry 1/6] RemoteDisconnected: Remote end closed connection without response (sleep 1.5s)
+[FAILED] en_bn_labse_borderline chunk 1530: RuntimeError: HTTP 400: Input blocked: The prompt could not be submitted. The prompt contains sensitive words that violate Google's [Generative AI Prohibited Use policy](https://policies.google.com/terms/generative-ai/use-policy). Try rephrasing the prompt.
+[FAILED] en_bn_labse_borderline chunk 1886: RuntimeError: HTTP 400: Input blocked: The prompt could not be submitted. The prompt contains sensitive words that violate Google's [Generative AI Prohibited Use policy](https://policies.google.com/terms/generative-ai/use-policy). Try rephrasing the prompt.
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[FAILED] en_bn_labse_borderline chunk 2543: RuntimeError: HTTP 400: Input blocked: The prompt could not be submitted. The prompt contains sensitive words that violate Google's [Generative AI Prohibited Use policy](https://policies.google.com/terms/generative-ai/use-policy). Try rephrasing the prompt.
+[FAILED] en_bn_labse_borderline chunk 2662: RuntimeError: HTTP 400: Input blocked: The prompt could not be submitted. The prompt contains sensitive words that violate Google's [Generative AI Prohibited Use policy](https://policies.google.com/terms/generative-ai/use-policy). Try rephrasing the prompt.
+[FAILED] en_bn_labse_borderline chunk 2712: RuntimeError: HTTP 400: Input blocked: The prompt could not be submitted. The prompt contains sensitive words that violate Google's [Generative AI Prohibited Use policy](https://policies.google.com/terms/generative-ai/use-policy). Try rephrasing the prompt.
+[FAILED] en_bn_labse_borderline chunk 2750: RuntimeError: HTTP 400: Input blocked: The prompt could not be submitted. The prompt contains sensitive words that violate Google's [Generative AI Prohibited Use policy](https://policies.google.com/terms/generative-ai/use-policy). Try rephrasing the prompt.
+[retry 1/6] URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (sleep 1.5s)
+[retry 1/6] URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (sleep 1.5s)
+[retry 1/6] URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (sleep 1.5s)
+[FAILED] en_bn_labse_borderline chunk 3844: RuntimeError: HTTP 400: Input blocked: The prompt could not be submitted. The prompt contains sensitive words that violate Google's [Generative AI Prohibited Use policy](https://policies.google.com/terms/generative-ai/use-policy). Try rephrasing the prompt.
+[retry 1/6] URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (sleep 1.5s)
+[retry 1/6] URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (sleep 1.5s)
+[retry 1/6] URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (sleep 1.5s)
+[retry 1/6] URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (sleep 1.5s)
+[retry 1/6] URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (sleep 1.5s)
+[retry 1/6] URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (sleep 1.5s)
+[retry 1/6] URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (sleep 1.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (sleep 1.5s)
+[retry 1/6] URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (sleep 1.5s)
+[retry 1/6] URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (sleep 1.5s)
+[retry 1/6] URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (sleep 1.5s)
+[retry 1/6] URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (sleep 1.5s)
+[retry 1/6] URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (sleep 1.5s)
+[FAILED] en_bn_labse_borderline chunk 4317: RuntimeError: HTTP 400: Input blocked: The prompt could not be submitted. The prompt contains sensitive words that violate Google's [Generative AI Prohibited Use policy](https://policies.google.com/terms/generative-ai/use-policy). Try rephrasing the prompt.
+[FAILED] en_bn_labse_borderline chunk 4381: RuntimeError: HTTP 400: Input blocked: The prompt could not be submitted. The prompt contains sensitive words that violate Google's [Generative AI Prohibited Use policy](https://policies.google.com/terms/generative-ai/use-policy). Try rephrasing the prompt.
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (sleep 1.5s)
+[retry 1/6] URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (sleep 1.5s)
+[retry 1/6] URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (sleep 1.5s)
+[retry 1/6] URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (sleep 1.5s)
+[retry 1/6] URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (sleep 1.5s)
+[retry 1/6] URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (sleep 1.5s)
+[retry 1/6] URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (sleep 1.5s)
+[retry 1/6] URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (sleep 1.5s)
+[retry 1/6] URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (sleep 1.5s)
+[retry 1/6] URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (sleep 1.5s)
+[retry 1/6] URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (sleep 1.5s)
+[retry 1/6] URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (sleep 1.5s)
+[retry 1/6] URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (sleep 1.5s)
+[retry 1/6] URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (sleep 1.5s)
+[retry 1/6] URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (sleep 1.5s)
+[retry 1/6] URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (sleep 1.5s)
+[retry 1/6] URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (sleep 1.5s)
+[retry 1/6] URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (sleep 1.5s)
+[retry 1/6] URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (sleep 1.5s)
+[retry 1/6] URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (sleep 1.5s)
+[retry 1/6] URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (sleep 1.5s)
+[retry 1/6] URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (sleep 1.5s)
+{
+  "rows_done": 3620855,
+  "done_chunks": 7242,
+  "failed_chunks": 39,
+  "counts": {
+    "very_good": 977807,
+    "medium": 587343,
+    "rejected": 2055705
+  },
+  "local_qa_rejects": 1317,
+  "legacy_reused_rows": 8760,
+  "budget_stopped": false,
+  "max_rows_stopped": false,
+  "usage": {
+    "api_calls": 36223,
+    "rows_sent": 3619278,
+    "input_tokens": 297353703,
+    "output_tokens": 0,
+    "total_tokens": 297353703,
+    "api_elapsed_s": 38336.69,
+    "avg_input_tokens_per_row": 82.16,
+    "cost_usd": 0.0,
+    "price_per_m_input_tokens_usd": 0.0
+  }
+}
+
+=== watchdog restart 2026-12-20T09:38:56Z ===
+legacy index loaded: 929,400 hashes
+[key ok] opencode:Gemini API key (d168047a07)
+[key ok] extra:01-বাংলা৭ (aea181d98e)
+[key ok] extra:02-8 (5fb0a5fa38)
+[key ok] extra:03-বাংলা৫ (e685bb191a)
+[key ok] extra:04-বাংলা১০ (808375b9bd)
+[key ok] extra:05-টম_ওকে (a6f085c27d)
+[key ok] extra:06-টম_সাইক্লোন (67f5b3d227)
+[key ok] extra:07-হুকা (bd9c0ed6e1)
+[key ok] extra:08-বাংলা৬ (cf2a626297)
+[key ok] extra:09-বাংলা১৩ (0c6f7baf5d)
+[key ok] extra:10-শিলিগুড়ি (621043863d)
+api keys: opencode:Gemini API key (d168047a07), extra:01-বাংলা৭ (aea181d98e), extra:02-8 (5fb0a5fa38), extra:03-বাংলা৫ (e685bb191a), extra:04-বাংলা১০ (808375b9bd), extra:05-টম_ওকে (a6f085c27d), extra:06-টম_সাইক্লোন (67f5b3d227), extra:07-হুকা (bd9c0ed6e1), extra:08-বাংলা৬ (cf2a626297), extra:09-বাংলা১৩ (0c6f7baf5d), extra:10-শিলিগুড়ি (621043863d)
+inputs: 2 files, 5,677,355 rows; chunk_size=500, batch_size=100, workers=11, tpm=40000.0, budget_usd=0.0
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (sleep 1.5s)
+[retry 1/6] URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (sleep 1.5s)
+[retry 1/6] URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (sleep 1.5s)
+[retry 1/6] URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (sleep 1.5s)
+[retry 1/6] URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (sleep 1.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 2/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 2/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 2/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 2/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 2/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 2/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 2/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 2/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 2/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 2/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 3/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 3/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 3/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 3/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 2/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 3/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 3/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 3/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 3/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 3/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 3/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 1/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+[retry 4/6] HTTP 429: The query-per-second (QPS) limit for identical or near-identical request payloads has been exceeded. See https://aistudio.google.com/rate-limit to man (sleep 30.5s)
+{
+  "rows_done": 19500,
+  "done_chunks": 39,
+  "failed_chunks": 0,
+  "counts": {
+    "very_good": 5239,
+    "medium": 4324,
+    "rejected": 9937
+  },
+  "local_qa_rejects": 13,
+  "legacy_reused_rows": 0,
+  "budget_stopped": false,
+  "max_rows_stopped": false,
+  "usage": {
+    "api_calls": 320,
+    "rows_sent": 19478,
+    "input_tokens": 1672665,
+    "output_tokens": 0,
+    "total_tokens": 1672665,
+    "api_elapsed_s": 459.64,
+    "avg_input_tokens_per_row": 85.87,
+    "cost_usd": 0.0,
+    "price_per_m_input_tokens_usd": 0.0
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "model": "sentence-transformers/LaBSE",
+  "device": "cuda",
+  "calibration": {
+    "calibrated": true,
+    "flores_pairs": 1012,
+    "good_p05": 0.7647,
+    "good_p10": 0.7902,
+    "good_p25": 0.8314,
+    "good_p50": 0.8623,
+    "bad_p95": 0.3277,
+    "bad_p99": 0.3833,
+    "high_thr": 0.8069,
+    "low_thr": 0.45
+  },
+  "processed": 7313896,
+  "counts": {
+    "high": 3108391,
+    "borderline": 2568964,
+    "low": 1636541
+  },
+  "elapsed_s": 8331.0
+}

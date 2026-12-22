@@ -1,0 +1,286 @@
+{
+  "model": "gemini-decision-2",
+  "prompt_version": "en-bn-decisions-v1",
+  "prompt_sha256": "4320a4ff49832b1e9ee835eb65f53b0487922941581f064085ffe7f194522091",
+  "total_rows": 5677355,
+  "rows_done": 940000,
+  "pending_rows": 4737355,
+  "done_chunks": 1880,
+  "failed_chunks": 4335,
+  "skipped_chunks": 0,
+  "counts": {
+    "very_good": 358812,
+    "medium": 381205,
+    "rejected": 199983
+  },
+  "local_qa_rejects": 745,
+  "legacy_reused_rows": 507794,
+  "run_label": "paid-tier1",
+  "legacy_index": "/home/joy/projects/onucom/data/unified/verification_large/en-bn/decisions/legacy_verdict_index.bin",
+  "workers": 8,
+  "batch_size": 100,
+  "chunk_size": 500,
+  "usage": {
+    "api_calls": 5060,
+    "rows_sent": 495961,
+    "input_tokens": 50417336,
+    "output_tokens": 0,
+    "total_tokens": 50417336,
+    "api_elapsed_s": 4474.01,
+    "avg_input_tokens_per_row": 101.66,
+    "cost_usd": 5.041734,
+    "price_per_m_input_tokens_usd": 0.1
+  },
+  "cost_usd": 5.041734,
+  "price_per_m_input_tokens_usd": 0.1,
+  "budget_usd": 12.0,
+  "budget_stopped": false,
+  "max_rows_stopped": false,
+  "reserved_usd": 0.018699,
+  "failed_chunk_details": [
+    {
+      "input": "en_bn_labse_high",
+      "chunk": 6196,
+      "error": "RuntimeError: HTTP 403: Spend cap breached for project: projects/623721159691 for service: generativelanguage.googleapis.com. Correlation id: 8135839429643408150",
+      "at": 1797704912
+    },
+    {
+      "input": "en_bn_labse_high",
+      "chunk": 6197,
+      "error": "RuntimeError: HTTP 403: Spend cap breached for project: projects/623721159691 for service: generativelanguage.googleapis.com. Correlation id: -3180718393843221547",
+      "at": 1797704912
+    },
+    {
+      "input": "en_bn_labse_high",
+      "chunk": 6198,
+      "error": "RuntimeError: HTTP 403: Spend cap breached for project: projects/623721159691 for service: generativelanguage.googleapis.com. Correlation id: 8135839429643408150",
+      "at": 1797704912
+    },
+    {
+      "input": "en_bn_labse_high",
+      "chunk": 6195,
+      "error": "RuntimeError: HTTP 403: Spend cap breached for project: projects/623721159691 for service: generativelanguage.googleapis.com. Correlation id: 8135839429643408150",
+      "at": 1797704912
+    },
+    {
+      "input": "en_bn_labse_high",
+      "chunk": 6193,
+      "error": "RuntimeError: HTTP 403: Spend cap breached for project: projects/623721159691 for service: generativelanguage.googleapis.com. Correlation id: -3180718393843221547",
+      "at": 1797704912
+    },
+    {
+      "input": "en_bn_labse_high",
+      "chunk": 6199,
+      "error": "RuntimeError: HTTP 403: Spend cap breached for project: projects/623721159691 for service: generativelanguage.googleapis.com. Correlation id: -3180718393843221547",
+      "at": 1797704912
+    },
+    {
+      "input": "en_bn_labse_high",
+      "chunk": 6200,
+      "error": "RuntimeError: HTTP 403: Spend cap breached for project: projects/623721159691 for service: generativelanguage.googleapis.com. Correlation id: 8135839429643408150",
+      "at": 1797704912
+    },
+    {
+      "input": "en_bn_labse_high",
+      "chunk": 6202,
+      "error": "RuntimeError: HTTP 403: Spend cap breached for project: projects/623721159691 for service: generativelanguage.googleapis.com. Correlation id: 8135839429643408150",
+      "at": 1797704912
+    },
+    {
+      "input": "en_bn_labse_high",
+      "chunk": 6201,
+      "error": "RuntimeError: HTTP 403: Spend cap breached for project: projects/623721159691 for service: generativelanguage.googleapis.com. Correlation id: -3180718393843221547",
+      "at": 1797704912
+    },
+    {
+      "input": "en_bn_labse_high",
+      "chunk": 6204,
+      "error": "RuntimeError: HTTP 403: Spend cap breached for project: projects/623721159691 for service: generativelanguage.googleapis.com. Correlation id: 8135839429643408150",
+      "at": 1797704913
+    },
+    {
+      "input": "en_bn_labse_high",
+      "chunk": 6207,
+      "error": "RuntimeError: HTTP 403: Spend cap breached for project: projects/623721159691 for service: generativelanguage.googleapis.com. Correlation id: 8135839429643408150",
+      "at": 1797704913
+    },
+    {
+      "input": "en_bn_labse_high",
+      "chunk": 6203,
+      "error": "RuntimeError: HTTP 403: Spend cap breached for project: projects/623721159691 for service: generativelanguage.googleapis.com. Correlation id: -3180718393843221547",
+      "at": 1797704913
+    },
+    {
+      "input": "en_bn_labse_high",
+      "chunk": 6205,
+      "error": "RuntimeError: HTTP 403: Spend cap breached for project: projects/623721159691 for service: generativelanguage.googleapis.com. Correlation id: -3180718393843221547",
+      "at": 1797704913
+    },
+    {
+      "input": "en_bn_labse_high",
+      "chunk": 6208,
+      "error": "RuntimeError: HTTP 403: Spend cap breached for project: projects/623721159691 for service: generativelanguage.googleapis.com. Correlation id: 8135839429643408150",
+      "at": 1797704913
+    },
+    {
+      "input": "en_bn_labse_high",
+      "chunk": 6206,
+      "error": "RuntimeError: HTTP 403: Spend cap breached for project: projects/623721159691 for service: generativelanguage.googleapis.com. Correlation id: -3180718393843221547",
+      "at": 1797704913
+    },
+    {
+      "input": "en_bn_labse_high",
+      "chunk": 6209,
+      "error": "RuntimeError: HTTP 403: Spend cap breached for project: projects/623721159691 for service: generativelanguage.googleapis.com. Correlation id: 8135839429643408150",
+      "at": 1797704913
+    },
+    {
+      "input": "en_bn_labse_high",
+      "chunk": 6210,
+      "error": "RuntimeError: HTTP 403: Spend cap breached for project: projects/623721159691 for service: generativelanguage.googleapis.com. Correlation id: -3180718393843221547",
+      "at": 1797704913
+    },
+    {
+      "input": "en_bn_labse_high",
+      "chunk": 6211,
+      "error": "RuntimeError: HTTP 403: Spend cap breached for project: projects/623721159691 for service: generativelanguage.googleapis.com. Correlation id: 8135839429643408150",
+      "at": 1797704913
+    },
+    {
+      "input": "en_bn_labse_high",
+      "chunk": 6213,
+      "error": "RuntimeError: HTTP 403: Spend cap breached for project: projects/623721159691 for service: generativelanguage.googleapis.com. Correlation id: 8135839429643408150",
+      "at": 1797704913
+    },
+    {
+      "input": "en_bn_labse_high",
+      "chunk": 6212,
+      "error": "RuntimeError: HTTP 403: Spend cap breached for project: projects/623721159691 for service: generativelanguage.googleapis.com. Correlation id: 8135839429643408150",
+      "at": 1797704913
+    }
+  ],
+  "recent_errors": [
+    {
+      "input": "en_bn_labse_high",
+      "chunk": 6196,
+      "error": "RuntimeError: HTTP 403: Spend cap breached for project: projects/623721159691 for service: generativelanguage.googleapis.com. Correlation id: 8135839429643408150",
+      "at": 1797704912
+    },
+    {
+      "input": "en_bn_labse_high",
+      "chunk": 6197,
+      "error": "RuntimeError: HTTP 403: Spend cap breached for project: projects/623721159691 for service: generativelanguage.googleapis.com. Correlation id: -3180718393843221547",
+      "at": 1797704912
+    },
+    {
+      "input": "en_bn_labse_high",
+      "chunk": 6198,
+      "error": "RuntimeError: HTTP 403: Spend cap breached for project: projects/623721159691 for service: generativelanguage.googleapis.com. Correlation id: 8135839429643408150",
+      "at": 1797704912
+    },
+    {
+      "input": "en_bn_labse_high",
+      "chunk": 6195,
+      "error": "RuntimeError: HTTP 403: Spend cap breached for project: projects/623721159691 for service: generativelanguage.googleapis.com. Correlation id: 8135839429643408150",
+      "at": 1797704912
+    },
+    {
+      "input": "en_bn_labse_high",
+      "chunk": 6193,
+      "error": "RuntimeError: HTTP 403: Spend cap breached for project: projects/623721159691 for service: generativelanguage.googleapis.com. Correlation id: -3180718393843221547",
+      "at": 1797704912
+    },
+    {
+      "input": "en_bn_labse_high",
+      "chunk": 6199,
+      "error": "RuntimeError: HTTP 403: Spend cap breached for project: projects/623721159691 for service: generativelanguage.googleapis.com. Correlation id: -3180718393843221547",
+      "at": 1797704912
+    },
+    {
+      "input": "en_bn_labse_high",
+      "chunk": 6200,
+      "error": "RuntimeError: HTTP 403: Spend cap breached for project: projects/623721159691 for service: generativelanguage.googleapis.com. Correlation id: 8135839429643408150",
+      "at": 1797704912
+    },
+    {
+      "input": "en_bn_labse_high",
+      "chunk": 6202,
+      "error": "RuntimeError: HTTP 403: Spend cap breached for project: projects/623721159691 for service: generativelanguage.googleapis.com. Correlation id: 8135839429643408150",
+      "at": 1797704912
+    },
+    {
+      "input": "en_bn_labse_high",
+      "chunk": 6201,
+      "error": "RuntimeError: HTTP 403: Spend cap breached for project: projects/623721159691 for service: generativelanguage.googleapis.com. Correlation id: -3180718393843221547",
+      "at": 1797704912
+    },
+    {
+      "input": "en_bn_labse_high",
+      "chunk": 6204,
+      "error": "RuntimeError: HTTP 403: Spend cap breached for project: projects/623721159691 for service: generativelanguage.googleapis.com. Correlation id: 8135839429643408150",
+      "at": 1797704913
+    },
+    {
+      "input": "en_bn_labse_high",
+      "chunk": 6207,
+      "error": "RuntimeError: HTTP 403: Spend cap breached for project: projects/623721159691 for service: generativelanguage.googleapis.com. Correlation id: 8135839429643408150",
+      "at": 1797704913
+    },
+    {
+      "input": "en_bn_labse_high",
+      "chunk": 6203,
+      "error": "RuntimeError: HTTP 403: Spend cap breached for project: projects/623721159691 for service: generativelanguage.googleapis.com. Correlation id: -3180718393843221547",
+      "at": 1797704913
+    },
+    {
+      "input": "en_bn_labse_high",
+      "chunk": 6205,
+      "error": "RuntimeError: HTTP 403: Spend cap breached for project: projects/623721159691 for service: generativelanguage.googleapis.com. Correlation id: -3180718393843221547",
+      "at": 1797704913
+    },
+    {
+      "input": "en_bn_labse_high",
+      "chunk": 6208,
+      "error": "RuntimeError: HTTP 403: Spend cap breached for project: projects/623721159691 for service: generativelanguage.googleapis.com. Correlation id: 8135839429643408150",
+      "at": 1797704913
+    },
+    {
+      "input": "en_bn_labse_high",
+      "chunk": 6206,
+      "error": "RuntimeError: HTTP 403: Spend cap breached for project: projects/623721159691 for service: generativelanguage.googleapis.com. Correlation id: -3180718393843221547",
+      "at": 1797704913
+    },
+    {
+      "input": "en_bn_labse_high",
+      "chunk": 6209,
+      "error": "RuntimeError: HTTP 403: Spend cap breached for project: projects/623721159691 for service: generativelanguage.googleapis.com. Correlation id: 8135839429643408150",
+      "at": 1797704913
+    },
+    {
+      "input": "en_bn_labse_high",
+      "chunk": 6210,
+      "error": "RuntimeError: HTTP 403: Spend cap breached for project: projects/623721159691 for service: generativelanguage.googleapis.com. Correlation id: -3180718393843221547",
+      "at": 1797704913
+    },
+    {
+      "input": "en_bn_labse_high",
+      "chunk": 6211,
+      "error": "RuntimeError: HTTP 403: Spend cap breached for project: projects/623721159691 for service: generativelanguage.googleapis.com. Correlation id: 8135839429643408150",
+      "at": 1797704913
+    },
+    {
+      "input": "en_bn_labse_high",
+      "chunk": 6213,
+      "error": "RuntimeError: HTTP 403: Spend cap breached for project: projects/623721159691 for service: generativelanguage.googleapis.com. Correlation id: 8135839429643408150",
+      "at": 1797704913
+    },
+    {
+      "input": "en_bn_labse_high",
+      "chunk": 6212,
+      "error": "RuntimeError: HTTP 403: Spend cap breached for project: projects/623721159691 for service: generativelanguage.googleapis.com. Correlation id: 8135839429643408150",
+      "at": 1797704913
+    }
+  ],
+  "elapsed_s": 1517.6,
+  "updated_at_epoch": 1797704913
+}
