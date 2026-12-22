@@ -5,7 +5,18 @@ ROOT = pathlib.Path("/home/joy/projects/onucom")
 SEED = 7
 random.seed(SEED)
 
-def norm(s): return unicodedata.normalize("NFC", str(s)).strip()
+def norm(s):
+    """Unicode NFC followed by recomposing Bengali nukta letters (U+09DC/DD/DF).
+
+    Python's unicodedata.normalize('NFC', ...) decomposes U+09DC/DD/DF because
+    they are in the Unicode Composition Exclusion table.
+    """
+    t = unicodedata.normalize("NFC", str(s)).strip()
+    return (
+        t.replace("\u09a1\u09bc", "\u09dc")  # ড + ় -> ড়
+         .replace("\u09a2\u09bc", "\u09dd")  # ঢ + ় -> ঢ়
+         .replace("\u09af\u09bc", "\u09df")  # য + ় -> য়
+    )
 
 # Load en-bn very_good from unified verified (streaming, collect up to 410k)
 en_pool = []
@@ -55,11 +66,6 @@ for r in (json.loads(l) for l in (ROOT/"data/unified/verified/zh-bn/by_quality/v
     add_cjk([r], "zh")
 
 # ko
-import re
-def norm_id(x):
-    if isinstance(x,int): return x
-    m=re.search(r'(\d+)',str(x)); return int(m.group(1)) if m else x
-ko_seen_ids=set()
 for f in ["data/unified/verified/ko-bn/by_quality/very_good/ko_bn.jsonl",
           "data/unified/verified/ko-bn/by_quality/very_good/ko_bn_100001_110000.jsonl"]:
     for r in (json.loads(l) for l in (ROOT/f).open(encoding="utf-8") if l.strip()):
