@@ -1,9 +1,9 @@
 # Anukom release-clean — model card
 
-**Status:** training recipe and license-clean data are ready; adapter weights
-are pending the next GPU run (Kaggle quota returns 2026-12-26; Vast credit is
-currently $0). Do not treat this card as a benchmark report until the adapter
-is trained and evaluated.
+**Status:** training recipe, license-clean data and Kaggle kernel are ready;
+adapter weights are pending the next GPU run (Kaggle quota returns 2026-12-26;
+Vast credit is currently $0). Do not treat this card as a benchmark report
+until the adapter is trained and evaluated.
 
 ## Model details
 
@@ -56,6 +56,18 @@ python scripts/train_release_clean.py \
 Defaults: effective batch 32 (8 × 4), lr 2e-5, cosine schedule, warmup 150,
 max gradient norm 1.0, max sequence length 256. The adapter is initialized
 from the base model, **not** from the 500k research adapter.
+
+### Kaggle kernel
+
+- Dataset: `joysriramsarkar/anukom-data-release-clean` (includes the prebuilt
+  `sft_release_clean_v1.jsonl` and `sft_release_clean_v1.dev.jsonl` split).
+- Kernel: `kaggle/kernel-release-clean/`
+  (`joysriramsarkar/anukom-train-release-clean`, private, T4 GPU, fp32).
+- Guards: loads only the prebuilt audited split; hard-fails on any row whose
+  `license` is not `CC-BY-4.0`/`CC-BY-SA-4.0` or that contains decomposed
+  Bengali nukta; never searches input datasets for research checkpoints.
+- Push when Kaggle GPU quota is available:
+  `.venv/bin/kaggle kernels push -p kaggle/kernel-release-clean`
 
 ## Evaluation
 

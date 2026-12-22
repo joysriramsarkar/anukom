@@ -7,6 +7,7 @@
 
 - **৫০০k run2 (research-only) মূল্যায়ন:** ৮০০-বাক্যের FLORES+ subset (NFC): ALL COMET **0.6420**, chrF++ **21.27**, BLEU **2.21**; NLLB zero-shot COMET **0.8139**। বিস্তারিত: `reports/comet_500k_run2_4000.md`, `reports/diagnosis_run2.md`।
 - **লাইসেন্স-নিরাপদ রিলিজ ট্র্যাক শুরু:** ৫০০k research অ্যাডাপ্টার/ডেটা (Samanantar CC-BY-NC, BPCC/unknown, AI-gen) রিলিজে নয়। `scripts/prepare_sft_release_clean.py` দিয়ে ১৫৪,১৪০ license-clean row (Anuvaad+ALT+WikiMatrix; train ১৫১,০৫৭ / dev ৩,০৮৩) তৈরি; `scripts/train_release_clean.py` বেস mT5-base থেকে নতুন LoRA-র জন্য প্রস্তুত। বিস্তারিত: [`release_clean_plan.md`](release_clean_plan.md), `MODEL_CARD.md`, `NOTICE`, `ATTRIBUTION.md`।
+- **Kaggle রিলিজ প্রস্তুতি:** `joysriramsarkar/anukom-data-release-clean`-এ prebuilt split (`sft_release_clean_v1*.jsonl`) আপলোড সম্পন্ন; `kaggle/kernel-release-clean/` স্মোক-টেস্টেড (CPU, ১ step) — license/nukta hard-fail, research checkpoint resume নিষিদ্ধ; quota ফিরলে (২৬ ডিসেম্বর) পুশ করার জন্য প্রস্তুত।
 - **ওয়েব UI:** `app.py`-তে ৫০০k run2 ডিফল্ট, পুরোনো mT5 অ্যাডাপ্টার ও NLLB তুলনার জন্য; সব mT5 ৫০০k/NLLB ইঞ্জিন **research-only** লেবেল করা।
 - **রিসার্চ ইঞ্জিন লেবেল:** NLLB-600M CC-BY-NC-4.0; MADLAD-400-3B-MT Apache-2.0 (শিক্ষক হিসেবে ব্যবহৃত, বেস নয় — ৩B খরচের কারণে)।
 

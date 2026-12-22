@@ -61,6 +61,14 @@ T4/P100-এ `--precision fp32` নিরাপদ (fp16-এ T5 NaN-এর ইত
 - ১ step-এ model save, tokenizer save, `run_info.json` — সব ঠিক।
 - এটি quality ফলাফল নয়; শুধু স্ক্রিপ্ট/ডেটা পাইপলাইন যাচাই।
 
+## ৩.১ Kaggle kernel ও ডেটাসেট প্রস্তুতি
+
+- `kaggle/kernel-release-clean/train.py` + `kernel-metadata.json` তৈরি (kernel: `joysriramsarkar/anukom-train-release-clean`, private, GPU T4, fp32, ৬,০০০ step, ভাষা-ভার en=0.5/ja=0.2/zh=0.2/ko=0.1)।
+- Kaggle ডেটাসেট `joysriramsarkar/anukom-data-release-clean`-এর নতুন ভার্সনে `sft_release_clean_v1.jsonl` ও `sft_release_clean_v1.dev.jsonl` আপলোড করা হয়েছে, যাতে ক্লাউডে হুবহু অডিটেড স্প্লিট ব্যবহৃত হয় (raw mix থেকে পুনর্গঠনের প্রয়োজন নেই)।
+- Hard-fail গার্ড: `license` CC-BY-4.0/CC-BY-SA-4.0 ছাড়া কিছু থাকলে বা decomposed nukta থাকলে ট্রেনিং থেমে যাবে। Resume শুধু নিজের `WORK/ckpt`-এ খোঁজে — `/kaggle/input`-এর কোনো research checkpoint কখনো রিজিউম করে না।
+- লোকাল CPU স্মোক টেস্ট: ৮ train + ৪ dev row, ১ step, fp32 — save/metrics/run_info সব সফল (loss ২২.৪৯, শুধু পাইপলাইন যাচাই)।
+- Quota ফিরলে (২৬ ডিসেম্বর) পুশ কমান্ড: `.venv/bin/kaggle kernels push -p kaggle/kernel-release-clean`
+
 ## ৪. লাইসেন্স ম্যাট্রিক্স
 
 | অংশ | লাইসেন্স | ফাইল |
@@ -76,7 +84,7 @@ T4/P100-এ `--precision fp32` নিরাপদ (fp16-এ T5 NaN-এর ইত
 
 ## ৫. পরের ধাপ
 
-1. Kaggle GPU quota ২৬ ডিসেম্বর ফিরলে `train_release_clean.py` চালানো (৬,০০০ step, ~২ ঘণ্টা RTX 5060 Ti-তে; T4-এ বেশি)।
+1. Kaggle GPU quota ২৬ ডিসেম্বর ফিরলে `kaggle/kernel-release-clean` পুশ করে ট্রেনিং চালানো (৬,০০০ step; T4-এ fp32, ১০ ঘণ্টা ৪৫ মিনিটের time-limit সুরক্ষা আছে; OOM হলে ব্যাচ কমে ৪×৮/২×১৬ হবে)।
 2. ৮০০-বাক্যের FLORES+ subset-এ chrF++/BLEU/COMET; predictions NFC-normalize।
 3. গবেষণার ৫০০k run2-এর সাথে তুলনা — কিন্তু ডেটা-লাইসেন্স ও সাইজ আলাদা বলে আলাদা টেবিলে।
 4. Adapter + `LICENSE` + `LICENSE-MODEL` + `NOTICE` + `ATTRIBUTION.md` + `MODEL_CARD.md` একসাথে প্রকাশ।

@@ -55,7 +55,7 @@ python scripts/prepare_opus_cjk.py
 ## রিলিজ ট্র্যাক (license-clean)
 
 - **ডেটা:** `kaggle/data-release-clean/train_release_clean_mix.jsonl` → `data/sft_release_clean_v1.jsonl` (১,৫১,০৫৭ train / ৩,০৮৩ dev; Anuvaad CC-BY-4.0 + ALT CC-BY-4.0 + WikiMatrix CC-BY-SA-4.0)।
-- **ট্রেনিং:** `scripts/train_release_clean.py` — বেস mT5-base থেকে **নতুন** LoRA; ৫০০k research অ্যাডাপ্টার থেকে init নয়।
+- **ট্রেনিং:** `scripts/train_release_clean.py` — বেস mT5-base থেকে **নতুন** LoRA; ৫০০k research অ্যাডাপ্টার থেকে init নয়। Kaggle kernel: `kaggle/kernel-release-clean/` (prebuilt audited split, license/nukta hard-fail, ২৬ ডিসেম্বরের quota-র জন্য প্রস্তুত)।
 - **মূল্যায়ন:** ট্রেনিং শেষে FLORES+ ৮০০-বাক্যের subset-এ chrF++/BLEU/COMET; বিস্তারিত `reports/release_clean_plan.md`।
 
 ## লাইসেন্স
