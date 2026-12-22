@@ -54,14 +54,6 @@ def main() -> None:
     ap.add_argument("--limit", type=int, default=0, help="Optional row limit per input")
     args = ap.parse_args()
 
-    for q in QUALITIES:
-        (args.out_dir / q).mkdir(parents=True, exist_ok=True)
-    handles = {
-        q: (args.out_dir / q / "all_inputs.jsonl").open(
-            "w", encoding="utf-8", buffering=1024 * 1024
-        )
-        for q in QUALITIES
-    }
     counts: dict[str, collections.Counter] = collections.defaultdict(collections.Counter)
     per_input: dict[str, dict] = {}
     cache_idx: int | None = None
@@ -84,6 +76,14 @@ def main() -> None:
     for input_path in map(Path, args.inputs):
         input_key = input_path.stem
         stats = collections.Counter()
+        for q in QUALITIES:
+            (args.out_dir / q).mkdir(parents=True, exist_ok=True)
+        handles = {
+            q: (args.out_dir / q / f"{input_key}.jsonl").open(
+                "w", encoding="utf-8", buffering=1024 * 1024
+            )
+            for q in QUALITIES
+        }
         with input_path.open(encoding="utf-8") as f:
             line_idx = -1
             for line in f:
@@ -127,10 +127,10 @@ def main() -> None:
                 if stats["total"] % 500000 == 0:
                     print(f"  {input_key}: {stats['total']:,} rows", flush=True)
         per_input[input_key] = dict(stats)
+        for h in handles.values():
+            h.close()
         print(f"{input_key}: {dict(stats)}", flush=True)
 
-    for h in handles.values():
-        h.close()
     summary = {
         "decisions_dir": str(args.decisions_dir),
         "chunk_size": args.chunk_size,
