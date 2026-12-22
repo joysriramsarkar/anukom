@@ -1,12 +1,14 @@
 """Anukom MVP demo — EN/ZH/JA/KO -> Bangla translation.
 
-Two engines: the trained Apache-2.0 mT5-base + LoRA adapter (default) and the
-NLLB-200-distilled-600M CTranslate2 research baseline (CC-BY-NC, not for release).
+Engines: trained Apache-2.0 mT5-base + LoRA adapters (500k run2 default, plus
+500k-resume and mT5-clean for comparison) and the NLLB-200-distilled-600M
+CTranslate2 research baseline (CC-BY-NC, not for release).
 """
 
 from __future__ import annotations
 
 import os
+import threading
 from functools import lru_cache
 
 import gradio as gr
@@ -27,13 +29,37 @@ MODEL_DIR = os.getenv("ANUKOM_MODEL_DIR", str(ROOT / "models" / "nllb-600m-ct2")
 TOKENIZER_DIR = os.getenv("ANUKOM_TOKENIZER_DIR", str(ROOT / "models" / "nllb-600m"))
 LID_MODEL = os.getenv("ANUKOM_LID_MODEL", str(ROOT / "models" / "lid" / "lid.176.ftz"))
 MT5_DIR = os.getenv("ANUKOM_MT5_DIR", str(ROOT / "models" / "mt5-base"))
-MT5_ADAPTER_DIR = os.getenv(
-    "ANUKOM_MT5_ADAPTER_DIR", str(ROOT / "kaggle" / "output-mt5-clean" / "anukom-clean-v1")
-)
 
-ENGINE_MT5 = "mT5-clean (Apache-2.0)"
+ENGINE_MT5_RUN2 = "mT5 500k run2 (+4k, best, Apache-2.0)"
+ENGINE_MT5_RESUME = "mT5 500k resume (10k, Apache-2.0)"
+ENGINE_MT5_CLEAN = "mT5-clean (171k, Apache-2.0)"
 ENGINE_NLLB = "NLLB-600M (research, non-commercial)"
-ENGINE_CHOICES = [ENGINE_MT5, ENGINE_NLLB]
+ENGINE_CHOICES = [ENGINE_MT5_RUN2, ENGINE_MT5_RESUME, ENGINE_MT5_CLEAN, ENGINE_NLLB]
+
+# engine label -> (PEFT adapter name, adapter directory)
+MT5_ADAPTERS = {
+    ENGINE_MT5_RUN2: (
+        "default",
+        os.getenv(
+            "ANUKOM_MT5_ADAPTER_DIR",
+            str(ROOT / "kaggle" / "output-sft-500k-run2-ckpt"),
+        ),
+    ),
+    ENGINE_MT5_RESUME: (
+        "resume",
+        os.getenv(
+            "ANUKOM_MT5_RESUME_ADAPTER_DIR",
+            str(ROOT / "kaggle" / "output-sft-500k-resume"),
+        ),
+    ),
+    ENGINE_MT5_CLEAN: (
+        "clean",
+        os.getenv(
+            "ANUKOM_MT5_CLEAN_ADAPTER_DIR",
+            str(ROOT / "kaggle" / "output-mt5-clean" / "anukom-clean-v1"),
+        ),
+    ),
+}
 
 LANG_CHOICES = [
     ("Auto detect", "auto"),
@@ -55,26 +81,44 @@ EXAMPLES = [
     ["이 기능은 현재 일부 지역에서만 사용할 수 있습니다.", "auto", ""],
 ]
 
+_MT5_LOCK = threading.Lock()
 
-@lru_cache(maxsize=2)
-def get_translator(engine: str):
-    if engine == ENGINE_NLLB:
-        return Translator(
-            model_dir=MODEL_DIR,
-            tokenizer_dir=TOKENIZER_DIR,
-            lid_model=LID_MODEL,
-            device="cpu",
-            compute_type="int8",
-            beam_size=4,
-            max_length=256,
-        )
-    return MT5Translator(
+
+@lru_cache(maxsize=1)
+def get_mt5_translator() -> MT5Translator:
+    """Load mT5-base once and attach all LoRA adapters to the shared base."""
+    run2_name, run2_dir = MT5_ADAPTERS[ENGINE_MT5_RUN2]
+    translator = MT5Translator(
         model_dir=MT5_DIR,
-        adapter_dir=MT5_ADAPTER_DIR,
+        adapter_dir=run2_dir,
         device=os.getenv("ANUKOM_MT5_DEVICE", "cpu"),
         num_beams=2,
         lid_model=LID_MODEL,
     )
+    for engine, (adapter_name, adapter_dir) in MT5_ADAPTERS.items():
+        if adapter_name != run2_name:
+            translator.load_adapter(adapter_name, adapter_dir)
+    translator.set_adapter(run2_name)
+    return translator
+
+
+@lru_cache(maxsize=1)
+def get_nllb_translator() -> Translator:
+    return Translator(
+        model_dir=MODEL_DIR,
+        tokenizer_dir=TOKENIZER_DIR,
+        lid_model=LID_MODEL,
+        device="cpu",
+        compute_type="int8",
+        beam_size=4,
+        max_length=256,
+    )
+
+
+def get_translator(engine: str):
+    if engine == ENGINE_NLLB:
+        return get_nllb_translator()
+    return get_mt5_translator()
 
 
 def _parse_replacements(raw: str) -> dict[str, str]:
@@ -95,17 +139,28 @@ def _parse_replacements(raw: str) -> dict[str, str]:
     return rules
 
 
-def translate(text: str, src_lang: str, engine: str = ENGINE_MT5, replacements: str = ""):
+def translate(text: str, src_lang: str, engine: str = ENGINE_MT5_RUN2, replacements: str = ""):
     text = (text or "").strip()
     if not text:
         return "", "—", "কিছু লিখুন / paste some text."
 
     try:
-        result = get_translator(engine).translate(
-            text,
-            src_lang=src_lang,
-            post_replace=_parse_replacements(replacements),
-        )
+        if engine == ENGINE_NLLB:
+            result = get_nllb_translator().translate(
+                text,
+                src_lang=src_lang,
+                post_replace=_parse_replacements(replacements),
+            )
+        else:
+            adapter_name = MT5_ADAPTERS.get(engine, MT5_ADAPTERS[ENGINE_MT5_RUN2])[0]
+            with _MT5_LOCK:
+                mt5 = get_mt5_translator()
+                mt5.set_adapter(adapter_name)
+                result = mt5.translate(
+                    text,
+                    src_lang=src_lang,
+                    post_replace=_parse_replacements(replacements),
+                )
     except Exception as exc:  # noqa: BLE001
         return "", "error", f"Error: {exc}"
 
@@ -126,8 +181,9 @@ def build_demo() -> gr.Blocks:
 
 **EN / ZH / JA / KO → Bangla**
 
-- **ডিফল্ট ইঞ্জিন:** প্রশিক্ষিত `mT5-base + LoRA` (Apache-2.0) — FLORES chrF++ en 22.58 / zh 18.74 / ja 19.45 / ko 18.53
-- backup ইঞ্জিন: `NLLB-200-distilled-600M` CT2 INT8 (CC-BY-NC-4.0, research-only)
+- **ডিফল্ট (সেরা) ইঞ্জিন:** `mT5-base + LoRA 500k run2` (+৪k step, মোট ২৩,৩৭৫; Apache-2.0)
+- **FLORES+ devtest (২০০/ভাষা, NFC):** chrF++ en **22.88** / zh **20.59** / ja **21.43** / ko **20.20** · ALL chrF++ **21.27**, COMET **0.6420**
+- তুলনার জন্য পুরোনো অ্যাডাপ্টার (`500k resume`, `mT5-clean`) ও `NLLB-600M CT2 INT8` (research-only, COMET 0.8139) ড্রপডাউনে আছে।
 """
         )
 
@@ -137,7 +193,7 @@ def build_demo() -> gr.Blocks:
                     choices=LANG_CHOICES, value="auto", label="Source language"
                 )
                 engine = gr.Dropdown(
-                    choices=ENGINE_CHOICES, value=ENGINE_MT5, label="Engine"
+                    choices=ENGINE_CHOICES, value=ENGINE_MT5_RUN2, label="Engine"
                 )
                 inp = gr.Textbox(
                     label="Source text",
@@ -157,7 +213,7 @@ def build_demo() -> gr.Blocks:
                 meta = gr.Textbox(label="Info", lines=3, interactive=False)
                 status = gr.Textbox(label="Status", lines=1, interactive=False)
 
-        EXAMPLES_WITH_ENGINE = [[t, lang, ENGINE_MT5, rep] for t, lang, rep in EXAMPLES]
+        EXAMPLES_WITH_ENGINE = [[t, lang, ENGINE_MT5_RUN2, rep] for t, lang, rep in EXAMPLES]
 
         gr.Examples(
             examples=EXAMPLES_WITH_ENGINE,
@@ -169,7 +225,7 @@ def build_demo() -> gr.Blocks:
         btn.click(fn=translate, **io)
         inp.submit(fn=translate, **io)
         clear.click(
-            fn=lambda: ("", "auto", ENGINE_MT5, "", "", "—", ""),
+            fn=lambda: ("", "auto", ENGINE_MT5_RUN2, "", "", "—", ""),
             outputs=[inp, src_lang, engine, replacements, out, meta, status],
         )
 
@@ -177,8 +233,9 @@ def build_demo() -> gr.Blocks:
             """
 **Notes**
 - Numbers/names/code are preserved best-effort; warnings show when entity check fails.
-- The mT5-clean engine is the best Apache-2.0 track model so far (5,200-step clean-mix LoRA). NLLB engine is a non-commercial research baseline.
-- Models may make mistakes. See `reports/STATUS.md` and `reports/ablation_plan.md`.
+- mT5 engines share one base model; switching engines is fast. First request loads the model (~15s).
+- Scores are on the 800-sentence FLORES+ subset (200 per language), NFC-normalized. Models may make mistakes.
+- NLLB engine is a non-commercial research baseline; Apache track is the mT5 adapters.
 """
         )
     return demo
@@ -186,7 +243,7 @@ def build_demo() -> gr.Blocks:
 
 if __name__ == "__main__":
     demo = build_demo()
-    demo.queue(default_concurrency_limit=2).launch(
+    demo.queue(default_concurrency_limit=1).launch(
         server_name=os.getenv("ANUKOM_HOST", "127.0.0.1"),
         server_port=int(os.getenv("ANUKOM_PORT", "7860")),
         share=False,

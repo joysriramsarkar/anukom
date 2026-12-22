@@ -45,6 +45,15 @@ class MT5Translator:
         self.model = PeftModel.from_pretrained(base, adapter_dir).to(self.device).eval()
         self.lid = LangId(lid_model) if lid_model else None
 
+    def load_adapter(self, adapter_name: str, adapter_dir: str) -> None:
+        """Load an extra LoRA adapter onto the shared base model (no extra base weights)."""
+        if adapter_name not in self.model.peft_config:
+            self.model.load_adapter(adapter_dir, adapter_name=adapter_name)
+
+    def set_adapter(self, adapter_name: str) -> None:
+        """Switch the active adapter (caller must serialize concurrent switches)."""
+        self.model.set_adapter(adapter_name)
+
     def detect(self, text: str) -> str:
         if self.lid is None:
             return "en"
